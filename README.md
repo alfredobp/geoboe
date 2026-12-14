@@ -6,6 +6,8 @@ Extrae automáticamente anuncios con **referencias catastrales**, **coordenadas*
 
 **Demo en directo (GitHub Pages):** https://alfredobp.github.io/geoboe/
 
+![Visor geográfico Boelizer](docs/screenshot.jpg)
+
 ---
 
 ## Características
