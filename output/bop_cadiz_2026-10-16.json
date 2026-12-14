@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "source": "BOP-CÁDIZ",
+    "date": "2026-10-16",
+    "analyzedAt": "2026-10-18T16:51:59.299Z",
+    "durationSeconds": 1.8,
+    "totalAnnouncementsAnalyzed": 14,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 2,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 2,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOP-CADIZ-315633",
+      "source": "BOP-CÁDIZ",
+      "section": "ADMINISTRACION LOCAL",
+      "department": "Ayuntamiento de Zahara de la Sierra",
+      "title": "Resolución sobre adquisición, por procedimiento negociado, de las fincas nº 2075 y 2076 del municipio.",
+      "datePublication": "2026-10-16",
+      "urlHtml": "https://www.bopcadiz.es/boletin/Boletin-numero-200-del-ano-2026/",
+      "urlPdf": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/10_octubre/BOP200_16-10-26.pdf#page=3",
+      "matches": {
+        "cadastralCount": 2,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "6702002TF8860B0001TD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "..., Registro de la Propiedad de Olvera. Referencia catastral: 6702002TF8860B0001TD. Propietario: DON MIGUEL RUIZ RAMÍREZ. SOLAR B: Finca regis...",
+            "coordinates": {
+              "latitude": 36.8420266170933,
+              "longitude": -5.39342872483099,
+              "address": "DS PILAR EL ZAHARA (CÁDIZ)"
+            }
+          },
+          {
+            "code": "6702003TF8860B0001FD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "..., Registro de la Propiedad de Olvera. Referencia catastral: 6702003TF8860B0001FD. Propietario: DON FRANCISCO GALLEGO LÓPEZ. SEGUNDO: Conside...",
+            "coordinates": {
+              "latitude": 36.8417418635939,
+              "longitude": -5.39302873483719,
+              "address": "CM ALGODONALES DE 3(A) ZAHARA (CÁDIZ)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 36.8420266170933,
+          "longitude": -5.39342872483099,
+          "cadastralReference": "6702002TF8860B0001TD",
+          "address": "DS PILAR EL ZAHARA (CÁDIZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 36.8417418635939,
+          "longitude": -5.39302873483719,
+          "cadastralReference": "6702003TF8860B0001FD",
+          "address": "CM ALGODONALES DE 3(A) ZAHARA (CÁDIZ)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "boelizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/run-tests.js",
+    "geo": "node georeference.js",
+    "manifest": "node scripts/build-manifest.js",
+    "view": "start index.html"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "commander": "^15.0.0",
+    "fast-xml-parser": "^5.11.2",
+    "p-limit": "^7.3.3",
+    "unpdf": "^1.9.0"
+  }
+}

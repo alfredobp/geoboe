@@ -1,0 +1,159 @@
+{
+  "generatedAt": "2026-12-14T18:10:27.363Z",
+  "count": 17,
+  "datasets": [
+    {
+      "file": "output/boe_2026-10-16.json",
+      "filename": "boe_2026-10-16.json",
+      "source": "BOE",
+      "date": "2026-10-16",
+      "announcements": 17,
+      "cadastral": 318,
+      "geolocated": 314
+    },
+    {
+      "file": "output/bop_cadiz_2026-10-16.json",
+      "filename": "bop_cadiz_2026-10-16.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2026-10-16",
+      "announcements": 1,
+      "cadastral": 2,
+      "geolocated": 2
+    },
+    {
+      "file": "output/boe_2026-10-15.json",
+      "filename": "boe_2026-10-15.json",
+      "source": "BOE",
+      "date": "2026-10-15",
+      "announcements": 7,
+      "cadastral": 169,
+      "geolocated": 81
+    },
+    {
+      "file": "output/boe_2026-10-13.json",
+      "filename": "boe_2026-10-13.json",
+      "source": "BOE",
+      "date": "2026-10-13",
+      "announcements": 11,
+      "cadastral": 19,
+      "geolocated": 15
+    },
+    {
+      "file": "output/boja_2026-10-02.json",
+      "filename": "boja_2026-10-02.json",
+      "source": "BOJA",
+      "date": "2026-10-02",
+      "announcements": 1,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2026-09-16.json",
+      "filename": "boja_2026-09-16.json",
+      "source": "BOJA",
+      "date": "2026-09-16",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2026-09-10.json",
+      "filename": "boja_2026-09-10.json",
+      "source": "BOJA",
+      "date": "2026-09-10",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2026-09-09.json",
+      "filename": "boja_2026-09-09.json",
+      "source": "BOJA",
+      "date": "2026-09-09",
+      "announcements": 1,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2026-09-08.json",
+      "filename": "boja_2026-09-08.json",
+      "source": "BOJA",
+      "date": "2026-09-08",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/bop_cadiz_2026-09-02.json",
+      "filename": "bop_cadiz_2026-09-02.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2026-09-02",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/bop_cadiz_2026-09-01.json",
+      "filename": "bop_cadiz_2026-09-01.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2026-09-01",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/bop_cadiz_2026-04-01.json",
+      "filename": "bop_cadiz_2026-04-01.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2026-04-01",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2024-12-16.json",
+      "filename": "boja_2024-12-16.json",
+      "source": "BOJA",
+      "date": "2024-12-16",
+      "announcements": 2,
+      "cadastral": 1,
+      "geolocated": 1
+    },
+    {
+      "file": "output/bop_cadiz_2024-12-16.json",
+      "filename": "bop_cadiz_2024-12-16.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2024-12-16",
+      "announcements": 1,
+      "cadastral": 1,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boja_2024-10-16.json",
+      "filename": "boja_2024-10-16.json",
+      "source": "BOJA",
+      "date": "2024-10-16",
+      "announcements": 1,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/boe_2024-05-15.json",
+      "filename": "boe_2024-05-15.json",
+      "source": "BOE",
+      "date": "2024-05-15",
+      "announcements": 2,
+      "cadastral": 28,
+      "geolocated": 8
+    },
+    {
+      "file": "output/boja_2024-05-15.json",
+      "filename": "boja_2024-05-15.json",
+      "source": "BOJA",
+      "date": "2024-05-15",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-09-09",
+    "analyzedAt": "2026-10-18T16:21:57.037Z",
+    "durationSeconds": 1.5,
+    "totalAnnouncementsAnalyzed": 59,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 9,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-175-32",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Economía, Hacienda y Fondos Europeos",
+      "title": "Anuncio de 2 de septiembre de 2026, de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Almería, por el que se notifican actos administrativos relativos a procedimientos de expropiaciones forzosas en el ámbito de aplicación de la Ley de Expropiación Forzosa, al no haber podido efectuarse la correspondiente notificación.",
+      "datePublication": "09/09/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/175/BOJA26-175-00002-11661-01_00342891.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/175/BOJA26-175-00002-11661-01_00342891.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 9,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "40",
+            "municipality": null,
+            "polygon": "231",
+            "parcel": "3",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "48",
+            "municipality": null,
+            "polygon": "231",
+            "parcel": "17",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "50",
+            "municipality": null,
+            "polygon": "231",
+            "parcel": "99",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "52",
+            "municipality": null,
+            "polygon": "231",
+            "parcel": "22",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "39",
+            "parcel": "79",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "39",
+            "parcel": "265",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "56",
+            "municipality": null,
+            "polygon": "2",
+            "parcel": "100",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "31",
+            "municipality": null,
+            "polygon": "2",
+            "parcel": "55",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "27",
+            "municipality": null,
+            "polygon": "2",
+            "parcel": "45",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}

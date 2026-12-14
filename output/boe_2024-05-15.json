@@ -1,0 +1,893 @@
+{
+  "metadata": {
+    "date": "2024-05-15",
+    "sumarioId": "BOE-S-20240515",
+    "analyzedAt": "2026-10-18T15:34:09.470Z",
+    "durationSeconds": 7,
+    "totalAnnouncementsAnalyzed": 49,
+    "totalMatchingAnnouncements": 2,
+    "totalCadastralReferencesFound": 28,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 31,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2024-9793",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 24 de abril de 2024, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Callosa d'en Sarriá a inscribir una escritura de declaración por antigüedad de obra nueva terminada y división horizontal.",
+      "datePublication": "20240515",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-9793",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9793",
+      "urlPdf": "https://www.boe.es/boe/dias/2024/05/15/pdfs/BOE-A-2024-9793.pdf",
+      "matches": {
+        "cadastralCount": 3,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "03048A011000020000XM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "03",
+              "municipalityCode": "048",
+              "sector": "A",
+              "polygon": "11",
+              "parcel": "2"
+            },
+            "isValidChecksum": true,
+            "context": "...tes linderos: Norte, con la parcela 2 del polígono 11 (ref. 03048A011000020000XM) de don R. M. S. Sur, con parcela 21 del polígono 11 (ref....",
+            "coordinates": {
+              "latitude": 38.6470154019427,
+              "longitude": -0.120359151109542,
+              "address": "Polígono 11 Parcela 2 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)"
+            }
+          },
+          {
+            "code": "03048A011000210000XW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "03",
+              "municipalityCode": "048",
+              "sector": "A",
+              "polygon": "11",
+              "parcel": "21"
+            },
+            "isValidChecksum": true,
+            "context": "...) de don R. M. S. Sur, con parcela 21 del polígono 11 (ref. 03048A011000210000XW) de J. B. G. F. Este, con parcela 20 del polígono 11 (ref....",
+            "coordinates": {
+              "latitude": 38.6462887528003,
+              "longitude": -0.120368384931425,
+              "address": "Polígono 11 Parcela 21 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)"
+            }
+          },
+          {
+            "code": "03048A011000200000XH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "03",
+              "municipalityCode": "048",
+              "sector": "A",
+              "polygon": "11",
+              "parcel": "20"
+            },
+            "isValidChecksum": true,
+            "context": "...) de J. B. G. F. Este, con parcela 20 del polígono 11 (ref. 03048A011000200000XH) de J. L. B. E. Oeste, carretera (…).” Por tanto, la parcel...",
+            "coordinates": {
+              "latitude": 38.6466761420476,
+              "longitude": -0.119687694895925,
+              "address": "Polígono 11 Parcela 20 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 38.6470154019427,
+          "longitude": -0.120359151109542,
+          "cadastralReference": "03048A011000020000XM",
+          "address": "Polígono 11 Parcela 2 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.6462887528003,
+          "longitude": -0.120368384931425,
+          "cadastralReference": "03048A011000210000XW",
+          "address": "Polígono 11 Parcela 21 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.6466761420476,
+          "longitude": -0.119687694895925,
+          "cadastralReference": "03048A011000200000XH",
+          "address": "Polígono 11 Parcela 20 COLOMER. CALLOSA D'EN SARRIA (ALICANTE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2024-17545",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Política Territorial y Memoria Democrática",
+      "title": "Resolución de la Delegación del Gobierno de la Región de Murcia por la que se convoca el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por la línea de evacuación a 132 kV «SET Balbona-SET La Alquería» y de la línea de evacuación a 400 kV «SET La Alquería-SET Peñarrubia REE» del proyecto de la planta solar fotovoltaica Balbona, de 130,606 MW de potencia instalada, y su infraestructura de evacuación, en el término municipal de Jumilla, en la provincia de Murcia. Expte. PFot-264.",
+      "datePublication": "20240515",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2024-17545",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-17545",
+      "urlPdf": "https://www.boe.es/boe/dias/2024/05/15/pdfs/BOE-B-2024-17545.pdf",
+      "matches": {
+        "cadastralCount": 25,
+        "coordinatesCount": 0,
+        "parcelsCount": 31,
+        "cadastralReferences": [
+          {
+            "code": "30022A166001080000FF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "166",
+              "parcel": "108"
+            },
+            "isValidChecksum": true,
+            "context": "...ervidumbre Temporal accesos (m2) Fecha Hora 264-1 1 166 108 30022A166001080000FF CAPELLANÍA INVESTMENTS S.L AP-01 77,44 81,2163 696,45 441,7...",
+            "coordinates": {
+              "latitude": 38.513304747779,
+              "longitude": -1.40858675777073,
+              "address": "Polígono 166 Parcela 108 LA CAPELLANIA. JUMILLA (MURCIA)"
+            }
+          },
+          {
+            "code": "30022A170000930000FK",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "170",
+              "parcel": "93"
+            },
+            "isValidChecksum": true,
+            "context": "...441,74 AP-01 113,83 1225,00 13/06/2024 13:45 264-2 3 170 93 30022A170000930000FK PROGEAGRO SERVICIOS DE INGENIERIA SL AP-02 82,26 213,0879 2...",
+            "coordinates": {
+              "latitude": 38.5157057476301,
+              "longitude": -1.40774098020262,
+              "address": "Polígono 170 Parcela 93 PUNTILLA. JUMILLA (MURCIA)"
+            }
+          },
+          {
+            "code": "30022A170000920000FO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "170",
+              "parcel": "92"
+            },
+            "isValidChecksum": true,
+            "context": "...1149,63 AP-02 890,37 1225,00 13/06/2024 9:00 264-3 4 170 92 30022A170000920000FO MARÍA DOLORES GÓMEZ VILLORA AP-03 79,21 248,8751 3845,6 134...",
+            "coordinates": {
+              "latitude": 38.516800400885,
+              "longitude": -1.40664568952857,
+              "address": "Polígono 170 Parcela 92 PUNTILLA. JUMILLA (MURCIA)"
+            }
+          },
+          {
+            "code": "30022A170000840000FP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "170",
+              "parcel": "84"
+            },
+            "isValidChecksum": true,
+            "context": "...1345,48 AP-03 356,93 1225,00 13/06/2024 9:30 264-7 5 170 84 30022A170000840000FP PROGEAGRO SERVICIOS DE INGENIERIA SL AP-04 20,7 226,5001 34...",
+            "coordinates": {
+              "latitude": 38.5174533168386,
+              "longitude": -1.40305289364168,
+              "address": "Polígono 170 Parcela 84 PUNTILLA. JUMILLA (MURCIA)"
+            }
+          },
+          {
+            "code": "30022A170000830000FQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "170",
+              "parcel": "83"
+            },
+            "isValidChecksum": true,
+            "context": "...1225,25 AP-04 410,19 1225,00 13/06/2024 9:00 264-8 6 170 83 30022A170000830000FQ FRUTAS DEL GUADALENTIN SL AP-05 AP-06 121,09 676,5572 11716...",
+            "coordinates": {
+              "latitude": 38.5174746765777,
+              "longitude": -1.3983715329313,
+              "address": "Polígono 170 Parcela 83 PUNTILLA. JUMILLA (MURCIA)"
+            }
+          },
+          {
+            "code": "30022A169000270000FA",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "27"
+            },
+            "isValidChecksum": true,
+            "context": "...AP-05; AP-06 3153,76 2450,00 13/06/2024 9:45 264-9 7 169 27 30022A169000270000FA FRUTAS DEL GUADALENTIN SL AP-07 85,56 145,6713 1892,61 786,..."
+          },
+          {
+            "code": "30022A169000280000FB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "28"
+            },
+            "isValidChecksum": true,
+            "context": "...786,32 AP-07 262,53 1225,00 13/06/2024 9:45 264-10 8 169 28 30022A169000280000FB FRUTAS DEL GUADALENTIN SL - - 6,294 143,61 69,97 AP-07 25,1..."
+          },
+          {
+            "code": "30022A169000290000FY",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "29"
+            },
+            "isValidChecksum": true,
+            "context": "...143,61 69,97 AP-07 25,18 - 13/06/2024 9:45 264-11 9 169 29 30022A169000290000FY FRUTAS DEL GUADALENTIN SL - - 136,8814 2905,87 681,8 AP-07..."
+          },
+          {
+            "code": "30022A169000250000FH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "25"
+            },
+            "isValidChecksum": true,
+            "context": "...05,87 681,8 AP-07 547,53 - 13/06/2024 9:45 264-12 10 169 25 30022A169000250000FH FRUTAS DEL GUADALENTIN SL - - 9,9152 231,08 78,13 AP-07 39,..."
+          },
+          {
+            "code": "30022A169000350000FP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "35"
+            },
+            "isValidChecksum": true,
+            "context": "...231,08 78,13 AP-07 39,66 - 13/06/2024 9:45 264-13 12 169 35 30022A169000350000FP JUAN NAVARRO AGUEDA AP-08 58,52 187,3225 2889,47 925,04 AP-..."
+          },
+          {
+            "code": "30022A169000210000FE",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "21"
+            },
+            "isValidChecksum": true,
+            "context": "...08; AP-09 1089,43 1213,41 13/06/2024 10:30 264-14 13 169 21 30022A169000210000FE HEREDEROS DE JUAN HERRERO GARCÍA - - - 40,2 88,26 - - 11,59..."
+          },
+          {
+            "code": "30022A169000360000FL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "36"
+            },
+            "isValidChecksum": true,
+            "context": "...- - 40,2 88,26 - - 11,59 13/06/2024 10:45 264-15 14 169 36 30022A169000360000FL EUSEBIO ROS CÁNOVAS AP-09 96,43 394,57 6374,39 2131,63 AP-0..."
+          },
+          {
+            "code": "30022A169000450000FR",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "45"
+            },
+            "isValidChecksum": true,
+            "context": "...1,63 AP-09 715,30 1225,00 13/06/2024 11:00 264-18 15 169 45 30022A169000450000FR HEREDEROS AGUSTÍN CUTILLAS NAVARRO AP-10 96,43 117,6299 131..."
+          },
+          {
+            "code": "30022A169000440000FK",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "44"
+            },
+            "isValidChecksum": true,
+            "context": "...,92 AP-10 1024,22 1225,00 13/06/2024 11:15 264-19 16 169 44 30022A169000440000FK NATALIA CRUZ CUTILLAS ABELLAN - - 113,8404 1640,63 612,45 -..."
+          },
+          {
+            "code": "30022A169000430000FO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "43"
+            },
+            "isValidChecksum": true,
+            "context": "...8404 1640,63 612,45 - - - 13/06/2024 11:30 264-20 17 169 43 30022A169000430000FO LEOPOLDO CUTILLAS GARCÍA AP-11 109,2 111,5856 1227,99 600,6..."
+          },
+          {
+            "code": "30022A169000420000FM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "169",
+              "parcel": "42"
+            },
+            "isValidChecksum": true,
+            "context": "...0,67 AP-11 169,58 1225,00 13/06/2024 11:45 264-21 18 169 42 30022A169000420000FM HEREDEROS FEDERICO CUTILLAS NAVARRO - - 16,2836 259,99 95,4..."
+          },
+          {
+            "code": "30022A217000010000MS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "1"
+            },
+            "isValidChecksum": true,
+            "context": "...16,2836 259,99 95,44 - - - 13/06/2024 12:00 264-22 22 217 1 30022A217000010000MS CASTILLO DE LUZON, S.L. - - 136,7226 2763,87 736,35 - - - 1..."
+          },
+          {
+            "code": "30022A217000020000MZ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "2"
+            },
+            "isValidChecksum": true,
+            "context": "...,7226 2763,87 736,35 - - - 13/06/2024 12:15 264-23 24 217 2 30022A217000020000MZ CASTILLO DE LUZON, S.L. AP-12 AP-13 218,41 569,8805 10897,7..."
+          },
+          {
+            "code": "30022A217000030000MU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "3"
+            },
+            "isValidChecksum": true,
+            "context": "...-12; AP-13 1022,11 2450,00 13/06/2024 12:15 264-24 26 217 3 30022A217000030000MU CASTILLO DE LUZON, S.L. - - 48,2318 962,27 229,2 AP-14 551,..."
+          },
+          {
+            "code": "30022A217000040000MH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "4"
+            },
+            "isValidChecksum": true,
+            "context": "...27 229,2 AP-14 551,98 5,23 13/06/2024 12:15 264-25 27 217 4 30022A217000040000MH GIL CUTILLAS S.L AP-14 AP-15 AP-16 207,17 854,7269 14924,68..."
+          },
+          {
+            "code": "30022A217000670000MU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "67"
+            },
+            "isValidChecksum": true,
+            "context": "...-15; AP-16 563,77 3669,77 13/06/2024 13:30 264-26 29 217 67 30022A217000670000MU ALFONSO BARNUEVO PEREZ DE LOS COBOS AP-17 AP-18 AP-19 AP-20..."
+          },
+          {
+            "code": "30022A217000650000MS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "217",
+              "parcel": "65"
+            },
+            "isValidChecksum": true,
+            "context": "...T), AP-21 3106,69 6125,00 13/06/2024 12:45 264-27 30 217 65 30022A217000650000MS ALFONSO BARNUEVO PEREZ DE LOS COBOS AP-22 AP-23 AP-24 601,5..."
+          },
+          {
+            "code": "30022A015002760000TH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "15",
+              "parcel": "276"
+            },
+            "isValidChecksum": true,
+            "context": "...23, AP-24 2509,57 3675,00 13/06/2024 12:45 264-28 32 15 276 30022A015002760000TH ALFONSO BARNUEVO PEREZ DE LOS COBOS AP-25 AP-26 AP-27 AP-28..."
+          },
+          {
+            "code": "30022A014002840000TM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "14",
+              "parcel": "284"
+            },
+            "isValidChecksum": true,
+            "context": "...28, AP-29 2425,86 6125,00 13/06/2024 12:45 264-29 34 14 284 30022A014002840000TM RED ELÉCTRICA ESPAÑA, S.A.U AP-30 73,1 54,2 530,04 284,56 A..."
+          },
+          {
+            "code": "30022A014002820000TT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "30",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "14",
+              "parcel": "282"
+            },
+            "isValidChecksum": true,
+            "context": "...72,78 AP-01 529,17 1600,00 13/06/2024 13:15 264-31 2 14 282 30022A014002820000TT GIL CUTILLAS S.L AP-02 131,79 83,09 1669,25 732,03 AP-02 56..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "1",
+            "municipality": null,
+            "polygon": "166",
+            "parcel": "108",
+            "cadastralReference": "30022A166001080000FF",
+            "owner": "CAPELLANÍA INVESTMENTS S.L",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "3",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "93",
+            "cadastralReference": "30022A170000930000FK",
+            "owner": "PROGEAGRO SERVICIOS DE INGENIERIA SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "92",
+            "cadastralReference": "30022A170000920000FO",
+            "owner": "MARÍA DOLORES GÓMEZ VILLORA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "92",
+            "cadastralReference": "30022A170000920000FO",
+            "owner": "JOSE MARÍA GÓMEZ VILLORA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "92",
+            "cadastralReference": "30022A170000920000FO",
+            "owner": "MARÍA CONCEPCIÓN GOMEZ VILLORA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "92",
+            "cadastralReference": "30022A170000920000FO",
+            "owner": "JERÓNIMO ENRIQUE GÓMEZ VILLORA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "5",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "84",
+            "cadastralReference": "30022A170000840000FP",
+            "owner": "PROGEAGRO SERVICIOS DE INGENIERIA SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "6",
+            "municipality": null,
+            "polygon": "170",
+            "parcel": "83",
+            "cadastralReference": "30022A170000830000FQ",
+            "owner": "FRUTAS DEL GUADALENTIN SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "7",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "27",
+            "cadastralReference": "30022A169000270000FA",
+            "owner": "FRUTAS DEL GUADALENTIN SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "8",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "28",
+            "cadastralReference": "30022A169000280000FB",
+            "owner": "FRUTAS DEL GUADALENTIN SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "9",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "29",
+            "cadastralReference": "30022A169000290000FY",
+            "owner": "FRUTAS DEL GUADALENTIN SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "10",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "25",
+            "cadastralReference": "30022A169000250000FH",
+            "owner": "FRUTAS DEL GUADALENTIN SL",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "12",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "35",
+            "cadastralReference": "30022A169000350000FP",
+            "owner": "JUAN NAVARRO AGUEDA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "13",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "21",
+            "cadastralReference": "30022A169000210000FE",
+            "owner": "HEREDEROS DE JUAN HERRERO GARCÍA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "14",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "36",
+            "cadastralReference": "30022A169000360000FL",
+            "owner": "EUSEBIO ROS CÁNOVAS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "14",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "36",
+            "cadastralReference": "30022A169000360000FL",
+            "owner": "MARÍA DE LOS ÁNGELES ROS CÁNOVAS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "14",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "36",
+            "cadastralReference": "30022A169000360000FL",
+            "owner": "SEVERO FRANCISCO ROS CÁNOVAS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "15",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "45",
+            "cadastralReference": "30022A169000450000FR",
+            "owner": "HEREDEROS AGUSTÍN CUTILLAS NAVARRO",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "16",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "44",
+            "cadastralReference": "30022A169000440000FK",
+            "owner": "NATALIA CRUZ CUTILLAS ABELLAN",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "17",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "43",
+            "cadastralReference": "30022A169000430000FO",
+            "owner": "LEOPOLDO CUTILLAS GARCÍA",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "18",
+            "municipality": null,
+            "polygon": "169",
+            "parcel": "42",
+            "cadastralReference": "30022A169000420000FM",
+            "owner": "HEREDEROS FEDERICO CUTILLAS NAVARRO",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "22",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "1",
+            "cadastralReference": "30022A217000010000MS",
+            "owner": "CASTILLO DE LUZON, S.L.",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "24",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "2",
+            "cadastralReference": "30022A217000020000MZ",
+            "owner": "CASTILLO DE LUZON, S.L.",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "26",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "3",
+            "cadastralReference": "30022A217000030000MU",
+            "owner": "CASTILLO DE LUZON, S.L.",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "27",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "4",
+            "cadastralReference": "30022A217000040000MH",
+            "owner": "GIL CUTILLAS S.L",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "29",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "67",
+            "cadastralReference": "30022A217000670000MU",
+            "owner": "ALFONSO BARNUEVO PEREZ DE LOS COBOS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "30",
+            "municipality": null,
+            "polygon": "217",
+            "parcel": "65",
+            "cadastralReference": "30022A217000650000MS",
+            "owner": "ALFONSO BARNUEVO PEREZ DE LOS COBOS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "32",
+            "municipality": null,
+            "polygon": "15",
+            "parcel": "276",
+            "cadastralReference": "30022A015002760000TH",
+            "owner": "ALFONSO BARNUEVO PEREZ DE LOS COBOS",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "34",
+            "municipality": null,
+            "polygon": "14",
+            "parcel": "284",
+            "cadastralReference": "30022A014002840000TM",
+            "owner": "RED ELÉCTRICA ESPAÑA, S.A.U",
+            "use": null,
+            "surface": "13/06/2024",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "1",
+            "municipality": null,
+            "polygon": "14",
+            "parcel": "284",
+            "cadastralReference": "30022A014002840000TM",
+            "owner": "RED ELÉCTRICA ESPAÑA, S.A.U",
+            "use": null,
+            "surface": "1600,00",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "2",
+            "municipality": null,
+            "polygon": "14",
+            "parcel": "282",
+            "cadastralReference": "30022A014002820000TT",
+            "owner": "GIL CUTILLAS S.L",
+            "use": null,
+            "surface": "1600,00",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 38.513304747779,
+          "longitude": -1.40858675777073,
+          "cadastralReference": "30022A166001080000FF",
+          "address": "Polígono 166 Parcela 108 LA CAPELLANIA. JUMILLA (MURCIA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.5157057476301,
+          "longitude": -1.40774098020262,
+          "cadastralReference": "30022A170000930000FK",
+          "address": "Polígono 170 Parcela 93 PUNTILLA. JUMILLA (MURCIA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.516800400885,
+          "longitude": -1.40664568952857,
+          "cadastralReference": "30022A170000920000FO",
+          "address": "Polígono 170 Parcela 92 PUNTILLA. JUMILLA (MURCIA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.5174533168386,
+          "longitude": -1.40305289364168,
+          "cadastralReference": "30022A170000840000FP",
+          "address": "Polígono 170 Parcela 84 PUNTILLA. JUMILLA (MURCIA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.5174746765777,
+          "longitude": -1.3983715329313,
+          "cadastralReference": "30022A170000830000FQ",
+          "address": "Polígono 170 Parcela 83 PUNTILLA. JUMILLA (MURCIA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}

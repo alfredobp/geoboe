@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2024-10-16",
+    "analyzedAt": "2026-10-18T16:19:56.366Z",
+    "durationSeconds": 1.4,
+    "totalAnnouncementsAnalyzed": 62,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 4,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2024-202-27",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Justicia, Administración Local y Función Pública",
+      "title": "Orden de 8 de octubre de 2024, por la que se establecen, mediante actuaciones de deslinde y de replanteo, los datos identificativos de la línea delimitadora entre los términos municipales de La Carlota y de La Victoria en su enclave de Obra Pía, ambos en la provincia de Córdoba.",
+      "datePublication": "16/10/2024",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2024/202/BOJA24-202-00005-52202-01_00309150.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2024/202/BOJA24-202-00005-52202-01_00309150.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 4,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": -4.881486453,
+              "y": 334059.94
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": -4.879678606,
+              "y": 334225.9
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": -4.877615302,
+              "y": 334422.16
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": -4.875047443,
+              "y": 334662.85
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}

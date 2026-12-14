@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-10-02",
+    "analyzedAt": "2026-10-18T16:20:24.440Z",
+    "durationSeconds": 1.6,
+    "totalAnnouncementsAnalyzed": 55,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 6,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-192-84",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Universidad, Industria, Energía e Innovación",
+      "title": "Anuncio de 8 de septiembre de 2026, de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Sevilla, por el que se convoca para el levantamiento de actas previas a la ocupación de determinadas fincas afectadas por la construcción de las infraestructuras eléctricas de evacuación asociada a la instalación de generación de energía eléctrica. (PP. 1787/2026).",
+      "datePublication": "02/10/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/192/BOJA26-192-00003-12038-01_00343268.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/192/BOJA26-192-00003-12038-01_00343268.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 6,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "168",
+            "cadastralReference": null,
+            "owner": "Dolores Sánchez ExpósitoFrancisco Sánchez ExpósitoLaura Sánchez Serrano",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "210",
+            "cadastralReference": null,
+            "owner": "Manuel Torres Castillo",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "167",
+            "cadastralReference": null,
+            "owner": "Herederos de José María Rodríguez DebeMaría Torres López",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "166",
+            "cadastralReference": null,
+            "owner": "José Arcos Payán",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "211",
+            "cadastralReference": null,
+            "owner": "Herederos de Francisco Valero RojasConsolación Florindo DuránSoraya Valero Florindo",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Utrera",
+            "polygon": "12",
+            "parcel": "212",
+            "cadastralReference": null,
+            "owner": "Explotaciones Agrícolas Ayala, S.L.",
+            "use": null,
+            "surface": "02/12/26",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}

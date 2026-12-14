@@ -1,0 +1,81 @@
+name: Actualizar datos diarios (BOE, BOJA, BOP Cádiz)
+
+on:
+  schedule:
+    # De lunes a sábado a las 08:30 UTC (09:30/10:30 hora peninsular española)
+    - cron: '30 8 * * 1-6'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Fecha a analizar (YYYY-MM-DD). Déjalo vacío para hoy.'
+        required: false
+        default: ''
+      source:
+        description: 'Boletín a analizar'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - boe
+          - boja
+          - bop-cadiz
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Ejecutar Boelizer
+        env:
+          INPUT_DATE: ${{ github.event.inputs.date }}
+          INPUT_SOURCE: ${{ github.event.inputs.source || 'all' }}
+        run: |
+          DATE_ARG=""
+          if [ -n "$INPUT_DATE" ]; then
+            DATE_ARG="--date $INPUT_DATE"
+          fi
+
+          if [ "$INPUT_SOURCE" = "all" ] || [ "$INPUT_SOURCE" = "boe" ]; then
+            echo "=== Analizando BOE ==="
+            node index.js --source boe --geo $DATE_ARG || echo "Aviso: BOE sin datos o error recuperable"
+          fi
+
+          if [ "$INPUT_SOURCE" = "all" ] || [ "$INPUT_SOURCE" = "boja" ]; then
+            echo "=== Analizando BOJA ==="
+            node index.js --source boja --geo $DATE_ARG || echo "Aviso: BOJA sin datos o error recuperable"
+          fi
+
+          if [ "$INPUT_SOURCE" = "all" ] || [ "$INPUT_SOURCE" = "bop-cadiz" ]; then
+            echo "=== Analizando BOP Cádiz ==="
+            node index.js --source bop-cadiz --geo $DATE_ARG || echo "Aviso: BOP Cádiz sin datos o error recuperable"
+          fi
+
+      - name: Regenerar manifest.json
+        run: npm run manifest
+
+      - name: Commit y push de nuevos resultados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --staged --quiet; then
+            echo "No hay cambios nuevos en output/."
+          else
+            git commit -m "chore(data): actualizar boletines $(date -u +'%Y-%m-%d')"
+            git push
+          fi

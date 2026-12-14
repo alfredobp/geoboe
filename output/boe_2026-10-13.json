@@ -1,0 +1,765 @@
+{
+  "metadata": {
+    "date": "2026-10-13",
+    "sumarioId": "BOE-S-20261013",
+    "analyzedAt": "2026-10-18T16:05:06.105Z",
+    "durationSeconds": 13.4,
+    "totalAnnouncementsAnalyzed": 168,
+    "totalMatchingAnnouncements": 11,
+    "totalCadastralReferencesFound": 19,
+    "totalCoordinatesFound": 10,
+    "totalParcelsInTablesFound": 3,
+    "totalGeolocatedPoints": 15,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-21288",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 9 de junio de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Denia n.º 2, por la que se suspende la inscripción de la extinción del régimen de multipropiedad por cuotas indivisas interesada sobre unas fincas registrales.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21288",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21288",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-A-2026-21288.pdf",
+      "matches": {
+        "cadastralCount": 4,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "1613001BD5011S0004TY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Denia n.º 2 (CRU: 03055000410745). Referencia catastral: 1613001BD5011S0004TY. 2) Urbana: número cinco. Vivienda dúplex, tipo B, situada...",
+            "coordinates": {
+              "latitude": 38.8242048123969,
+              "longitude": 0.136633784347028,
+              "address": "CL OSSA MAJOR 1 N2-11 DENIA (ALICANTE)"
+            }
+          },
+          {
+            "code": "1613001BD5011S0005YU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Denia n.º 2 (CRU: 03055000410769). Referencia catastral: 1613001BD5011S0005YU. 3) Urbana. Componente número seis. Vivienda dúplex, tipo B...",
+            "coordinates": {
+              "latitude": 38.8242048123969,
+              "longitude": 0.136633784347028,
+              "address": "CL OSSA MAJOR 1 N2-11 DENIA (ALICANTE)"
+            }
+          },
+          {
+            "code": "1613001BD5011S0006UI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Denia n.º2 (CRU: 03055000410783). Referencia catastral: 1613001BD5011S0006UI. 4) Urbana: Componente número siete. Vivienda dúplex, tipo...",
+            "coordinates": {
+              "latitude": 38.8242048123969,
+              "longitude": 0.136633784347028,
+              "address": "CL OSSA MAJOR 1 N2-11 DENIA (ALICANTE)"
+            }
+          },
+          {
+            "code": "1613001BD5011S0007IO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Denia n.º 2 (CRU: 03055000410806). Referencia catastral: 1613001BD5011S0007IO. 5) Urbana: Componente número ocho. Vivienda dúplex, tipo B...",
+            "coordinates": {
+              "latitude": 38.8242048123969,
+              "longitude": 0.136633784347028,
+              "address": "CL OSSA MAJOR 1 N2-11 DENIA (ALICANTE)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 38.8242048123969,
+          "longitude": 0.136633784347028,
+          "cadastralReference": "1613001BD5011S0004TY",
+          "address": "CL OSSA MAJOR 1 N2-11 DENIA (ALICANTE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-21290",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 9 de junio de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por la registradora de la propiedad accidental de Almería n.º 3, por la que se deniega la inscripción de la georreferenciación de una finca y la consiguiente declaración de obra nueva, por haberse presentado alegaciones en el expediente del artículo 199 de la Ley Hipotecaria tramitado para inscribir la georreferenciación de la finca.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21290",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21290",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-A-2026-21290.pdf",
+      "matches": {
+        "cadastralCount": 3,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "0923305WF7802S0001WT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...día con la identidad de la parcela catastral con referencia 0923305WF7802S0001WT. La finca tenía una superficie en Registro de 157 metros cu...",
+            "coordinates": {
+              "latitude": 36.8820998957366,
+              "longitude": -2.20515578836529,
+              "address": "CL REAL (VS) 27 NIJAR (ALMERÍA)"
+            }
+          },
+          {
+            "code": "0923306WT7802S0001AT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...ción reivindicativa sobre la finca con referencia catastral 0923306WT7802S0001AT, y de manera específica sobre un cerramiento que M. M. C. h..."
+          },
+          {
+            "code": "0923306WF7802S0001AT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...nde con la identidad de la parcela catastral con referencia 0923306WF7802S0001AT y que existe un pleito judicial pendiente, por el ejercicio...",
+            "coordinates": {
+              "latitude": 36.8819471657585,
+              "longitude": -2.20515198549798,
+              "address": "CL REAL (VS) 23 NIJAR (ALMERÍA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 36.8820998957366,
+          "longitude": -2.20515578836529,
+          "cadastralReference": "0923305WF7802S0001WT",
+          "address": "CL REAL (VS) 27 NIJAR (ALMERÍA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 36.8819471657585,
+          "longitude": -2.20515198549798,
+          "cadastralReference": "0923306WF7802S0001AT",
+          "address": "CL REAL (VS) 23 NIJAR (ALMERÍA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-21296",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 10 de junio de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Cervera de Pisuerga, por la que se suspende la inmatriculación de una finca, constando oposición expresa de ayuntamiento que alega invasión del dominio público municipal.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-21296",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21296",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-A-2026-21296.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "7684402UN9478S0001PE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...do la inmatriculación de una finca con referencia catastral 7684402UN9478S0001PE. II Presentada dicha escritura en el Registro de la Propied...",
+            "coordinates": {
+              "latitude": 42.8800601150855,
+              "longitude": -4.25449316189264,
+              "address": "CL ALTA             ORBO 1 BRAÑOSERA (PALENCIA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 42.8800601150855,
+          "longitude": -4.25449316189264,
+          "cadastralReference": "7684402UN9478S0001PE",
+          "address": "CL ALTA             ORBO 1 BRAÑOSERA (PALENCIA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-33255",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Hacienda",
+      "title": "Anuncio de la Delegación Especial de Economía y Hacienda de la Comunidad Valenciana-Valencia (Unidad de Patrimonio del Estado), en relación con el expediente de venta de un inmueble patrimonial de la Administración General del Estado.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33255",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33255",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33255.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "46215A139002990000PW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "46",
+              "municipalityCode": "215",
+              "sector": "A",
+              "polygon": "139",
+              "parcel": "299"
+            },
+            "isValidChecksum": true,
+            "context": "...al según Catastro en vigor de 998 m²., referencia catastral 46215A139002990000PW, encontrándose actualmente ocupado por un tercero. Mediante...",
+            "coordinates": {
+              "latitude": 39.497888776822,
+              "longitude": -1.20286389283924,
+              "address": "Polígono 139 Parcela 299 PINA. REQUENA (VALENCIA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 39.497888776822,
+          "longitude": -1.20286389283924,
+          "cadastralReference": "46215A139002990000PW",
+          "address": "Polígono 139 Parcela 299 PINA. REQUENA (VALENCIA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-33256",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Hacienda",
+      "title": "Resolución de la Delegación Especial de Economía y Hacienda en Madrid, por la que se convocan cuatro subastas sucesivas al alza, mediante el procedimiento de presentación de ofertas en sobre cerrado, de inmuebles procedentes de abintestatos de titularidad de la Administración General del Estado.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33256",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33256",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33256.pdf",
+      "matches": {
+        "cadastralCount": 6,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "9648614VK3794H0002YM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...igo Registral Único: 28091000746025 - Referencia catastral: 9648614VK3794H0002YM. - Cargas registrales: Libre de cargas. - Etiqueta de Efici...",
+            "coordinates": {
+              "latitude": 40.4201867674606,
+              "longitude": -3.71271466615717,
+              "address": "CL BAILEN 9 MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "8726405VK3782F0010OK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...go Registral Único: 28106000567218. - Referencia catastral: 8726405VK3782F0010OK. - Cargas registrales: NO hay cargas registradas. - Etiquet...",
+            "coordinates": {
+              "latitude": 40.4005372828408,
+              "longitude": -3.72341551553682,
+              "address": "PS SAN ILLAN 25 MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "1329318VK4712G0005EO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...go Registral Único: 28090000086261. - Referencia catastral: 1329318VK4712G0005EO. - Cargas registrales: Afección fiscal consignada al margen...",
+            "coordinates": {
+              "latitude": 40.4038369456898,
+              "longitude": -3.69323715941004,
+              "address": "PS DELICIAS 35 MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "8902645VK3880B0009RQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...go Registral Único: 28136000060259. - Referencia catastral: 8902645VK3880B0009RQ. - Cargas registrales: SERVIDUMBRE perpetua a favor de Saco...",
+            "coordinates": {
+              "latitude": 40.468484050542,
+              "longitude": -3.72226414511816,
+              "address": "CL SAN GERARDO 36 MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "0687702VK4708F0012MP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...go Registral Único: 28038000409208. - Referencia catastral: 0687702VK4708F0012MP. - Cargas registrales: Libre de cargas. - Etiqueta de Efici...",
+            "coordinates": {
+              "latitude": 40.4553609710598,
+              "longitude": -3.7010076487324,
+              "address": "CL CORUÑA 12 MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "9648613VK3794H",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...erecha o sea al levante, con pared medianera de la finca de referencia catastral 9648613VK3794H a la que se accede por la calle Bailén número 11 y al fondo...",
+            "coordinates": {
+              "latitude": 40.4201304219664,
+              "longitude": -3.71272102558092,
+              "address": "CL BAILEN 11 MADRID (MADRID)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 40.4201867674606,
+          "longitude": -3.71271466615717,
+          "cadastralReference": "9648614VK3794H0002YM",
+          "address": "CL BAILEN 9 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.4005372828408,
+          "longitude": -3.72341551553682,
+          "cadastralReference": "8726405VK3782F0010OK",
+          "address": "PS SAN ILLAN 25 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.4038369456898,
+          "longitude": -3.69323715941004,
+          "cadastralReference": "1329318VK4712G0005EO",
+          "address": "PS DELICIAS 35 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.468484050542,
+          "longitude": -3.72226414511816,
+          "cadastralReference": "8902645VK3880B0009RQ",
+          "address": "CL SAN GERARDO 36 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.4553609710598,
+          "longitude": -3.7010076487324,
+          "cadastralReference": "0687702VK4708F0012MP",
+          "address": "CL CORUÑA 12 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.4201304219664,
+          "longitude": -3.71272102558092,
+          "cadastralReference": "9648613VK3794H",
+          "address": "CL BAILEN 11 MADRID (MADRID)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-33272",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del inicio del trámite de competencia de proyectos para aprovechamiento de 550 l/s de agua del río Azúmara, en A Acea parroquia Coea (San Salvador), término municipal de Castro de Rei (Lugo), para riego y molinería.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33272",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33272",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33272.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 627439,
+            "y": 4786033,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas (UTM-ETRS89): X: 627.439; Y: 4.786.033",
+            "context": "...lvador) Término Municipal y Provincia: Castro de Rei (Lugo) Coordenadas (UTM-ETRS89): X: 627.439; Y: 4.786.033 De conformidad con lo dispuesto en el artículo 105 del Regl..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-33275",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de novación y modificación de características de la concesión para aprovechamiento de 0,032 l/s de agua procedente de un pozo, sito en la finca Zarra das Llanadas, en el lugar de Vilar do Monte, parroquia de Santa Baia de Búbal (Santa Baia) del término municipal de Carballedo (Lugo) para usos domésticos.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33275",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33275",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33275.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 596505,
+            "y": 4705262,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas (UTM-ETRS89): X=596.505 Y=4.705.262",
+            "context": "...anta Baia) Término Municipal y Provincia: Carballedo (Lugo) Coordenadas (UTM-ETRS89): X=596.505 Y=4.705.262 Breve descripción de las obras y finalidad: La captación se..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-33277",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 0,218 l/s de agua procedente de 6 pozos y 2 balsas en la finca Carballeira, parroquia de Bascuas (Santa María), en el término municipal de Lugo, para uso industrial y sanitario.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33277",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33277",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33277.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 7,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 626771,
+            "y": 4763588,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas (UTM-ETRS89): Pozo A X = 626.771 Y = 4.763.588",
+            "context": "...as (Santa María) Término Municipal y Provincia: Lugo (Lugo) Coordenadas (UTM-ETRS89): Pozo A X = 626.771 Y = 4.763.588; Pozo B X = 626.792 Y = 4.763.514; Pozo C X = 626.754 Y = 4..."
+          },
+          {
+            "type": "UTM",
+            "x": 626792,
+            "y": 4763514,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 626.792 Y = 4.763.514",
+            "context": "...adas (UTM-ETRS89): Pozo A X = 626.771 Y = 4.763.588; Pozo B X = 626.792 Y = 4.763.514; Pozo C X = 626.754 Y = 4.763.529; Pozo D X = 626.893 Y = 4..."
+          },
+          {
+            "type": "UTM",
+            "x": 626754,
+            "y": 4763529,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 626.754 Y = 4.763.529",
+            "context": "...771 Y = 4.763.588; Pozo B X = 626.792 Y = 4.763.514; Pozo C X = 626.754 Y = 4.763.529; Pozo D X = 626.893 Y = 4.763.686; Pozo E X = 626.896 Y = 4..."
+          },
+          {
+            "type": "UTM",
+            "x": 626893,
+            "y": 4763686,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 626.893 Y = 4.763.686",
+            "context": "...792 Y = 4.763.514; Pozo C X = 626.754 Y = 4.763.529; Pozo D X = 626.893 Y = 4.763.686; Pozo E X = 626.896 Y = 4.763.655 (2 pozos); Pluvial 1 X =..."
+          },
+          {
+            "type": "UTM",
+            "x": 626896,
+            "y": 4763655,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 626.896 Y = 4.763.655",
+            "context": "...754 Y = 4.763.529; Pozo D X = 626.893 Y = 4.763.686; Pozo E X = 626.896 Y = 4.763.655 (2 pozos); Pluvial 1 X = 627.148 Y = 4.764.040; Pluvial 2 X..."
+          },
+          {
+            "type": "UTM",
+            "x": 627148,
+            "y": 4764040,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 627.148 Y = 4.764.040",
+            "context": "....686; Pozo E X = 626.896 Y = 4.763.655 (2 pozos); Pluvial 1 X = 627.148 Y = 4.764.040; Pluvial 2 X = 627.029 Y = 4.763.748 Breve descripción de l..."
+          },
+          {
+            "type": "UTM",
+            "x": 627029,
+            "y": 4763748,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 627.029 Y = 4.763.748",
+            "context": "...5 (2 pozos); Pluvial 1 X = 627.148 Y = 4.764.040; Pluvial 2 X = 627.029 Y = 4.763.748 Breve descripción de las obras y finalidad: La derivación d..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-33283",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 2,10 l/s de aguas a derivar del río Tajo, con destino a riego, en el término municipal de El Carpio de Tajo (Toledo.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33283",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33283",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33283.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 373557,
+            "y": 4412845,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de toma: X: 373.557; Y: 4.412.845",
+            "context": "...Potencia instalada: 24 CV. Periodo de la concesión: 25 años Coordenadas UTM Datum ETRS89 del punto de toma: X: 373.557; Y: 4.412.845 del huso 30 Título del derecho: Concesión otorgada por reso..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-33284",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Demarcación de Costas en Murcia de Información Pública sobre la concesión transitoria de ocupación de dominio público marítimo-terrestre con destino a mantenimiento de instalaciones fijas. Referencia CNC02/26/30/0013.",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33284",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33284",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33284.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "8902502XG5680S",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...o a la legislación transitoria de costas, de la parcela con referencia catastral 8902502XG5680S, ubicada en Camino Colonias 16, 30868, Isla Plana, en el té...",
+            "coordinates": {
+              "latitude": 37.5740585634887,
+              "longitude": -1.20142228540033,
+              "address": "CM COLONIAS, LAS-ISLA PLANA 16 CARTAGENA (CARTAGENA) (MURCIA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 37.5740585634887,
+          "longitude": -1.20142228540033,
+          "cadastralReference": "8902502XG5680S",
+          "address": "CM COLONIAS, LAS-ISLA PLANA 16 CARTAGENA (CARTAGENA) (MURCIA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-33293",
+      "section": "5",
+      "epigraph": null,
+      "department": "Administración Local",
+      "title": "Anuncio del Ayuntamiento de Mayalde por el que se somete a información pública la relación de determinados bienes y derechos afectados y se procede a convocar al levantamiento de las actas previas a la ocupación con motivo de la ejecución de la modificación del Proyecto Construcción de Emisario y EDAR de Mayalde (Zamora).",
+      "datePublication": "20261013",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-33293",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33293",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-B-2026-33293.pdf",
+      "matches": {
+        "cadastralCount": 3,
+        "coordinatesCount": 0,
+        "parcelsCount": 3,
+        "cadastralReferences": [
+          {
+            "code": "49128A50100454",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "49",
+              "municipalityCode": "128",
+              "sector": "A",
+              "polygon": "501",
+              "parcel": "454"
+            },
+            "isValidChecksum": null,
+            "context": "...Dominio m² Temporal m² Servidumbre paso/Acued. m² 1 501 454 49128A50100454 LABOR SECANO AYUNTAMIENTO DE MAYALDE 0 360 180 2 501 5263 4...",
+            "coordinates": {
+              "latitude": 41.2502844854796,
+              "longitude": -5.79067521191821,
+              "address": "Polígono 501 Parcela 454 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          },
+          {
+            "code": "49128A50105263",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "49",
+              "municipalityCode": "128",
+              "sector": "A",
+              "polygon": "501",
+              "parcel": "5263"
+            },
+            "isValidChecksum": null,
+            "context": "...4 LABOR SECANO AYUNTAMIENTO DE MAYALDE 0 360 180 2 501 5263 49128A50105263 LABOR SECANO ÁNGEL NIEVES GARCÍA 0 250 125 3 501 457 49128A...",
+            "coordinates": {
+              "latitude": 41.2497652400184,
+              "longitude": -5.78238436100952,
+              "address": "Polígono 501 Parcela 5263 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          },
+          {
+            "code": "49128A50100457",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "49",
+              "municipalityCode": "128",
+              "sector": "A",
+              "polygon": "501",
+              "parcel": "457"
+            },
+            "isValidChecksum": null,
+            "context": "...105263 LABOR SECANO ÁNGEL NIEVES GARCÍA 0 250 125 3 501 457 49128A50100457 LABOR SECANO MARIO ÁLVAREZ GARCÍA 3.316 0 0 Mayalde, 6 de o...",
+            "coordinates": {
+              "latitude": 41.2491792565342,
+              "longitude": -5.79009793071172,
+              "address": "Polígono 501 Parcela 457 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "1",
+            "municipality": null,
+            "polygon": "501",
+            "parcel": "454",
+            "cadastralReference": "49128A50100454",
+            "owner": "AYUNTAMIENTO DE MAYALDE",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.2502844854796,
+              "longitude": -5.79067521191821,
+              "address": "Polígono 501 Parcela 454 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          },
+          {
+            "fincaNumber": "2",
+            "municipality": null,
+            "polygon": "501",
+            "parcel": "5263",
+            "cadastralReference": "49128A50105263",
+            "owner": "ÁNGEL NIEVES GARCÍA",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.2497652400184,
+              "longitude": -5.78238436100952,
+              "address": "Polígono 501 Parcela 5263 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          },
+          {
+            "fincaNumber": "3",
+            "municipality": null,
+            "polygon": "501",
+            "parcel": "457",
+            "cadastralReference": "49128A50100457",
+            "owner": "MARIO ÁLVAREZ GARCÍA",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.2491792565342,
+              "longitude": -5.79009793071172,
+              "address": "Polígono 501 Parcela 457 LA NAVA. MAYALDE (ZAMORA)"
+            }
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 41.2502844854796,
+          "longitude": -5.79067521191821,
+          "cadastralReference": "49128A50100454",
+          "address": "Polígono 501 Parcela 454 LA NAVA. MAYALDE (ZAMORA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.2497652400184,
+          "longitude": -5.78238436100952,
+          "cadastralReference": "49128A50105263",
+          "address": "Polígono 501 Parcela 5263 LA NAVA. MAYALDE (ZAMORA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.2491792565342,
+          "longitude": -5.79009793071172,
+          "cadastralReference": "49128A50100457",
+          "address": "Polígono 501 Parcela 457 LA NAVA. MAYALDE (ZAMORA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}

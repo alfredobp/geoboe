@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "source": "BOP-CÁDIZ",
+    "date": "2024-12-16",
+    "analyzedAt": "2026-10-18T16:56:01.650Z",
+    "durationSeconds": 1.3,
+    "totalAnnouncementsAnalyzed": 18,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 1,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOP-CADIZ-184421",
+      "source": "BOP-CÁDIZ",
+      "section": "ADMINISTRACION LOCAL",
+      "department": "Ayuntamiento de Vejer de la Frontera",
+      "title": "Proyecto de actuación promovido por Belén López García.",
+      "datePublication": "2024-12-16",
+      "urlHtml": "https://www.bopcadiz.es/boletin/Boletin-numero-240-del-ano-2024/",
+      "urlPdf": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2024/12_diciembre/BOP240_16-12-24.pdf#page=6",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "11039A033005300000RJ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "039",
+              "sector": "A",
+              "polygon": "33",
+              "parcel": "530"
+            },
+            "isValidChecksum": true,
+            "context": "...e Vejer de la Frontera, parcela con Referencia Catastral nº 11039A033005300000RJ (polígono 33, parcela 530), Finca Registral nº 2.215, de la..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      }
+    }
+  ]
+}

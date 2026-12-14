@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "source": "BOP-CÁDIZ",
+    "date": "2026-09-02",
+    "analyzedAt": "2026-10-18T16:57:55.890Z",
+    "durationSeconds": 1.4,
+    "totalAnnouncementsAnalyzed": 13,
+    "totalMatchingAnnouncements": 0,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": []
+}
