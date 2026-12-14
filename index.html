@@ -581,18 +581,6 @@
         <input type="date" id="liveDateInput" class="date-input" aria-label="Fecha del BOE">
         <button id="liveFetchBtn" class="btn btn-primary" type="button">⚡ Analizar BOE</button>
       </div>
-      <select id="datasetSelect" class="dataset-select" title="Seleccionar boletín disponible" style="display: none;"></select>
-      <span id="dateBadge" class="badge-id" style="font-size: 0.8rem; padding: 0.3rem 0.6rem;">Fecha: --</span>
-      <button id="downloadJsonBtn" class="btn" type="button" title="Descargar JSON actual" style="display: none;">⬇ JSON</button>
-      <input type="file" id="fileInput" accept=".json" style="display: none;">
-      <button class="btn" onclick="document.getElementById('fileInput').click()">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-          <polyline points="17 8 12 3 7 8"></polyline>
-          <line x1="12" y1="3" x2="12" y2="15"></line>
-        </svg>
-        Cargar JSON
-      </button>
     </div>
   </header>
 
@@ -777,8 +765,9 @@
       markersMap.clear();
 
       // Metadatos
-      const source = json.metadata?.source || (json.results?.[0]?.source || 'BOE');
-      document.getElementById('dateBadge').innerText = `${source}: ${json.metadata?.date || 'Sin fecha'}`;
+      if (json.metadata?.date && /^\d{4}-\d{2}-\d{2}$/.test(json.metadata.date)) {
+        liveDateInput.value = json.metadata.date;
+      }
       document.getElementById('statAnnouncements').innerText = json.results?.length || 0;
       document.getElementById('statCadastral').innerText = json.metadata?.totalCadastralReferencesFound || 0;
 
@@ -827,7 +816,6 @@
       });
 
       document.getElementById('statGeolocated').innerText = geolocatedCount;
-      document.getElementById('downloadJsonBtn').style.display = 'inline-flex';
 
       // Ajustar vista del mapa si hay marcadores
       if (allLatLons.length > 0) {
@@ -964,23 +952,6 @@
       });
     });
 
-    // Gestión de Carga de Archivos
-    document.getElementById('fileInput').addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (file) {
-        const reader = new FileReader();
-        reader.onload = (event) => {
-          try {
-            const json = JSON.parse(event.target.result);
-            loadData(json);
-          } catch (err) {
-            alert('Error leyendo el archivo JSON: ' + err.message);
-          }
-        };
-        reader.readAsText(file);
-      }
-    });
-
     // Drag & Drop
     const dropArea = document.getElementById('dropArea');
     const dropOverlay = document.getElementById('dropOverlay');
@@ -1010,20 +981,6 @@
         };
         reader.readAsText(file);
       }
-    });
-
-    // Descarga del JSON actualmente cargado
-    document.getElementById('downloadJsonBtn').addEventListener('click', () => {
-      if (!currentData) return;
-      const source = (currentData.metadata?.source || 'boe').toLowerCase().replace(/[^a-z0-9_-]/g, '_');
-      const date = currentData.metadata?.date || 'datos';
-      const blob = new Blob([JSON.stringify(currentData, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${source}_${date}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
     });
 
     // Análisis dinámico del BOE en vivo desde el navegador
@@ -1117,14 +1074,7 @@
       }
     }
 
-    const datasetSelect = document.getElementById('datasetSelect');
-    datasetSelect.addEventListener('change', (e) => {
-      if (e.target.value) {
-        loadRemoteDataset(e.target.value);
-      }
-    });
-
-    // Carga inicial automática desde output/manifest.json
+    // Carga inicial automática del último boletín disponible en output/manifest.json
     fetch('./output/manifest.json')
       .then(res => {
         if (!res.ok) throw new Error('Sin manifest');
@@ -1133,21 +1083,7 @@
       .then(manifest => {
         const datasets = manifest.datasets || [];
         if (datasets.length === 0) return;
-
-        datasetSelect.innerHTML = '';
-        datasets.forEach(ds => {
-          const opt = document.createElement('option');
-          opt.value = ds.file;
-          const stats = ds.announcements > 0
-            ? `${ds.announcements} anuncios · ${ds.geolocated} pts`
-            : 'Sin coincidencias';
-          opt.textContent = `${ds.source} ${ds.date} (${stats})`;
-          datasetSelect.appendChild(opt);
-        });
-        datasetSelect.style.display = 'inline-block';
-
         const best = datasets.find(d => d.geolocated > 0) || datasets.find(d => d.announcements > 0) || datasets[0];
-        datasetSelect.value = best.file;
         return loadRemoteDataset(best.file);
       })
       .catch(() => {
@@ -1155,7 +1091,7 @@
           .then(res => res.json())
           .then(data => loadData(data))
           .catch(() => {
-            console.log('Esperando a que el usuario cargue un archivo JSON.');
+            console.log('Listo para analizar cualquier BOE.');
           });
       });
   </script>
