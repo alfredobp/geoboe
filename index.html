@@ -123,6 +123,82 @@
       color: #f8fafc;
     }
 
+    .live-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 0.25rem 0.35rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    .date-input {
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.55rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-family: var(--font-mono);
+      color-scheme: dark;
+      outline: none;
+    }
+
+    .date-input:focus {
+      border-color: var(--border-active);
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.2);
+      border-color: rgba(239, 68, 68, 0.5);
+      color: #fca5a5;
+    }
+
+    .btn-danger:hover {
+      background: rgba(239, 68, 68, 0.35);
+      border-color: rgba(239, 68, 68, 0.8);
+    }
+
+    .live-progress {
+      display: none;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.45rem 1.25rem;
+      background: rgba(15, 23, 42, 0.96);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-main);
+      flex-shrink: 0;
+      z-index: 999;
+    }
+
+    .live-progress.active {
+      display: flex;
+    }
+
+    .live-progress.error {
+      background: rgba(127, 29, 29, 0.45);
+      border-bottom-color: rgba(239, 68, 68, 0.4);
+      color: #fecaca;
+    }
+
+    .progress-track {
+      flex: 1;
+      max-width: 260px;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #0284c7, #38bdf8);
+      transition: width 0.2s ease;
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -501,10 +577,15 @@
     </div>
 
     <div class="header-actions">
+      <div class="live-controls" title="Analizar cualquier fecha del BOE en tiempo real desde el navegador">
+        <input type="date" id="liveDateInput" class="date-input" aria-label="Fecha del BOE">
+        <button id="liveFetchBtn" class="btn btn-primary" type="button">⚡ Analizar BOE</button>
+      </div>
       <select id="datasetSelect" class="dataset-select" title="Seleccionar boletín disponible" style="display: none;"></select>
       <span id="dateBadge" class="badge-id" style="font-size: 0.8rem; padding: 0.3rem 0.6rem;">Fecha: --</span>
+      <button id="downloadJsonBtn" class="btn" type="button" title="Descargar JSON actual" style="display: none;">⬇ JSON</button>
       <input type="file" id="fileInput" accept=".json" style="display: none;">
-      <button class="btn btn-primary" onclick="document.getElementById('fileInput').click()">
+      <button class="btn" onclick="document.getElementById('fileInput').click()">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
           <polyline points="17 8 12 3 7 8"></polyline>
@@ -514,6 +595,12 @@
       </button>
     </div>
   </header>
+
+  <!-- Barra de progreso para análisis en vivo -->
+  <div id="liveProgress" class="live-progress">
+    <div class="progress-track"><div id="liveProgressFill" class="progress-fill"></div></div>
+    <span id="liveProgressText">Preparando análisis...</span>
+  </div>
 
   <!-- App Layout -->
   <div class="app-container" id="dropArea">
@@ -576,7 +663,9 @@
   <!-- Proj4 JS for UTM conversion on the fly -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.2/proj4.js"></script>
 
-  <script>
+  <script type="module">
+    import { analyzeBoeLive } from './src/browser/liveBoe.js';
+
     // Configurar Proj4 para husos UTM de España (ETRS89 y ED50)
     proj4.defs([
       ["EPSG:25828", "+proj=utm +zone=28 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs"],
@@ -738,6 +827,7 @@
       });
 
       document.getElementById('statGeolocated').innerText = geolocatedCount;
+      document.getElementById('downloadJsonBtn').style.display = 'inline-flex';
 
       // Ajustar vista del mapa si hay marcadores
       if (allLatLons.length > 0) {
@@ -919,6 +1009,99 @@
           }
         };
         reader.readAsText(file);
+      }
+    });
+
+    // Descarga del JSON actualmente cargado
+    document.getElementById('downloadJsonBtn').addEventListener('click', () => {
+      if (!currentData) return;
+      const source = (currentData.metadata?.source || 'boe').toLowerCase().replace(/[^a-z0-9_-]/g, '_');
+      const date = currentData.metadata?.date || 'datos';
+      const blob = new Blob([JSON.stringify(currentData, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${source}_${date}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    // Análisis dinámico del BOE en vivo desde el navegador
+    const liveDateInput = document.getElementById('liveDateInput');
+    const liveFetchBtn = document.getElementById('liveFetchBtn');
+    const liveProgress = document.getElementById('liveProgress');
+    const liveProgressFill = document.getElementById('liveProgressFill');
+    const liveProgressText = document.getElementById('liveProgressText');
+
+    // Fecha por defecto: hoy (o sábado si es domingo)
+    const defaultDate = new Date();
+    if (defaultDate.getDay() === 0) defaultDate.setDate(defaultDate.getDate() - 1);
+    liveDateInput.value = defaultDate.toISOString().slice(0, 10);
+
+    let liveAbortController = null;
+    let progressHideTimer = null;
+
+    function setProgress(text, percent = 0, isError = false) {
+      if (progressHideTimer) {
+        clearTimeout(progressHideTimer);
+        progressHideTimer = null;
+      }
+      liveProgress.classList.add('active');
+      liveProgress.classList.toggle('error', isError);
+      liveProgressFill.style.width = `${Math.max(0, Math.min(100, percent))}%`;
+      liveProgressText.textContent = text;
+    }
+
+    liveFetchBtn.addEventListener('click', async () => {
+      if (liveAbortController) {
+        liveAbortController.abort();
+        return;
+      }
+
+      const selectedDate = liveDateInput.value;
+      if (!selectedDate) {
+        setProgress('Selecciona una fecha válida.', 0, true);
+        return;
+      }
+
+      liveAbortController = new AbortController();
+      liveFetchBtn.textContent = '✖ Cancelar';
+      liveFetchBtn.classList.remove('btn-primary');
+      liveFetchBtn.classList.add('btn-danger');
+
+      try {
+        const result = await analyzeBoeLive(selectedDate, {
+          concurrency: 6,
+          sections: ['III', 'V'],
+          georeference: true,
+          signal: liveAbortController.signal,
+          onProgress: ({ stage, current, total, message }) => {
+            let pct = 5;
+            if (stage === 'analyze' && total > 0) pct = 5 + (current / total) * 65;
+            else if (stage === 'geo' && total > 0) pct = 70 + (current / total) * 30;
+            setProgress(message, pct, false);
+          }
+        });
+
+        loadData(result);
+        setProgress(
+          `✔ BOE ${selectedDate} analizado en ${result.metadata.durationSeconds}s: ${result.results.length} anuncios, ${result.metadata.totalGeolocatedPoints} puntos en mapa.`,
+          100,
+          false
+        );
+        progressHideTimer = setTimeout(() => liveProgress.classList.remove('active'), 8000);
+      } catch (err) {
+        if (err.name === 'AbortError') {
+          setProgress('Análisis cancelado.', 0, false);
+          progressHideTimer = setTimeout(() => liveProgress.classList.remove('active'), 2500);
+        } else {
+          setProgress(`Error: ${err.message}`, 0, true);
+        }
+      } finally {
+        liveAbortController = null;
+        liveFetchBtn.textContent = '⚡ Analizar BOE';
+        liveFetchBtn.classList.remove('btn-danger');
+        liveFetchBtn.classList.add('btn-primary');
       }
     });
 
