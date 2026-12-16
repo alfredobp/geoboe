@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-16",
+    "analyzedAt": "2026-12-16T03:50:43.528Z",
+    "durationSeconds": 5.7,
+    "totalAnnouncementsAnalyzed": 42,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 1,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-241-69",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+      "title": "Anuncio de 27 de marzo de 2026, de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Almería, por el que se hace pública la apertura del trámite de competencia de proyectos en expediente de solicitud de concesión de aguas públicas. T.m. de Mojácar. (PP. 707/2026).",
+      "datePublication": "16/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/241/BOJA26-241-00001-4477-01_00335712.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/241/BOJA26-241-00001-4477-01_00335712.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 601584,
+            "y": 4103954,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X: 601.584 Y:4.103.954",
+            "context": "...n: Mojácar. Punto de entrega agua regeneradas UTM30 ETRS89: X: 601.584 Y:4.103.954. Término municipal destino del agua: Mojácar. De conformida..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
