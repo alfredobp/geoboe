@@ -1,0 +1,714 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-16",
+    "analyzedAt": "2026-12-16T19:02:28.552Z",
+    "durationSeconds": 9.1,
+    "totalAnnouncementsAnalyzed": 129,
+    "totalMatchingAnnouncements": 5,
+    "totalCadastralReferencesFound": 16,
+    "totalCoordinatesFound": 4,
+    "totalParcelsInTablesFound": 36,
+    "totalGeolocatedPoints": 1,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-B-2026-41221",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Transportes y Movilidad Sostenible",
+      "title": "Anuncio de Adif-Alta Velocidad por el que se somete a información pública a efectos de declaración de la necesidad de ocupación el Proyecto Básico Global de la Transformación de la Estación de Madrid-Chamartín-Clara Campoamor.",
+      "datePublication": "20261216",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41221",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41221",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41221.pdf",
+      "matches": {
+        "cadastralCount": 14,
+        "coordinatesCount": 0,
+        "parcelsCount": 17,
+        "cadastralReferences": [
+          {
+            "code": "2511135VK4821A0000AA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ral (m²) Superficie Arrendada Total (m²) B-28.0796-0202-C00 2511135VK4821A0000AA - Administrador De Infraestructuras Ferroviarias Calle Sor..."
+          },
+          {
+            "code": "2511127VK4821A0001DS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Barcelona 4 28007 Madrid 0 0 0 1181 1181 B-28.0796-0205-C01 2511127VK4821A0001DS - ADIF-Alta Velocidad Calle Sor Algela de la Cruz 3 28020 M...",
+            "coordinates": {
+              "latitude": 40.4752777533815,
+              "longitude": -3.68027106182105,
+              "address": "CL AGUSTIN DE FOXA  ADIF A.V. - F MADRID (MADRID)"
+            }
+          },
+          {
+            "code": "2404502VK4820C0001UD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Madrid 28036 Madrid 2978 0 12042 0 15020 B-28.0796-0401 2404502VK4820C0001UD - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2404503VK4820C0000GS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la Castellana 216 28046 Madrid 0 0 196 0 196 B-28.0796-0402 2404503VK4820C0000GS - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511122VK4821A0001FS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la Castellana 216 28046 Madrid 4 0 477 0 481 B-28.0796-0403 2511122VK4821A0001FS - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511132VK4821A0000UA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Castellana 216 28046 Madrid 2386 0 0 0 2386 B-28.0796-0404 2511132VK4821A0000UA - Sociedad Estatal Correos Y Telégrafos SA SME Calle Conde..."
+          },
+          {
+            "code": "2511134VK4821A0000WA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Peñalver 19 28006 Madrid 173 510 7 0 690 B-28.0796-0405 2511134VK4821A0000WA - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511136VK4821A0000BA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a Castellana 216 28046 Madrid 0 11 203 0 214 B-28.0796-0406 2511136VK4821A0000BA - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511138VK4821A0000GA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...e la Castellana 216 28046 Madrid 0 0 15 0 15 B-28.0796-0407 2511138VK4821A0000GA - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511149VK4821A0001LS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la Castellana 216 28046 Madrid 0 0 464 0 464 B-28.0796-0408 2511149VK4821A0001LS - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511150VK4821A0001QS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ellana 216 28046 Madrid 7975 119 1678 0 9771 B-28.0796-0409 2511150VK4821A0001QS - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "2511151VK4821A0001PS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ellana 216 28046 Madrid 2108 1372 672 0 4062 B-28.0796-0410 2511151VK4821A0001PS - CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 2..."
+          },
+          {
+            "code": "PARCELATITULAR",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...afectados: Término Municipal de Madrid Nº de Finca Polígono/Ref Catastral Parcela Titular Actual Nombre y Domicilio Expropiación (m²) Servidumbre (m²..."
+          },
+          {
+            "code": "Calle de la Hiedra",
+            "length": 18,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela - de "
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "B-28.0796-0202-C00",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511135VK4821A0000AA",
+            "owner": "Administrador De Infraestructuras Ferroviarias Calle Sor Angela de la Cruz 3 28020 Madrid",
+            "use": null,
+            "surface": "-",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0202-01-C00",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511135VK4821A0000AA",
+            "owner": "AREAS, S.A.U. (Derecho de arrendamiento) Calle Gaspar Fàbregas i Roses 81 08950 Esplugues de Llobregat (Barcelona)",
+            "use": null,
+            "surface": "81",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0202-02-C00",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511135VK4821A0000AA",
+            "owner": "Lagardere Travel Retail, S.A.U. (Derecho de arrendamiento) Avenida Isla Graciosa 7 28703 San Sebastián de los Reyes (Madrid)",
+            "use": null,
+            "surface": "57",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0202-03-C00",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511135VK4821A0000AA",
+            "owner": "RENFE Viajeros Sociedad Mercantil Estatal, S.A. (Derecho de arrendamiento) Avenida Ciudad de Barcelona 4 28007 Madrid",
+            "use": null,
+            "surface": "1181",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0205-C01",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511127VK4821A0001DS",
+            "owner": "ADIF-Alta Velocidad Calle Sor Algela de la Cruz 3 28020 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": {
+              "latitude": 40.4752777533815,
+              "longitude": -3.68027106182105,
+              "address": "CL AGUSTIN DE FOXA  ADIF A.V. - F MADRID (MADRID)"
+            }
+          },
+          {
+            "fincaNumber": "B-28.0796-0205-01-C01",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511127VK4821A0001DS",
+            "owner": "AREAS, S.A.U. (Derecho de arrendamiento) Calle Gaspar Fàbregas i Roses 81 08950 Esplugues de Llobregat (Barcelona)",
+            "use": null,
+            "surface": "130",
+            "coordinates": {
+              "latitude": 40.4752777533815,
+              "longitude": -3.68027106182105,
+              "address": "CL AGUSTIN DE FOXA  ADIF A.V. - F MADRID (MADRID)"
+            }
+          },
+          {
+            "fincaNumber": "B-28.0796-0400",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "Calle de la Hiedra",
+            "owner": "Calle de la Hiedra Ayuntamiento de Madrid 28036 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0401",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2404502VK4820C0001UD",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0402",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2404503VK4820C0000GS",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0403",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511122VK4821A0001FS",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0404",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511132VK4821A0000UA",
+            "owner": "Sociedad Estatal Correos Y Telégrafos SA SME Calle Conde de Peñalver 19 28006 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0405",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511134VK4821A0000WA",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0406",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511136VK4821A0000BA",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0407",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511138VK4821A0000GA",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0408",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511149VK4821A0001LS",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0409",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511150VK4821A0001QS",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "B-28.0796-0410",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "-",
+            "cadastralReference": "2511151VK4821A0001PS",
+            "owner": "CREA Madrid Nuevo Norte, S.A Paseo de la Castellana 216 28046 Madrid",
+            "use": null,
+            "surface": "0",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 40.4752777533815,
+          "longitude": -3.68027106182105,
+          "cadastralReference": "2511127VK4821A0001DS",
+          "address": "CL AGUSTIN DE FOXA  ADIF A.V. - F MADRID (MADRID)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-41235",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Demarcación de Costas en Galicia de información pública sobre un expediente de concesión administrativa de bienes de dominio público marítimo-terrestre, en relación con finca con referencia catastral 002403800NH03C0001UA, ubicada en la playa de Aguieira, en el término municipal de Porto do Son (A Coruña).",
+      "datePublication": "20261216",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41235",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41235",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41235.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "002403800NH03C0001UA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...o-terrestre, en relación con finca con referencia catastral 002403800NH03C0001UA, ubicada en la playa de Aguieira, en el término municipal d..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41236",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de autorización para la corta de 1 chopo en dominio público hidráulico del río Galir y la corta de 4 chopos en zona de servidumbre y 195 chopos en zona de policía del río Galir, en el término municipal de Rubiá (Ourense)..A/32/38277.",
+      "datePublication": "20261216",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41236",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41236",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41236.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 2,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "32025A52000247",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "32",
+              "municipalityCode": "025",
+              "sector": "A",
+              "polygon": "520",
+              "parcel": "247"
+            },
+            "isValidChecksum": null,
+            "context": "...e un sauce y la poda de 2 sauces situados en la parcela con referencia catastral: 32025A52000247, en dominio público hidraúlico de un afluente innominado de..."
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 585070,
+            "y": 4666703,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas (UTM-ETRS89): X = 585.070 Y = 4.666.703",
+            "context": "...s Amoroce Término Municipal y Provincia: Celanova (Ourense) Coordenadas (UTM-ETRS89): X = 585.070 Y = 4.666.703, X = 585.096 Y = 4.666.705 BREVE DESCRIPCION DE LAS OBRAS Y..."
+          },
+          {
+            "type": "UTM",
+            "x": 585096,
+            "y": 4666705,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X = 585.096 Y = 4.666.705",
+            "context": "...rense) Coordenadas (UTM-ETRS89): X = 585.070 Y = 4.666.703, X = 585.096 Y = 4.666.705 BREVE DESCRIPCION DE LAS OBRAS Y FINALIDAD: Las actuaciones..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41238",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Comisaria de Aguas de la Confederación Hidrográfica del Cantábrico, O.A. de información pública del procedimiento de autorización de vertido. Expediente V/39/01834 en el término municipal de Udías, provincia de Cantabria.",
+      "datePublication": "20261216",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41238",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41238",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41238.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 2,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 398725,
+            "y": 4798196,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X: 398.725, Y: 4.798.196",
+            "context": "...ías (Cantabria). Coordenadas UTM (ETRS89, H30): Colector 2: X: 398.725, Y: 4.798.196; Colector 4: X: 398.770, Y: 4.798.141. Instalaciones de dep..."
+          },
+          {
+            "type": "UTM",
+            "x": 398770,
+            "y": 4798141,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "X: 398.770, Y: 4.798.141",
+            "context": "...89, H30): Colector 2: X: 398.725, Y: 4.798.196; Colector 4: X: 398.770, Y: 4.798.141. Instalaciones de depuración en colector 2 y colector 4: de..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41241",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A, de información pública de la concesión de un aprovechamiento de aguas subterráneas, en el término municipal de Caleruega (Burgos). Ref. exp.: C-0337/2026 (INTEGRA-AYE) BU.",
+      "datePublication": "20261216",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41241",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41241",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41241.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 19,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "721",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "720",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "694",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "726",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "727",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "724",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "723",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "697",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "696",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "699",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "700",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "701",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "702",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "710",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "711",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "712",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "698",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "713",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "518",
+            "parcel": "714",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}
