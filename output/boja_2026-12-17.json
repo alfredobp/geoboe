@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-17",
+    "analyzedAt": "2026-12-17T15:16:07.929Z",
+    "durationSeconds": 30.4,
+    "totalAnnouncementsAnalyzed": 67,
+    "totalMatchingAnnouncements": 2,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 1,
+    "totalParcelsInTablesFound": 20,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-242-73",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+      "title": "Anuncio de 23 de noviembre de 2026, de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Cádiz, de trámite de información pública en procedimiento de autorizaciones de vertido de aguas residuales depuradas. (PP. 2274/2026).",
+      "datePublication": "17/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/242/BOJA26-242-00002-15663-01_00346892.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/242/BOJA26-242-00002-15663-01_00346892.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 210784,
+            "y": 4053728,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "punto de vertido: UTM (ETRS89 HUSO 30) X: 210.784 e Y: 4.053.728",
+            "context": "...uadalete (masa de agua ES063MSPF005200560). Coordenadas del punto de vertido: UTM (ETRS89 HUSO 30) X: 210.784 e Y: 4.053.728. Término municipal: El Puerto de Santa María. Demarcación H..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOJA-2026-242-101",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Fomento y Movilidad",
+      "title": "Resolución de 1 de diciembre de 2026, de la Delegación Territorial de Vivienda, Juventud y Ordenación del Territorio y de Fomento y Movilidad en Jaén, por la que se acuerda el levantamiento de las actas previas a la ocupación de bienes y derechos afectados.",
+      "datePublication": "17/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/242/BOJA26-242-00003-16529-01_00347754.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/242/BOJA26-242-00003-16529-01_00347754.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 20,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "1",
+            "municipality": "ALCALÁ LA REAL",
+            "polygon": "52",
+            "parcel": "21",
+            "cadastralReference": null,
+            "owner": "SDAD. COOP. ANDALUZA DE LA CONSTRUCCIÓN SANTO DOMINGO DE SILOS",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "2",
+            "municipality": "JAÉN",
+            "polygon": "31",
+            "parcel": "182",
+            "cadastralReference": null,
+            "owner": "MANUEL SÁNCHEZ CASTILLO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "3",
+            "municipality": "JAÉN",
+            "polygon": "31",
+            "parcel": "99",
+            "cadastralReference": null,
+            "owner": "MANUEL SÁNCHEZ CASTILLO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": "JAÉN",
+            "polygon": "31",
+            "parcel": "111",
+            "cadastralReference": null,
+            "owner": "JULIO MEDINA CABRERA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "5",
+            "municipality": "JAÉN",
+            "polygon": "31",
+            "parcel": "165",
+            "cadastralReference": null,
+            "owner": "MANUEL SÁNCHEZ CASTILLO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "6",
+            "municipality": "CAZALILLA",
+            "polygon": "1",
+            "parcel": "232",
+            "cadastralReference": null,
+            "owner": "ENCARNACIÓN DE LA FUENTE LÓPEZ",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "7",
+            "municipality": "CAZALILLA",
+            "polygon": "1",
+            "parcel": "9006",
+            "cadastralReference": null,
+            "owner": "CONFEDERACIÓN HIDROGRÁFICA DEL GUADALQUIVIR",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "8",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "68",
+            "cadastralReference": null,
+            "owner": "DIEGO COBO CASADO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "9",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "65",
+            "cadastralReference": null,
+            "owner": "DOLORES TALERO MARTÍNEZ",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "10",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "69",
+            "cadastralReference": null,
+            "owner": "MIGUEL COBO MENA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "11",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "67",
+            "cadastralReference": null,
+            "owner": "MIGUEL COBO MENA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "12",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "23",
+            "cadastralReference": null,
+            "owner": "JUNTA DE ANDALUCÍA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "13",
+            "municipality": "VILLANUEVA DE LA REINA",
+            "polygon": "18",
+            "parcel": "9000",
+            "cadastralReference": null,
+            "owner": "CONFEDERACIÓN HIDROGRÁFICA DEL GUADALQUIVIR",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "14",
+            "municipality": "LOPERA",
+            "polygon": "11",
+            "parcel": "124",
+            "cadastralReference": null,
+            "owner": "MANUEL JESÚS SANTIAGO TORIBIO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "15",
+            "municipality": "LOPERA",
+            "polygon": "11",
+            "parcel": "125",
+            "cadastralReference": null,
+            "owner": "MANUEL JESÚS SANTIAGO TORIBIO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "16",
+            "municipality": "LOPERA",
+            "polygon": "11",
+            "parcel": "126",
+            "cadastralReference": null,
+            "owner": "JERÓNIMO RUIZ PALOMINO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "17",
+            "municipality": "LOPERA",
+            "polygon": "11",
+            "parcel": "127",
+            "cadastralReference": null,
+            "owner": "MARÍA DOLORES RIOBOO MURUBE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "18",
+            "municipality": "LOPERA",
+            "polygon": "11",
+            "parcel": "130",
+            "cadastralReference": null,
+            "owner": "ANA PILAR MILLÁN LÓPEZ",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "19",
+            "municipality": "LOPERA",
+            "polygon": "12",
+            "parcel": "7",
+            "cadastralReference": null,
+            "owner": "MARÍA DOLORES RIOBOO MURUBE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "20",
+            "municipality": "LOPERA",
+            "polygon": "12",
+            "parcel": "8",
+            "cadastralReference": null,
+            "owner": "ANA MARÍA RELAÑO SANTIAGO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}

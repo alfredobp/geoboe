@@ -1,0 +1,3480 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-17",
+    "analyzedAt": "2026-12-17T15:15:37.295Z",
+    "durationSeconds": 12.6,
+    "totalAnnouncementsAnalyzed": 194,
+    "totalMatchingAnnouncements": 7,
+    "totalCadastralReferencesFound": 145,
+    "totalCoordinatesFound": 3,
+    "totalParcelsInTablesFound": 137,
+    "totalGeolocatedPoints": 37,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-26463",
+      "section": "3",
+      "epigraph": "Comunidad Autónoma de Andalucía. Convenio",
+      "department": "Ministerio de Vivienda y Agenda Urbana",
+      "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Andalucía, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26463",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26463",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26463.pdf",
+      "matches": {
+        "cadastralCount": 60,
+        "coordinatesCount": 0,
+        "parcelsCount": 58,
+        "cadastralReferences": [
+          {
+            "code": "3530001TG3433S0001XA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...rovincia Fase 2. 1F1-1 EDIFICIO ADMINISTRATIVO TORRETRIANA. 3530001TG3433S0001XA Calle Juan Antonio de Vizarrón s/n. Sevilla. 41092 SEVILLA...."
+          },
+          {
+            "code": "9263101UF6696S0001KG",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...F1-2 CP FORMACIÓN PROFESIONAL EMPLEO REMEDIOS ROJO, MÁLAGA. 9263101UF6696S0001KG Cl. Julio Verne 4. Málaga. 29190 MÁLAGA. Reserva. 1F1-3 PAL..."
+          },
+          {
+            "code": "5622019TG3452B0001SQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...18009 GRANADA. Fase 1. 1F1-4 PALACIO DE ALTAMIRA, SEVILLA. 5622019TG3452B0001SQ C/Santa María la Blanca s/n, Sevilla. Sevilla. 41004 SEVILL..."
+          },
+          {
+            "code": "5366001VG4156E0001GR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Fase 1. 1F1-5 FACULTAD BELLAS ARTES - UNIVERSIDAD GRANADA. 5366001VG4156E0001GR Avda de Andalucía 6. Granada. 18014 GRANADA. Fase 1. 1F2-1..."
+          },
+          {
+            "code": "2941101UG4924S0001ZT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 1F2-1 EDIFICIO ADMINISTRATIVO PZA. CONSTITUCIÓN, CÓRDOBA. 2941101UG4924S0001ZT Plaza de la Constitución 1. Córdoba. 14004 CÓRDOBA. Fase 2...."
+          },
+          {
+            "code": "8169401WF4786N0001OP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1F2-2 EDIFICIO ADMINISTRATIVO HERMANOS MACHADO 4, ALMERÍA. 8169401WF4786N0001OP Calle Hermanos Machado 4. Almería. 04004 ALMERÍA. Fase 1. 1..."
+          },
+          {
+            "code": "5018101TG3451G0002JU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...MERÍA. Fase 1. 1F2-3 EDIFICIO COLISEO SSCC ATRIAN, SEVILLA. 5018101TG3451G0002JU Calle Adolfo Rodríguez Jurado 1. Sevilla. 10001 SEVILLA. Re..."
+          },
+          {
+            "code": "5711001TG3451S0001DI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...serva. 1F2-4 SEDE PUERTA NAVARRA III PLAZA ESPAÑA, SEVILLA. 5711001TG3451S0001DI Plaza de España Sector III Puerta Navarra. Sevilla. 41013 S..."
+          },
+          {
+            "code": "0296010TE8909N0001WP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...SEVILLA. Fase 2. 1F2-5 HOSPITAL PUNTA DE EUROPA, ALGECIRAS. 0296010TE8909N0001WP Avda. Del Hospital 1. Algeciras. 11027 CÁDIZ. Fase 2. 1F2-6..."
+          },
+          {
+            "code": "2160101UF7626S0001SX",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...027 CÁDIZ. Fase 2. 1F2-6 HOSPITAL MATERNO INFANTIL, MÁLAGA. 2160101UF7626S0001SX CL Arroyo de los Ángeles 52. Málaga. 29011 MÁLAGA. Fase 2...."
+          },
+          {
+            "code": "4643601TG3444S0001OO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 29011 MÁLAGA. Fase 2. 1F2-7 RTVA - PABELLÓN DE ANDALUCÍA. 4643601TG3444S0001OO Avda. José Galvez 1. Sevilla. 41092 SEVILLA. Fase 2. 1F2-8..."
+          },
+          {
+            "code": "5115001TG3451C0001SH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. 41092 SEVILLA. Fase 2. 1F2-8 PALACIO SAN TELMO, SEVILLA. 5115001TG3451C0001SH Avda de Roma 3. Sevilla. 41013 SEVILLA. Fase 2. 1F2-9 I.E.S...",
+            "coordinates": {
+              "latitude": 37.379340129787,
+              "longitude": -5.99322168419876,
+              "address": "AV ROMA 3 PALACIO DE SAN TELMO SEVILLA (SEVILLA)"
+            }
+          },
+          {
+            "code": "3177601PB8237N0001MJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...3. Sevilla. 41013 SEVILLA. Fase 2. 1F2-9 I.E.S. LA MARISMA. 3177601PB8237N0001MJ Av. Santa Marta 2. Huelva. 21005 HUELVA. Fase 2. 1F2-10 I.E..."
+          },
+          {
+            "code": "9884001WF4798S0001KP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...rta 2. Huelva. 21005 HUELVA. Fase 2. 1F2-10 I.E.S. ALHADRA. 9884001WF4798S0001KP CL de los Colegios 7. Almería. 04009 ALMERÍA. Fase 2. 1F2-1..."
+          },
+          {
+            "code": "0616501VG3801N0001QE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...LMERÍA. Fase 2. 1F2-11 I.E.S. SANTA CATALINA DE ALEJANDRÍA. 0616501VG3801N0001QE AV. Ruiz Jiménez 16. Jaén. 23002 JAÉN. Fase 2. 1F2-12 MADIN..."
+          },
+          {
+            "code": "14900A098000010001GJ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "14",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "98",
+              "parcel": "1"
+            },
+            "isValidChecksum": true,
+            "context": "...Jaén. 23002 JAÉN. Fase 2. 1F2-12 MADINAT AL-ZAHRA, CÓRDOBA. 14900A098000010001GJ Carretera Palma del Rio. Córdoba. 14005 CÓRDOBA. Fase 2. 1F..."
+          },
+          {
+            "code": "5860003VG4156B0001OM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...14005 CÓRDOBA. Fase 2. 1F2-13 JUZGADOS DE CALETA, GRANADA. 5860003VG4156B0001OM/5860021VG4156B0001WM Avda. del Sur, 3/Avda. del Sur, 5. Gra..."
+          },
+          {
+            "code": "5860021VG4156B0001WM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...2. 1F2-13 JUZGADOS DE CALETA, GRANADA. 5860003VG4156B0001OM/5860021VG4156B0001WM Avda. del Sur, 3/Avda. del Sur, 5. Granada. 18071 GRANADA...."
+          },
+          {
+            "code": "2653601PB8225S0001KP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ada. 18071 GRANADA. Fase 2. 1F2-14 PALACIO JUSTICIA HUELVA. 2653601PB8225S0001KP Avda. Alameda Sundheim, 30. Huelva. 21071 HUELVA. Fase 2. 1..."
+          },
+          {
+            "code": "4254102UF5445S0001QW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 21071 HUELVA. Fase 2. 1F2-15 PALACIO JUSTICIA FUENGIROLA. 4254102UF5445S0001QW C/Párroco Juan A. Jiménez Higuero, 31. Fuengirola. 29640 MÁ..."
+          },
+          {
+            "code": "6934001VG4163D0001EJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...e 2. 1F2-16 PALACIO DE EXPOSICIONES Y CONGRESOS DE GRANADA. 6934001VG4163D0001EJ Paseo del Violón s/n. Granada. 18006 GRANADA. Reserva. 1F2-...",
+            "coordinates": {
+              "latitude": 37.1655246521198,
+              "longitude": -3.59840379383353,
+              "address": "PS DEL VIOLON 19 GRANADA (GRANADA)"
+            }
+          },
+          {
+            "code": "3945401UF7634N0001BU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...eserva. 1F2-17 SSCC DG INFRAESTRUCTURAS DEL AGUA EN MÁLAGA. 3945401UF7634N0001BU Paseo de la Farola 12. Málaga. 29016 MÁLAGA. Fase 2. 1F2-18...",
+            "coordinates": {
+              "latitude": 36.7163828570695,
+              "longitude": -4.41301620512746,
+              "address": "PS FAROLA 12 MALAGA (MÁLAGA)"
+            }
+          },
+          {
+            "code": "9986001TG3398N0001BG",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...2-18 EDIFICIO CENTRAL TÉRMICA UNIVERSIDAD PABLO DE OLAVIDE. 9986001TG3398N0001BG CU Universidad Pablo de Olavide. Dos Hermanas. 41700 SEVILL..."
+          },
+          {
+            "code": "1363201QA4416C0001WF",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...EVILLA. Reserva. 1R-1 CENTRO ARQUEOLOGÍA SUBACUÁTICA CÁDIZ. 1363201QA4416C0001WF Avda Duque de Nájera n.º 3. Cádiz. 11002 CADIZ. Reserva. 1R..."
+          },
+          {
+            "code": "3935002TG3433N0001QE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. 1R-2 INSTITUTO ANDALUZ DE PATRIMONIO HISTÓRICO, SEVILLA. 3935002TG3433N0001QE Avda Camino de los Descubrimientos s/n. Sevilla. 41092 SEVI..."
+          },
+          {
+            "code": "7845405VG4174F0001QP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...41092 SEVILLA. Reserva. 1R-3 CARMEN DE BELLAVISTA, GRANADA. 7845405VG4174F0001QP C/Arcipreste Fernández Casado, 1. Granada. 18009 GRANADA. F..."
+          },
+          {
+            "code": "5523004TG3452D0001OL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1. Granada. 18009 GRANADA. Fase 1. 1R-4 LEVIES 17, SEVILLA. 5523004TG3452D0001OL Calle conde de Ibarra 20. Sevilla. 41004 SEVILLA. Fase 2. 1..."
+          },
+          {
+            "code": "5419103UG5651N0001UQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...evilla. 41004 SEVILLA. Fase 2. 1R-5 SEDE JUDICIAL MONTILLA. 5419103UG5651N0001UQ C/Arcipreste Fernández Casado, 1. Montilla. 14550 CÓRDOBA...."
+          },
+          {
+            "code": "0305304VG3800N0001RO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1. Montilla. 14550 CÓRDOBA. Reserva. 1R-6 E.A. JOSÉ NOGUÉ. 0305304VG3800N0001RO CL Martínez Molina 11. Jaén. 23004 JAÉN. Reserva. 1R-7 I.E...."
+          },
+          {
+            "code": "1124601VG3812S0001FO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Molina 11. Jaén. 23004 JAÉN. Reserva. 1R-7 I.E.S. EL VALLE. 1124601VG3812S0001FO CR Madrid 2. Jaén. 23009 JAÉN. Reserva. 1R-8 IECA-PABELLÓN..."
+          },
+          {
+            "code": "4048002TG3444N0001ZQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 23009 JAÉN. Reserva. 1R-8 IECA-PABELLÓN DE NUEVA ZELANDA. 4048002TG3444N0001ZQ C/Leonardo da Vinci 21 – parcela TA-11.2. Sevilla. 41092 SE..."
+          },
+          {
+            "code": "9042001TG3494S0001QY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...A-11.2. Sevilla. 41092 SEVILLA. Reserva. 1R-9 CPRL SEVILLA. 9042001TG3494S0001QY C/Carabela La Niña 2. Sevilla. 41007 SEVILLA. Reserva. 1R-1..."
+          },
+          {
+            "code": "4465909UG4946N0001TH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...iña 2. Sevilla. 41007 SEVILLA. Reserva. 1R-10 CPRL CÓRDOBA. 4465909UG4946N0001TH Avenida de Chinales, parcela 26. Córdoba. 14007 CÓRDOBA. Re..."
+          },
+          {
+            "code": "5856801VH4155N0001KF",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...14007 CÓRDOBA. Reserva. 1R-11 CP FORMACIÓN EMPLEO LINARES. 5856801VH4155N0001KF Avda. España 99. Linares. 23700 JAEN. Reserva. 1R-12 CASA R..."
+          },
+          {
+            "code": "5601401TG3450S0001WF",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...99. Linares. 23700 JAEN. Reserva. 1R-12 CASA ROSA, SEVILLA. 5601401TG3450S0001WF Avda. Palmera 1-Villa Eugenia o Casa Rosa. Sevilla. 41013 S..."
+          },
+          {
+            "code": "4562101TG3446S0001HB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...evilla. 41013 SEVILLA. Reserva. 1R-13 CORTIJO DEL ALAMILLO. 4562101TG3446S0001HB / 4957801TG3445N0001WK CL Alamillo s/n. Santiponce. 41970 S..."
+          },
+          {
+            "code": "4957801TG3445N0001WK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Reserva. 1R-13 CORTIJO DEL ALAMILLO. 4562101TG3446S0001HB / 4957801TG3445N0001WK CL Alamillo s/n. Santiponce. 41970 SEVILLA. Reserva. 1R-14..."
+          },
+          {
+            "code": "6784601TF3068N0001AL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...n. Santiponce. 41970 SEVILLA. Reserva. 1R-14 LONJA BARBATE. 6784601TF3068N0001AL Albufera Puerto. Barbate. 11160 CÁDIZ. Reserva. 1R-15 LONJA..."
+          },
+          {
+            "code": "8490301PB4189S0001KE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... Barbate. 11160 CÁDIZ. Reserva. 1R-15 LONJA ISLA CRISTINA. 8490301PB4189S0001KE Puerto de Isla Cristina. Isla Cristina. 21410 HUELVA. Reser..."
+          },
+          {
+            "code": "5060401XG0156S0001WW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Isla Cristina. 21410 HUELVA. Reserva. 1R-16 LONJA GARRUCHA. 5060401XG0156S0001WW AV del Puerto. EL Ndup-B Es:C Pl:00 Pt:01. Garrucha. 04630...",
+            "coordinates": {
+              "latitude": 37.1831564159229,
+              "longitude": -1.82026033633381,
+              "address": "AV PUERTO EL Ndup-B GARRUCHA (ALMERÍA)"
+            }
+          },
+          {
+            "code": "7867101QA3776F0005FE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...:01. Garrucha. 04630 ALMERÍA. Reserva. 1R-17 LONJA BONANZA. 7867101QA3776F0005FE PZ Muelle. Edificio comercio productos pesqueros. Sanlúcar...",
+            "coordinates": {
+              "latitude": 36.8043900028697,
+              "longitude": -6.33822210360635,
+              "address": "PZ MUELLE DEL 3 SANLUCAR DE BARRAMEDA (CÁDIZ)"
+            }
+          },
+          {
+            "code": "4776101VF0647N0007GB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Barrameda. 11540 CÁDIZ. Reserva. 1R-18 LONJA VELEZ MÁLAGA. 4776101VF0647N0007GB Puerto Caleta de Vélez. Vélez Málaga. 29751 MÁLAGA. Reserva..."
+          },
+          {
+            "code": "1172401PB8117S0001PS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ez Málaga. 29751 MÁLAGA. Reserva. 1R-19 LONJA PUNTA UMBRÍA. 1172401PB8117S0001PS CL Muelle Pescadores 1. Punta Umbría. 21100 HUELVA. Reserva..."
+          },
+          {
+            "code": "21021A023000330001RS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "21",
+              "municipalityCode": "021",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "33"
+            },
+            "isValidChecksum": true,
+            "context": "...Umbría. 21100 HUELVA. Reserva. 1R-20 CENTRO IFAPA, CARTAYA. 21021A023000330001RS Ctra. El Rompido-Punta Umbría, km 4. Cartaya. 21459 HUELVA...."
+          },
+          {
+            "code": "3938404TG3433N0001RE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1459 HUELVA. Reserva. 1R-21 EDIFICIO 1 SSCC AMAYA, SEVILLA. 3938404TG3433N0001RE c/Johan G. Gutenberg N.º 1. Sevilla. 41092 SEVILLA. Reserva..."
+          },
+          {
+            "code": "3938402TG3433N0001OE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...SEVILLA. Reserva. 1R-22 EDIFICIO ANEXO SSCC AMAYA, SEVILLA. 3938402TG3433N0001OE c/Charles Darwin parcela TA-19.1. Sevilla. 41092 SEVILLA. R..."
+          },
+          {
+            "code": "6080030TG3368S0001LA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...SEVILLA. Reserva. 1R-23 REHABILITACIÓN SSCC AGAPA SEVILLA. 6080030TG3368S0001LA c/Bergantín N.º 39. Sevilla. 41012 SEVILLA. Reserva. 1R-24..."
+          },
+          {
+            "code": "6577302VH6067N0001RW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...da. 18012 GRANADA. Reserva. 1R-25 RESIDENCIA MAYORES ÚBEDA. 6577302VH6067N0001RW C/Blas Infante N.º 18. Úbeda. 23400 JAÉN. Reserva. 1R-26 CE..."
+          },
+          {
+            "code": "9562001TF8096S0001IL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...N. Reserva. 1R-26 CENTRO MAYORES LA LÍNEA DE LA CONCEPCIÓN. 9562001TF8096S0001IL C/Santa Clara, S/N. La Línea de la Concepción. 11300 CÁDIZ...."
+          },
+          {
+            "code": "7185604WF4778N0001SJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...11300 CÁDIZ. Reserva. 1R-27 CENTRO OCUPACIONAL JAVIER PEÑA. 7185604WF4778N0001SJ C/Julián Besteiro N.º 14. Almería. 04008 ALMERÍA. Reserva...."
+          },
+          {
+            "code": "6544501TG8364S0001ZE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ría. 04008 ALMERÍA. Reserva. 1R-28 CENTRO MAYORES MARCHENA. 6544501TG8364S0001ZE Ctra. De Carmona N.º 2. Marchena. 41620 SEVILLA. Reserva. 1..."
+          },
+          {
+            "code": "7076802VG4177E0001EY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...BA. Reserva. 1R-31 CENTRO VALORACIÓN Y ORIENTACIÓN GRANADA. 7076802VG4177E0001EY CM de Alfacar N.º 13. Granada. 18011 GRANADA. Reserva. 1R-3...",
+            "coordinates": {
+              "latitude": 37.2019214700895,
+              "longitude": -3.59911058937781,
+              "address": "CM DE ALFACAR 13 GRANADA (GRANADA)"
+            }
+          },
+          {
+            "code": "8088202VG8288G0001FY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ranada. 18011 GRANADA. Reserva. 1R-32 CENTRO DE DÍA GUADIX. 8088202VG8288G0001FY Avda. Pedro de Mendoza y Luján N.º 12. Guadix. 18500 GRANAD..."
+          },
+          {
+            "code": "7607303VH0170N0001ER",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...uadix. 18500 GRANADA. Reserva. 1R-33 CENTRO DE DÍA ANDÚJAR. 7607303VH0170N0001ER Pza. de la Constitución N.º 11. Andújar. 23740 JAÉN. Reserv...",
+            "coordinates": {
+              "latitude": 38.0374116752005,
+              "longitude": -4.05370789691159,
+              "address": "PZ CONSTITUCION 11 ANDUJAR (JAÉN)"
+            }
+          },
+          {
+            "code": "3689101WG9338N0001IP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...CÁDIZ. Reserva. 1R-35 CENTRO DE DÍA MAYORES HUÉRCAL-OVERA. 3689101WG9338N0001IP C/Cura Varela S/N. Huércal-Overa. 04600 ALMERÍA. Tabla 1.3...",
+            "coordinates": {
+              "latitude": 37.3905602415342,
+              "longitude": -1.9440230341108,
+              "address": "CL CURA VALERA HUERCAL-OVERA (ALMERÍA)"
+            }
+          },
+          {
+            "code": "7849008VG4174H",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de Granada."
+          },
+          {
+            "code": "6558801VG4165H",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de Granada."
+          },
+          {
+            "code": "2660402PB8226S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de Huelva."
+          },
+          {
+            "code": "3451605UG4935S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de Córdoba."
+          },
+          {
+            "code": "1101801QA5410A",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de San Fernando."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3530001TG3433S0001XA",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Málaga.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9263101UF6696S0001KG",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7849008VG4174H",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5622019TG3452B0001SQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5366001VG4156E0001GR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Córdoba.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2941101UG4924S0001ZT",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Almería.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8169401WF4786N0001OP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5018101TG3451G0002JU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5711001TG3451S0001DI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Algeciras.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0296010TE8909N0001WP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Málaga.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2160101UF7626S0001SX",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4643601TG3444S0001OO",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5115001TG3451C0001SH",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 37.379340129787,
+              "longitude": -5.99322168419876,
+              "address": "AV ROMA 3 PALACIO DE SAN TELMO SEVILLA (SEVILLA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Huelva.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3177601PB8237N0001MJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Almería.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9884001WF4798S0001KP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jaén.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0616501VG3801N0001QE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Córdoba.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "14900A098000010001GJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5860003VG4156B0001OM",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Huelva.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2653601PB8225S0001KP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Fuengirola.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4254102UF5445S0001QW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6934001VG4163D0001EJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 37.1655246521198,
+              "longitude": -3.59840379383353,
+              "address": "PS DEL VIOLON 19 GRANADA (GRANADA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Málaga.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3945401UF7634N0001BU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 36.7163828570695,
+              "longitude": -4.41301620512746,
+              "address": "PS FAROLA 12 MALAGA (MÁLAGA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Dos Hermanas.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9986001TG3398N0001BG",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cádiz.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1363201QA4416C0001WF",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3935002TG3433N0001QE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7845405VG4174F0001QP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5523004TG3452D0001OL",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Montilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5419103UG5651N0001UQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jaén.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0305304VG3800N0001RO",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jaén.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1124601VG3812S0001FO",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4048002TG3444N0001ZQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9042001TG3494S0001QY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Córdoba.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4465909UG4946N0001TH",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Linares.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5856801VH4155N0001KF",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5601401TG3450S0001WF",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Santiponce.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4562101TG3446S0001HB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Barbate.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6784601TF3068N0001AL",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Isla Cristina.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8490301PB4189S0001KE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Garrucha.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5060401XG0156S0001WW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 37.1831564159229,
+              "longitude": -1.82026033633381,
+              "address": "AV PUERTO EL Ndup-B GARRUCHA (ALMERÍA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sanlúcar de Barrameda.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7867101QA3776F0005FE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 36.8043900028697,
+              "longitude": -6.33822210360635,
+              "address": "PZ MUELLE DEL 3 SANLUCAR DE BARRAMEDA (CÁDIZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Vélez Málaga.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4776101VF0647N0007GB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Punta Umbría.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1172401PB8117S0001PS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cartaya.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "21021A023000330001RS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3938404TG3433N0001RE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3938402TG3433N0001OE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sevilla.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6080030TG3368S0001LA",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6558801VG4165H",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Úbeda.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6577302VH6067N0001RW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "La Línea de la Concepción.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9562001TF8096S0001IL",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Almería.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7185604WF4778N0001SJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Marchena.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6544501TG8364S0001ZE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Huelva.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2660402PB8226S",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Córdoba.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3451605UG4935S",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7076802VG4177E0001EY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 37.2019214700895,
+              "longitude": -3.59911058937781,
+              "address": "CM DE ALFACAR 13 GRANADA (GRANADA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Guadix.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8088202VG8288G0001FY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Andújar.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7607303VH0170N0001ER",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.0374116752005,
+              "longitude": -4.05370789691159,
+              "address": "PZ CONSTITUCION 11 ANDUJAR (JAÉN)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "San Fernando.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1101801QA5410A",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Huércal-Overa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3689101WG9338N0001IP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 37.3905602415342,
+              "longitude": -1.9440230341108,
+              "address": "CL CURA VALERA HUERCAL-OVERA (ALMERÍA)"
+            }
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 37.379340129787,
+          "longitude": -5.99322168419876,
+          "cadastralReference": "5115001TG3451C0001SH",
+          "address": "AV ROMA 3 PALACIO DE SAN TELMO SEVILLA (SEVILLA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 37.1655246521198,
+          "longitude": -3.59840379383353,
+          "cadastralReference": "6934001VG4163D0001EJ",
+          "address": "PS DEL VIOLON 19 GRANADA (GRANADA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 36.7163828570695,
+          "longitude": -4.41301620512746,
+          "cadastralReference": "3945401UF7634N0001BU",
+          "address": "PS FAROLA 12 MALAGA (MÁLAGA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 37.1831564159229,
+          "longitude": -1.82026033633381,
+          "cadastralReference": "5060401XG0156S0001WW",
+          "address": "AV PUERTO EL Ndup-B GARRUCHA (ALMERÍA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 36.8043900028697,
+          "longitude": -6.33822210360635,
+          "cadastralReference": "7867101QA3776F0005FE",
+          "address": "PZ MUELLE DEL 3 SANLUCAR DE BARRAMEDA (CÁDIZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 37.2019214700895,
+          "longitude": -3.59911058937781,
+          "cadastralReference": "7076802VG4177E0001EY",
+          "address": "CM DE ALFACAR 13 GRANADA (GRANADA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.0374116752005,
+          "longitude": -4.05370789691159,
+          "cadastralReference": "7607303VH0170N0001ER",
+          "address": "PZ CONSTITUCION 11 ANDUJAR (JAÉN)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 37.3905602415342,
+          "longitude": -1.9440230341108,
+          "cadastralReference": "3689101WG9338N0001IP",
+          "address": "CL CURA VALERA HUERCAL-OVERA (ALMERÍA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-26465",
+      "section": "3",
+      "epigraph": "Comunidad Autónoma de Cataluña. Convenio",
+      "department": "Ministerio de Vivienda y Agenda Urbana",
+      "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Cataluña, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26465",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26465",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26465.pdf",
+      "matches": {
+        "cadastralCount": 54,
+        "coordinatesCount": 0,
+        "parcelsCount": 55,
+        "cadastralReferences": [
+          {
+            "code": "1989935DF3818H0001IJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...eble Municipio C.P. Provincia Fase 2. 9F1-1 CAP CHAFARINAS. 1989935DF3818H0001IJ CALLE CHAFARINAS 8 BJO C A P, 08033, BARCELONA. Barcelona....",
+            "coordinates": {
+              "latitude": 41.4471035935707,
+              "longitude": 2.18351946272311,
+              "address": "CL VIA FAVENCIA 297 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "code": "8591101DF2789B0001UF",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...lona. 08033 Barcelona. Reserva. 9F1-2 CAP DR: CARLES RIBAS. 8591101DF2789B0001UF CALLE FOC 112 BJO AMBULATORI, 08038, BARCELONA. Barcelona...."
+          },
+          {
+            "code": "6940451CF7664S0001RP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...NA. Barcelona. 08038 Barcelona. Fase 2. 9F1-3 CAP VENDRELL. 6940451CF7664S0001RP C/Transversal 4. El Vendrell. 43700 Tarragona. Fase 2. 9F1-..."
+          },
+          {
+            "code": "3089004DF2938N0001PE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...43700 Tarragona. Fase 2. 9F1-4 CAP SANT QUIRZE DEL VALLÈS. 3089004DF2938N0001PE AVENIDA EGARA 0 ESQ ARRAHONA-CAP, 08192, CAN CASABLANQUES...."
+          },
+          {
+            "code": "6196301DG9769N0001MY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...43500 Barcelona. Fase 2. 9F1-5 Institut Alexandre Deulofeu. 6196301DG9769N0001MY C. Joaquim Cusí Fortunet, 3. Figueres. 17600 Girona. Reserv...",
+            "coordinates": {
+              "latitude": 42.2676718579088,
+              "longitude": 2.9531733942637,
+              "address": "CL JOAQUIM CUSI I FORTUNET 3 FIGUERES (GIRONA)"
+            }
+          },
+          {
+            "code": "4959902DF3845H0001WQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...600 Girona. Reserva. 9F1-6 CC SANT ADRIÀ DEL BESÒS LA MINA. 4959902DF3845H0001WQ C. Ponent 37. Sant Adrià del Besòs. 08930 Barcelona. Fase 2...",
+            "coordinates": {
+              "latitude": 41.4204601131243,
+              "longitude": 2.22056948671124,
+              "address": "CL PONENT SANT ADRIA DE BESOS (BARCELONA)"
+            }
+          },
+          {
+            "code": "3844102DF2734D0016OI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...08930 Barcelona. Fase 2. 9F1-7 CC PRAT DE LLOBREGAT-DELTA. 3844102DF2734D0016OI C. Riu Llobregat 92. El Prat del Llobregat. 08820 Barcelona...",
+            "coordinates": {
+              "latitude": 41.3163047457728,
+              "longitude": 2.08788286271344,
+              "address": "CL RIU LLOBREGAT 92 EL PRAT DE LLOBREGAT (BARCELONA)"
+            }
+          },
+          {
+            "code": "4458503CF3845G0001UG",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...8820 Barcelona. Fase 2. 9F1-8 CC +CGG SANT ADRIÀ DEL BESÒS. 4458503CF3845G0001UG C. Jaume Huguet 2. Sant Adrià del Besòs. 08930 Barcelona. F..."
+          },
+          {
+            "code": "5663102DF2956D0001SW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...F1-9 Rehabilitación central bomberos Cerdanyola del Vallés. 5663102DF2956D0001SW Avda serragallliners sn. Cerdanyola del Vallès. 08193 Barce...",
+            "coordinates": {
+              "latitude": 41.5035988715173,
+              "longitude": 2.10954071571557,
+              "address": "AV SERRAGALLINERS CERDANYOLA DEL VALLES (BARCELONA)"
+            }
+          },
+          {
+            "code": "4398038DG0149G0001QR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Fase 1. 9F1-10 Rehabilitación energética comisaría Manresa. 4398038DG0149G0001QR Avenida Països Catalans 169-171. Manresa. 08243 Barcelona...."
+          },
+          {
+            "code": "3857913DG8435F0001DA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...tación Edificio regional tráfico policía autonómica Girona. 3857913DG8435F0001DA C/Sta Coloma km 0. Girona. 17005 Girona. Reserva. 9F1-12 Re..."
+          },
+          {
+            "code": "9251312DF1795C0001UH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...rva. 9F1-12 Rehabilitación sede regional bomberos Sant Boi. 9251312DF1795C0001UH C/Mare de Déu de Núria 24. Sant Boi de Llobregat. 08830 Bar..."
+          },
+          {
+            "code": "1988704CF9718N0001RP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ehabilitación energética comissaria Vilafranca del Penedès. 1988704CF9718N0001RP C. Subirats, 7. Vilafranca del Penedés. 08720 Barcelona. Fa..."
+          },
+          {
+            "code": "71410B9CF7674A0001XR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1. 9F1-14 Rehabilitación energética comisaría El Vendrell. 71410B9CF7674A0001XR C. Cesar Martinell i Brunet, 20-24. El Vendrell. 43700 Tarr..."
+          },
+          {
+            "code": "3711301CG7931S0001XM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...9F1-15 Rehabilitación energética comisaría La Seu d'Urgell. 3711301CG7931S0001XM Av. Guillem Graell, 92. La Seu d'Urgell. 25700 Lleida. Rese..."
+          },
+          {
+            "code": "1467202DG4016E0001MS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...comissaria edificio regional policía autonómica Granollers. 1467202DG4016E0001MS C. de l'Olivar, 6. Granollers. 08140 Barcelona. Fase 2. 9F1..."
+          },
+          {
+            "code": "3240906CF5534A0001QT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...OVACIÓ CLIMATITZACIÓ CAMPUS CATALUNYA (Edifici A1-D1-CRAI). 3240906CF5534A0001QT Avinguda Catalunya, 33. Tarragona. 43002 Tarragona. Fase 1....",
+            "coordinates": {
+              "latitude": 41.1225677183209,
+              "longitude": 1.25017700680972,
+              "address": "AV CATALUNYA 33 TARRAGONA (TARRAGONA)"
+            }
+          },
+          {
+            "code": "5251903CG5165S0001JH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. Fase 1. 9F1-18 Dipòsit de Patrimoni Cultural de Cervera. 5251903CG5165S0001JH Motoliu Poligon-Industrial. Cervera. 25200 Lleida. Fase 2....",
+            "coordinates": {
+              "latitude": 41.6734850231616,
+              "longitude": 1.25965018044279,
+              "address": "AV POLIGON INDUSTRIAL 49 CERVERA (LLEIDA)"
+            }
+          },
+          {
+            "code": "2403401DF2920C0001SJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...CRBMC (Centre de Restauració de Béns Mobles de Catalunya). 2403401DF2920C0001SJ C. Arnau Cadell, 30. Sant Cugat del Vallès. 08197 Barcelona..."
+          },
+          {
+            "code": "1413110BF9211C0001UU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...tuaciones de mejora energética, instalaciones y estructura. 1413110BF9211C0001UU Plaza dels Estudis n.º4. Tortosa. 43500 Tarragona. Fase 2...."
+          },
+          {
+            "code": "6144001CG5164S0001PX",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...tuaciones de mejora energética, instalaciones y envolvente. 6144001CG5164S0001PX C/Estudivell n.º16. Cervera. 25200 Lleida. Fase 2. 9F1-22 C..."
+          },
+          {
+            "code": "000207200DG30C0001PI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ducativo L'Alzina_Actuaciones de rehabilitación energética. 000207200DG30C0001PI C/de Garraf. Masia mas del Bon Retorn. Palau-solità i Plega..."
+          },
+          {
+            "code": "8783701DF2888D0001DB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...cativo Can Llupià_Actuaciones de rehabilitación energética. 8783701DF2888D0001DB C/Germans Desvalls 58-60. Barcelona. 08035 Barcelona. Fase..."
+          },
+          {
+            "code": "001308500DF09B0001WB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ntro Penitenciario Brians 1_Rehabilitación energética UHPP. 001308500DF09B0001WB Carretera de Martorell a Capellades, km 23. Sant Esteve Ses...",
+            "coordinates": {
+              "latitude": 41.4675619580097,
+              "longitude": 1.88447635227891,
+              "address": "PL SECTOR BRIANS (2)  7214901 SANT ESTEVE SESROVIRES (BARCELONA)"
+            }
+          },
+          {
+            "code": "4797710EG1749N0001QU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...steve Sesrovires. 08635 Barcelona. Fase 2. 9F2-1 CAP ROSES. 4797710EG1749N0001QU CARRETERA MAS OLIVA 23 C.A.P.–EMERGÈNCIA, 17480 ROSES. Mas..."
+          },
+          {
+            "code": "3968105DG8436H0001FM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Oliva. 17480 Girona. Fase 2. 9F2-2 CAP CAN GILBERT DEL PLA. 3968105DG8436H0001FM CALLE SANT SEBASTIA 50 C.A.P.–COMPL., 17006 GIRONA. Girona....",
+            "coordinates": {
+              "latitude": 41.9715694851337,
+              "longitude": 2.80500378717058,
+              "address": "CL S SEBASTIA-STA EUGENIA 50 GIRONA (GIRONA)"
+            }
+          },
+          {
+            "code": "4503730CG2140S0001GW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...GIRONA. Girona. 17006 Girona. Fase 2. 9F2-3 CAP MOLLERUSSA. 4503730CG2140S0001GW Miralcamp, s/n. Mollerussa. 25230 Lleida. Fase 2. 9F2-4 Ins..."
+          },
+          {
+            "code": "0312502BF9201A0001FI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... Mollerussa. 25230 Lleida. Fase 2. 9F2-4 Institut Dertosa. 0312502BF9201A0001FI Avinguda de l'estadi número 8. TORTOSA. 43500 TARRAGONA. Re...",
+            "coordinates": {
+              "latitude": 40.8126388349042,
+              "longitude": 0.51442477630799,
+              "address": "AV ESTADI DE L' 8 TORTOSA (TARRAGONA)"
+            }
+          },
+          {
+            "code": "5376602DF3857E0001FS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...o 8. TORTOSA. 43500 TARRAGONA. Reserva. 9F2-5 CAP SANT ROC. 5376602DF3857E0001FS Velez Rubio, s/n. Badalona. 08913 Barcelona. Fase 2. 9F2-6..."
+          },
+          {
+            "code": "4199602DF3949N0001PD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... Badalona. 08913 Barcelona. Fase 2. 9F2-6 CAP PLANA LLEDÓ. 4199602DF3949N0001PD AVENIDA RIVOLI 0 ESQ S/N GALLECS C.A.P., 08100, MOLLET DEL...",
+            "coordinates": {
+              "latitude": 41.546377820984,
+              "longitude": 2.20934448591966,
+              "address": "AV RIVOLI 7 MOLLET DEL VALLES (BARCELONA)"
+            }
+          },
+          {
+            "code": "4807402DF2840H0001SL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...el VALLÈS. 08100 Barcelona. Reserva. 9F2-7 CAP CAN VIDALET. 4807402DF2840H0001SL Bòbila,s/n. Esplugues de Llobregat. 08950 Barcelona. Fase 2..."
+          },
+          {
+            "code": "6693604DF2769D0001UQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...lobregat. 08950 Barcelona. Fase 2. 9F2-8 CAP AMADEU TORNER. 6693604DF2769D0001UQ Amadeu Torner,63. L'Hospitalet de Llobregat. 08902 Barcelon..."
+          },
+          {
+            "code": "8002502CF0180S0001GW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de Llobregat. 08902 Barcelona. Fase 2. 9F2-9 CAP DELTEBRE. 8002502CF0180S0001GW AVENIDA ESPORTIVA S/N, 43580, DELTEBRE. Deltebre. 43580 Tar..."
+          },
+          {
+            "code": "7476211CF1577N0001QE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...BRE. Deltebre. 43580 Tarragona. Reserva. 9F2-10 CAP FALSET. 7476211CF1577N0001QE C/Les Torres 1. Falset. 43730 Tarragona. Fase 2. 9F2-11 CAP..."
+          },
+          {
+            "code": "1681719DF3818B0001OO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Falset. 43730 Tarragona. Fase 2. 9F2-11 CAP RIO DE JANEIRO. 1681719DF3818B0001OO C/Avd. Rio de Janeiro 83/91. Barcelona. 08016 Barcelona. Fa...",
+            "coordinates": {
+              "latitude": 41.4398683675817,
+              "longitude": 2.18187416208113,
+              "address": "CL BALTASAR GRACIAN 1 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "code": "1183501CF4518C0001IW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... Barcelona. 08016 Barcelona. Fase 2. 9F2-12 CAP LLIBERTAT. 1183501CF4518C0001IW CL GRAL MORAGUES 52 CAP GENERAL MORAGUES. Reus. 43201 Tarra..."
+          },
+          {
+            "code": "1921314CF0512B0001DR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...assa. 08223 Barcelona. Fase 2. 9F2-14 HOSPITAL MÓRA D’EBRE. 1921314CF0512B0001DR C/Benet Masseguer 2. Móra d'Ebre. 43740 Tarragona. Reserva....",
+            "coordinates": {
+              "latitude": 41.0950708001991,
+              "longitude": 0.638793901687405,
+              "address": "CL BENET MESSEGUER 2 MORA D'EBRE (TARRAGONA)"
+            }
+          },
+          {
+            "code": "2437404CF5523E0001EB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...agona. Reserva. 9F2-15 Institut Antoni de Martí i Franquès. 2437404CF5523E0001EB C/Enric d'Ossó 3. TARRAGONA. 43005 TARRAGONA. Fase 2. 9F2-1..."
+          },
+          {
+            "code": "2226604DF3822E0001PU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...TARRAGONA. Fase 2. 9F2-16 Biblioteca-Dipòsit de les Aigües. 2226604DF3822E0001PU C/Wellington, 46. Barcelona. 08005 Barcelona. Fase 2. 9F2-1...",
+            "coordinates": {
+              "latitude": 41.3904950615693,
+              "longitude": 2.18891225646703,
+              "address": "CL WELLINGTON 46 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "code": "1799401CG0019H0001ZY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...n, 46. Barcelona. 08005 Barcelona. Fase 2. 9F2-17 Rectorat. 1799401CG0019H0001ZY Pl. Víctor Siurana, 1. Lleida. 25003 Lleida. Fase 2. 9F2-18..."
+          },
+          {
+            "code": "17149A001000140001BM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "17",
+              "municipalityCode": "149",
+              "sector": "A",
+              "polygon": "1",
+              "parcel": "14"
+            },
+            "isValidChecksum": true,
+            "context": "...1. Lleida. 25003 Lleida. Fase 2. 9F2-18 Sant Pere de Rodes. 17149A001000140001BM Carretera de Vilajuiga. El Port de la Selva. 17489 Girona....",
+            "coordinates": {
+              "latitude": 42.3240450612029,
+              "longitude": 3.16389533562193,
+              "address": "Polígono 1 Parcela 14 SANT PERE DE RODES-GENCAT LA PALLERA. EL PORT DE LA SELVA (GIRONA)"
+            }
+          },
+          {
+            "code": "1113001CG9411S0001LF",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la Selva. 17489 Girona. Reserva. 9F2-19 Castell de Cardona. 1113001CG9411S0001LF Apartat de Correus 25. Cardona. 08261 Barcelona. Reserva. 9...",
+            "coordinates": {
+              "latitude": 41.9143517234346,
+              "longitude": 1.6851452531837,
+              "address": "LG PARADOR NACIONAL CARDONA (BARCELONA)"
+            }
+          },
+          {
+            "code": "43085A004001110000DZ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "085",
+              "sector": "A",
+              "polygon": "4",
+              "parcel": "111"
+            },
+            "isValidChecksum": true,
+            "context": "...rdona. 08261 Barcelona. Reserva. 9F2-20 Castell de Miravet. 43085A004001110000DZ Camí del Castell s/n, entre N-420 i C-230. Miravet. 43747 T...",
+            "coordinates": {
+              "latitude": 41.0355729681122,
+              "longitude": 0.594273097351362,
+              "address": "Polígono 4 Parcela 111 VALLETA. MIRAVET (TARRAGONA)"
+            }
+          },
+          {
+            "code": "7324450DG1072B0001YB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...CTEC (Museu Nacional de la Ciència i Tècnica de Catalunya). 7324450DG1072B0001YB Rambla d'Ègara, 270. Terrassa. 08221 Barcelona. Fase 2. 9F2..."
+          },
+          {
+            "code": "0778601CF4507H0001PE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. 08221 Barcelona. Fase 2. 9F2-22 Estación Enológica Reus. 0778601CF4507H0001PE Passeig de Sunyer, 4, 6. Reus. 43202 Tarragona. Fase 2. 9F2..."
+          },
+          {
+            "code": "5224801DG0652S0001BI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ona. 17003 Girona. Fase 2. 9R-2 HOSPITAL COMARCAL DE BERGA. 5224801DG0652S0001BI CR RIBES Polígono 1. Berga. 08600 Barcelona. Reserva. 9R-3..."
+          },
+          {
+            "code": "1003117BF9210C0001ZD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ono 1. Berga. 08600 Barcelona. Reserva. 9R-3 CAP EL TEMPLE. 1003117BF9210C0001ZD AVENIDA DE SANTA MARIA ROSA MO 00004 LOC AMBULATORI, 43500,..."
+          },
+          {
+            "code": "5054103CG8055S0001HB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Reserva. 9R-6 Rehabilitación energética comisaría Igualada. 5054103CG8055S0001HB Av. Països Catalans, 20-22. Igualada. 08700 Barcelona. Rese..."
+          },
+          {
+            "code": "6701501CG7560S0002SX",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Reserva. 9R-7 Rehabilitación energética comisaría Solsona. 6701501CG7560S0002SX C. Mossèn Jacint Verdaguer, 19. Solsona. 25280 Lleida. Rese...",
+            "coordinates": {
+              "latitude": 41.9923538498348,
+              "longitude": 1.51114742909934,
+              "address": "CL MN JACINT VERDAGUER, D'EN 19 SOLSONA (LLEIDA)"
+            }
+          },
+          {
+            "code": "0512104CG0101B0001MQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Reserva. 9R-8 Rehabilitación sede regional bomberos Lleida. 0512104CG0101B0001MQ C/Victoria Kent, sn. Lleida. 25199 Lleida. Fase 1. 9R-9 Reh..."
+          },
+          {
+            "code": "1809511CG0111A0001KL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. Fase 1. 9R-9 Rehabilitación energética comisaría Lleida. 1809511CG0111A0001KL C. Sant Hilari, 38. Lleida. 25071 Lleida. Reserva. 9R-10 Ce..."
+          },
+          {
+            "code": "0017229DG4013S0001PR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...iario Quatre Camins_Mejora energética en edificio exterior. 0017229DG4013S0001PR C/Vallderiolf. La Roca del Vallès. 08430 Barcelona. Tabla 1..."
+          },
+          {
+            "code": "5471405DG8457A0001M",
+            "length": 19,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de Girona.",
+            "coordinates": {
+              "latitude": 41.9746528201063,
+              "longitude": 2.82352220434276,
+              "address": "CL EMILI GRAHIT 77 GIRONA (GIRONA)"
+            }
+          },
+          {
+            "code": "4353501DF2745C",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela  de El Prat del Llobregat.",
+            "coordinates": {
+              "latitude": 41.3248021857902,
+              "longitude": 2.09500355444037,
+              "address": "CL CORONEL SANFELIU 21 EL PRAT DE LLOBREGAT (BARCELONA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Barcelona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1989935DF3818H0001IJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.4471035935707,
+              "longitude": 2.18351946272311,
+              "address": "CL VIA FAVENCIA 297 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Barcelona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8591101DF2789B0001UF",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "El Vendrell.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6940451CF7664S0001RP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Can Casablanques.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3089004DF2938N0001PE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Figueres.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6196301DG9769N0001MY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 42.2676718579088,
+              "longitude": 2.9531733942637,
+              "address": "CL JOAQUIM CUSI I FORTUNET 3 FIGUERES (GIRONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Adrià del Besòs.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4959902DF3845H0001WQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.4204601131243,
+              "longitude": 2.22056948671124,
+              "address": "CL PONENT SANT ADRIA DE BESOS (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "El Prat del Llobregat.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3844102DF2734D0016OI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.3163047457728,
+              "longitude": 2.08788286271344,
+              "address": "CL RIU LLOBREGAT 92 EL PRAT DE LLOBREGAT (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Adrià del Besòs.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4458503CF3845G0001UG",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cerdanyola del Vallès.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5663102DF2956D0001SW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.5035988715173,
+              "longitude": 2.10954071571557,
+              "address": "AV SERRAGALLINERS CERDANYOLA DEL VALLES (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manresa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4398038DG0149G0001QR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Girona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3857913DG8435F0001DA",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Boi de Llobregat.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9251312DF1795C0001UH",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Vilafranca del Penedés.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1988704CF9718N0001RP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "El Vendrell.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "71410B9CF7674A0001XR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "La Seu d'Urgell.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3711301CG7931S0001XM",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granollers.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1467202DG4016E0001MS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Tarragona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3240906CF5534A0001QT",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.1225677183209,
+              "longitude": 1.25017700680972,
+              "address": "AV CATALUNYA 33 TARRAGONA (TARRAGONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cervera.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5251903CG5165S0001JH",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.6734850231616,
+              "longitude": 1.25965018044279,
+              "address": "AV POLIGON INDUSTRIAL 49 CERVERA (LLEIDA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Cugat del Vallès.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2403401DF2920C0001SJ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Tortosa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1413110BF9211C0001UU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cervera.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6144001CG5164S0001PX",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Palau-solità i Plegamans.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "000207200DG30C0001PI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Barcelona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8783701DF2888D0001DB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Esteve Sesrovires.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "001308500DF09B0001WB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.4675619580097,
+              "longitude": 1.88447635227891,
+              "address": "PL SECTOR BRIANS (2)  7214901 SANT ESTEVE SESROVIRES (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mas Oliva.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4797710EG1749N0001QU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Girona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "3968105DG8436H0001FM",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.9715694851337,
+              "longitude": 2.80500378717058,
+              "address": "CL S SEBASTIA-STA EUGENIA 50 GIRONA (GIRONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mollerussa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4503730CG2140S0001GW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "TORTOSA.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0312502BF9201A0001FI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 40.8126388349042,
+              "longitude": 0.51442477630799,
+              "address": "AV ESTADI DE L' 8 TORTOSA (TARRAGONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Badalona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5376602DF3857E0001FS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mollet del VALLÈS.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4199602DF3949N0001PD",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.546377820984,
+              "longitude": 2.20934448591966,
+              "address": "AV RIVOLI 7 MOLLET DEL VALLES (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Esplugues de Llobregat.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4807402DF2840H0001SL",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "L'Hospitalet de Llobregat.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6693604DF2769D0001UQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Deltebre.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8002502CF0180S0001GW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Falset.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7476211CF1577N0001QE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Barcelona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1681719DF3818B0001OO",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.4398683675817,
+              "longitude": 2.18187416208113,
+              "address": "CL BALTASAR GRACIAN 1 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Reus.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1183501CF4518C0001IW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Móra d'Ebre.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1921314CF0512B0001DR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.0950708001991,
+              "longitude": 0.638793901687405,
+              "address": "CL BENET MESSEGUER 2 MORA D'EBRE (TARRAGONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "TARRAGONA.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2437404CF5523E0001EB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Barcelona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2226604DF3822E0001PU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.3904950615693,
+              "longitude": 2.18891225646703,
+              "address": "CL WELLINGTON 46 BARCELONA (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Lleida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1799401CG0019H0001ZY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "El Port de la Selva.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "17149A001000140001BM",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 42.3240450612029,
+              "longitude": 3.16389533562193,
+              "address": "Polígono 1 Parcela 14 SANT PERE DE RODES-GENCAT LA PALLERA. EL PORT DE LA SELVA (GIRONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cardona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1113001CG9411S0001LF",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.9143517234346,
+              "longitude": 1.6851452531837,
+              "address": "LG PARADOR NACIONAL CARDONA (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Miravet.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "43085A004001110000DZ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.0355729681122,
+              "longitude": 0.594273097351362,
+              "address": "Polígono 4 Parcela 111 VALLETA. MIRAVET (TARRAGONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Terrassa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7324450DG1072B0001YB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Reus.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0778601CF4507H0001PE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Sant Esteve Sesrovires.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "001308500DF09B0001WB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.4675619580097,
+              "longitude": 1.88447635227891,
+              "address": "PL SECTOR BRIANS (2)  7214901 SANT ESTEVE SESROVIRES (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Girona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5471405DG8457A0001M",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.9746528201063,
+              "longitude": 2.82352220434276,
+              "address": "CL EMILI GRAHIT 77 GIRONA (GIRONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Berga.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5224801DG0652S0001BI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Tortosa.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1003117BF9210C0001ZD",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "El Prat del Llobregat.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4353501DF2745C",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.3248021857902,
+              "longitude": 2.09500355444037,
+              "address": "CL CORONEL SANFELIU 21 EL PRAT DE LLOBREGAT (BARCELONA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Igualada.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5054103CG8055S0001HB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Solsona.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6701501CG7560S0002SX",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 41.9923538498348,
+              "longitude": 1.51114742909934,
+              "address": "CL MN JACINT VERDAGUER, D'EN 19 SOLSONA (LLEIDA)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Lleida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0512104CG0101B0001MQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Lleida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1809511CG0111A0001KL",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "La Roca del Vallès.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0017229DG4013S0001PR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 41.4471035935707,
+          "longitude": 2.18351946272311,
+          "cadastralReference": "1989935DF3818H0001IJ",
+          "address": "CL VIA FAVENCIA 297 BARCELONA (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 42.2676718579088,
+          "longitude": 2.9531733942637,
+          "cadastralReference": "6196301DG9769N0001MY",
+          "address": "CL JOAQUIM CUSI I FORTUNET 3 FIGUERES (GIRONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.4204601131243,
+          "longitude": 2.22056948671124,
+          "cadastralReference": "4959902DF3845H0001WQ",
+          "address": "CL PONENT SANT ADRIA DE BESOS (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.3163047457728,
+          "longitude": 2.08788286271344,
+          "cadastralReference": "3844102DF2734D0016OI",
+          "address": "CL RIU LLOBREGAT 92 EL PRAT DE LLOBREGAT (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.5035988715173,
+          "longitude": 2.10954071571557,
+          "cadastralReference": "5663102DF2956D0001SW",
+          "address": "AV SERRAGALLINERS CERDANYOLA DEL VALLES (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.1225677183209,
+          "longitude": 1.25017700680972,
+          "cadastralReference": "3240906CF5534A0001QT",
+          "address": "AV CATALUNYA 33 TARRAGONA (TARRAGONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.6734850231616,
+          "longitude": 1.25965018044279,
+          "cadastralReference": "5251903CG5165S0001JH",
+          "address": "AV POLIGON INDUSTRIAL 49 CERVERA (LLEIDA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.4675619580097,
+          "longitude": 1.88447635227891,
+          "cadastralReference": "001308500DF09B0001WB",
+          "address": "PL SECTOR BRIANS (2)  7214901 SANT ESTEVE SESROVIRES (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.9715694851337,
+          "longitude": 2.80500378717058,
+          "cadastralReference": "3968105DG8436H0001FM",
+          "address": "CL S SEBASTIA-STA EUGENIA 50 GIRONA (GIRONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.8126388349042,
+          "longitude": 0.51442477630799,
+          "cadastralReference": "0312502BF9201A0001FI",
+          "address": "AV ESTADI DE L' 8 TORTOSA (TARRAGONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.546377820984,
+          "longitude": 2.20934448591966,
+          "cadastralReference": "4199602DF3949N0001PD",
+          "address": "AV RIVOLI 7 MOLLET DEL VALLES (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.4398683675817,
+          "longitude": 2.18187416208113,
+          "cadastralReference": "1681719DF3818B0001OO",
+          "address": "CL BALTASAR GRACIAN 1 BARCELONA (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.0950708001991,
+          "longitude": 0.638793901687405,
+          "cadastralReference": "1921314CF0512B0001DR",
+          "address": "CL BENET MESSEGUER 2 MORA D'EBRE (TARRAGONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.3904950615693,
+          "longitude": 2.18891225646703,
+          "cadastralReference": "2226604DF3822E0001PU",
+          "address": "CL WELLINGTON 46 BARCELONA (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 42.3240450612029,
+          "longitude": 3.16389533562193,
+          "cadastralReference": "17149A001000140001BM",
+          "address": "Polígono 1 Parcela 14 SANT PERE DE RODES-GENCAT LA PALLERA. EL PORT DE LA SELVA (GIRONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.9143517234346,
+          "longitude": 1.6851452531837,
+          "cadastralReference": "1113001CG9411S0001LF",
+          "address": "LG PARADOR NACIONAL CARDONA (BARCELONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.0355729681122,
+          "longitude": 0.594273097351362,
+          "cadastralReference": "43085A004001110000DZ",
+          "address": "Polígono 4 Parcela 111 VALLETA. MIRAVET (TARRAGONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.9923538498348,
+          "longitude": 1.51114742909934,
+          "cadastralReference": "6701501CG7560S0002SX",
+          "address": "CL MN JACINT VERDAGUER, D'EN 19 SOLSONA (LLEIDA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.9746528201063,
+          "longitude": 2.82352220434276,
+          "cadastralReference": "5471405DG8457A0001M",
+          "address": "CL EMILI GRAHIT 77 GIRONA (GIRONA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 41.3248021857902,
+          "longitude": 2.09500355444037,
+          "cadastralReference": "4353501DF2745C",
+          "address": "CL CORONEL SANFELIU 21 EL PRAT DE LLOBREGAT (BARCELONA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-26466",
+      "section": "3",
+      "epigraph": "Comunidad Autónoma de Extremadura. Convenio",
+      "department": "Ministerio de Vivienda y Agenda Urbana",
+      "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Agenda Urbana y Arquitectura, por la que se publica la Adenda de modificación del Convenio con la Comunidad Autónoma de Extremadura, para la ejecución de las actuaciones incluidas en el Programa de Impulso a la Rehabilitación de Edificios Públicos, dentro del Plan de Recuperación, Transformación y Resiliencia y con cargo a los fondos «Next Generation».",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26466",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26466",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-A-2026-26466.pdf",
+      "matches": {
+        "cadastralCount": 29,
+        "coordinatesCount": 0,
+        "parcelsCount": 23,
+        "cadastralReferences": [
+          {
+            "code": "1320301QD3112S0001SW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...el inmueble Municipio C.P. Provincia Fase 2. 11F1-1 LA PAZ. 1320301QD3112S0001SW (EDIFICIOS SIN CATASTRAR) Av./ de las Comunidades. Mérida...."
+          },
+          {
+            "code": "6414301QD2161S0001IH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...nidades. Mérida. 06800 Badajoz. Reserva. 11F2-1 SEDE CEXMA. 6414301QD2161S0001IH C/ Logroño 7. Mérida. 06800 Badajoz. Fase 2. 11F2-2 CS PLAZ..."
+          },
+          {
+            "code": "5734301QD2753D0001KQ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...7. Mérida. 06800 Badajoz. Fase 2. 11F2-2 CS PLAZA DE ARGEL. 5734301QD2753D0001KQ Av./Hernán Cortés 15. Cáceres. 10004 Cáceres. Fase 2. 11F2-..."
+          },
+          {
+            "code": "6318002QD2761G0001PZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...eres. 10004 Cáceres. Fase 2. 11F2-3 RESIDENCIA DEPORTISTAS. 6318002QD2761G0001PZ Av./Pablo Naranjo 3. Cáceres. 10005 Cáceres. Fase 1. 11F2-4..."
+          },
+          {
+            "code": "5841202PD7054B0001SS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 10005 Cáceres. Fase 1. 11F2-4 ESTACIÓN AUTOBUSES BADAJOZ. 5841202PD7054B0001SS C/ José Rebollo 2. Badajoz. 06010 Badajoz. Fase 2. 11F2-5 S..."
+          },
+          {
+            "code": "8599006QD2089N0001LO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...06010 Badajoz. Fase 2. 11F2-5 SEDE CONSEJERÍA AGRICULTURA. 8599006QD2089N0001LO Av./Reina Sofía Sur 1. Mérida. 06800 Badajoz. Reserva. 11R-...",
+            "coordinates": {
+              "latitude": 38.9056682526039,
+              "longitude": -6.36670118931286,
+              "address": "TN REINA SOFIA SUR 1(A) MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "code": "5876006PD7057F0001OU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": ".... 06800 Badajoz. Reserva. 11R-1 LABORATORIO SANIDAD ANIMAL. 5876006PD7057F0001OU Camino Santa Engracia 14. Badajoz. 06007 Badajoz. Reserva...."
+          },
+          {
+            "code": "001300600PD45F0001DS",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...4. Badajoz. 06007 Badajoz. Reserva. 11R-2 ALBERGUE JUVENIL. 001300600PD45F0001DS Puerto Roque, Valencia de Alcántara. Valencia de Alcántara....",
+            "coordinates": {
+              "latitude": 39.3415726796379,
+              "longitude": -7.29213445011104,
+              "address": "LG PUERTO ROQUE VALENCIA DE ALCANTARA (CÁCERES)"
+            }
+          },
+          {
+            "code": "0290330QD1909S0001KK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...515 Cáceres. Reserva. 11R-3 HOSPEDERÍA PUENTE DE ALCONÉTAR. 0290330QD1909S0001KK Plaza de la Constitución 17. Garrovillas de Alconétar. 1094..."
+          },
+          {
+            "code": "6380501UH0868S0001LT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...40 Cáceres. Reserva. 11R-4 CENTRO DE SALUD CABEZA DEL BUEY. 6380501UH0868S0001LT Av. Nuestra Señora de Belén 34. Cabeza del Buey. 06600 Bada...",
+            "coordinates": {
+              "latitude": 38.7179351592368,
+              "longitude": -5.2288294127859,
+              "address": "AV NTRA SRA DE BELEN 24 CABEZA DEL BUEY (BADAJOZ)"
+            }
+          },
+          {
+            "code": "6166001QC2566N0001ZY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...6600 Badajoz. Fase 2. 11R-5 ESTACIÓN DE AUTOBUSES DE ZAFRA. 6166001QC2566N0001ZY Ctra. Badajoz Granada 4. Zafra. 06300 Badajoz. Reserva. 11R..."
+          },
+          {
+            "code": "0694101QE1209S0001WZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...300 Badajoz. Reserva. 11R-6 ESTACIÓN DE AUTOBUSES DE CORIA. 0694101QE1209S0001WZ Calle Chile. Coria. 10800 Cáceres. Fase 2. 11R-7 ESTACIÓN D..."
+          },
+          {
+            "code": "9109416QD2190N0001SE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...800 Cáceres. Fase 2. 11R-7 ESTACIÓN DE AUTOBUSES DE MÉRIDA. 9109416QD2190N0001SE Calle Puerto Rico 4. Mérida. 06800 Badajoz. Reserva. 11R-8..."
+          },
+          {
+            "code": "7730901QD2173S0001WI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Reserva. 11R-8 CENTRO DE SERVICIOS AL TRANSPORTE DE MÉRIDA. 7730901QD2173S0001WI/7730902QD2173S0001AI/7730903QD2173S0001BI/7829601QD2172N000...",
+            "coordinates": {
+              "latitude": 38.9350577210579,
+              "longitude": -6.37330340356533,
+              "address": "UR TERMINAL TRANSPORTES 2 MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "code": "7730902QD2173S0001AI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...DE SERVICIOS AL TRANSPORTE DE MÉRIDA. 7730901QD2173S0001WI/7730902QD2173S0001AI/7730903QD2173S0001BI/7829601QD2172N0001GY/7929601QD2172N000..."
+          },
+          {
+            "code": "7730903QD2173S0001BI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...SPORTE DE MÉRIDA. 7730901QD2173S0001WI/7730902QD2173S0001AI/7730903QD2173S0001BI/7829601QD2172N0001GY/7929601QD2172N0001UY/7929602QD2172N000..."
+          },
+          {
+            "code": "7829601QD2172N0001GY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...0901QD2173S0001WI/7730902QD2173S0001AI/7730903QD2173S0001BI/7829601QD2172N0001GY/7929601QD2172N0001UY/7929602QD2172N0001HY/7930601QD2173S000..."
+          },
+          {
+            "code": "7929601QD2172N0001UY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...0902QD2173S0001AI/7730903QD2173S0001BI/7829601QD2172N0001GY/7929601QD2172N0001UY/7929602QD2172N0001HY/7930601QD2173S0001BI Ur. Terminal de T...",
+            "coordinates": {
+              "latitude": 38.9342272696823,
+              "longitude": -6.37165349420549,
+              "address": "UR TERMINAL TRANSPORTES 6 MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "code": "7929602QD2172N0001HY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...0903QD2173S0001BI/7829601QD2172N0001GY/7929601QD2172N0001UY/7929602QD2172N0001HY/7930601QD2173S0001BI Ur. Terminal de Transporte. Mérida. 06...",
+            "coordinates": {
+              "latitude": 38.934003603133,
+              "longitude": -6.37151133613514,
+              "address": "UR TERMINAL TRANSPORTES 7 MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "code": "7930601QD2173S0001BI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...9601QD2172N0001GY/7929601QD2172N0001UY/7929602QD2172N0001HY/7930601QD2173S0001BI Ur. Terminal de Transporte. Mérida. 06800 Badajoz. Reserva...."
+          },
+          {
+            "code": "0014538QD3101S0001GR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a. 06800 Badajoz. Reserva. 11R-9 EDIFICIO ADRIANO 4 MÉRIDA. 0014538QD3101S0001GR Calle Adriano 4. Mérida. 06800 Badajoz. Fase 2. 11F2-6 ESTA..."
+          },
+          {
+            "code": "4238117PC9443N0001DD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...2. 11F2-6 ESTACIÓN DE AUTOBUSES DE JEREZ DE LOS CABALLEROS. 4238117PC9443N0001DD CL RODEO 8(A). Jerez de los Caballeros. 06380 Badajoz. Fase..."
+          },
+          {
+            "code": "2093075TK8129S0001GU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...e 2. 11F2-7 ESTACIÓN DE AUTOBUSES DE NAVALMORAL DE LA MATA. 2093075TK8129S0001GU PZ ESTACION 1. Navalmoral de la Mata. 10300 Cáceres. Fase 2...",
+            "coordinates": {
+              "latitude": 39.8947192419318,
+              "longitude": -5.54455861765518,
+              "address": "PZ ESTACION 1 NAVALMORAL DE LA MATA (CÁCERES)"
+            }
+          },
+          {
+            "code": "9357701QE4395E0001LP",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...00 Cáceres. Fase 2. 11F2-8 ESTACIÓN DE AUTOBUSES PLASENCIA. 9357701QE4395E0001LP C/ Tornavacas, 2. Plasencia. 10600 Cáceres. Fase 2. 11F2-9..."
+          },
+          {
+            "code": "6042403QC2864S0001LK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...eres. Fase 2. 11F2-9 ESTACIÓN DE AUTOBUSES DE ALMENDRALEJO. 6042403QC2864S0001LK CL JUAN CAMPOMANES PUERTO 4[A]. Almendralejo. 06200 Badajoz..."
+          },
+          {
+            "code": "1967503TJ5116N0001RI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...dajoz. Fase 2. 11F2-10 ESTACIÓN DE AUTOBUSES DE DON BENITO. 1967503TJ5116N0001RI Avenida Alonso Martín, 2. Don Benito. 06400 Badajoz. Fase 2...",
+            "coordinates": {
+              "latitude": 38.9621701258904,
+              "longitude": -5.86325586774761,
+              "address": "AV ALONSO MARTIN 2 ESTACIÓN DE AUTOBUSES DON BENITO (BADAJOZ)"
+            }
+          },
+          {
+            "code": "4669406PD7046H0001IR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...2. Don Benito. 06400 Badajoz. Fase 2. 11F2-11 ITV BADAJOZ. 4669406PD7046H0001IR El Nevero Industrial Park, Av. Miguel de Fabra, 8. Badajoz...."
+          },
+          {
+            "code": "5950504PD7055B0001KY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...1F2-12 SERVICIOS TERRITORIALES CONS. INFRAESTRUCT. BADAJOZ. 5950504PD7055B0001KY AV EUROPA 10. Badajoz. 06004 Badajoz. Fase 2. 11F2-13 EDIFI...",
+            "coordinates": {
+              "latitude": 38.873827648471,
+              "longitude": -6.97304186036241,
+              "address": "AV EUROPA 10 BADAJOZ (BADAJOZ)"
+            }
+          },
+          {
+            "code": "2444102QD2724C0001HB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...Badajoz. 06004 Badajoz. Fase 2. 11F2-13 EDIFICIO EDEA CICE. 2444102QD2724C0001HB C/ Herreros, 2, Pol. Industrial Capellanías. Cáceres. 10005..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1320301QD3112S0001SW",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6414301QD2161S0001IH",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5734301QD2753D0001KQ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6318002QD2761G0001PZ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Badajoz.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5841202PD7054B0001SS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "8599006QD2089N0001LO",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.9056682526039,
+              "longitude": -6.36670118931286,
+              "address": "TN REINA SOFIA SUR 1(A) MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Badajoz.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5876006PD7057F0001OU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Valencia de Alcántara.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "001300600PD45F0001DS",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 39.3415726796379,
+              "longitude": -7.29213445011104,
+              "address": "LG PUERTO ROQUE VALENCIA DE ALCANTARA (CÁCERES)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Garrovillas de Alconétar.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0290330QD1909S0001KK",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cabeza del Buey.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6380501UH0868S0001LT",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.7179351592368,
+              "longitude": -5.2288294127859,
+              "address": "AV NTRA SRA DE BELEN 24 CABEZA DEL BUEY (BADAJOZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Zafra.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6166001QC2566N0001ZY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Coria.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0694101QE1209S0001WZ",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9109416QD2190N0001SE",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "7730901QD2173S0001WI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.9350577210579,
+              "longitude": -6.37330340356533,
+              "address": "UR TERMINAL TRANSPORTES 2 MERIDA (BADAJOZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mérida.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "0014538QD3101S0001GR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de los Caballeros.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4238117PC9443N0001DD",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Navalmoral de la Mata.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2093075TK8129S0001GU",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 39.8947192419318,
+              "longitude": -5.54455861765518,
+              "address": "PZ ESTACION 1 NAVALMORAL DE LA MATA (CÁCERES)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Plasencia.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "9357701QE4395E0001LP",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Almendralejo.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "6042403QC2864S0001LK",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Don Benito.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "1967503TJ5116N0001RI",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.9621701258904,
+              "longitude": -5.86325586774761,
+              "address": "AV ALONSO MARTIN 2 ESTACIÓN DE AUTOBUSES DON BENITO (BADAJOZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Badajoz.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "4669406PD7046H0001IR",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Badajoz.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "5950504PD7055B0001KY",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 38.873827648471,
+              "longitude": -6.97304186036241,
+              "address": "AV EUROPA 10 BADAJOZ (BADAJOZ)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres.",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "2444102QD2724C0001HB",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 38.9056682526039,
+          "longitude": -6.36670118931286,
+          "cadastralReference": "8599006QD2089N0001LO",
+          "address": "TN REINA SOFIA SUR 1(A) MERIDA (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 39.3415726796379,
+          "longitude": -7.29213445011104,
+          "cadastralReference": "001300600PD45F0001DS",
+          "address": "LG PUERTO ROQUE VALENCIA DE ALCANTARA (CÁCERES)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.7179351592368,
+          "longitude": -5.2288294127859,
+          "cadastralReference": "6380501UH0868S0001LT",
+          "address": "AV NTRA SRA DE BELEN 24 CABEZA DEL BUEY (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.9350577210579,
+          "longitude": -6.37330340356533,
+          "cadastralReference": "7730901QD2173S0001WI",
+          "address": "UR TERMINAL TRANSPORTES 2 MERIDA (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.9342272696823,
+          "longitude": -6.37165349420549,
+          "cadastralReference": "7929601QD2172N0001UY",
+          "address": "UR TERMINAL TRANSPORTES 6 MERIDA (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.934003603133,
+          "longitude": -6.37151133613514,
+          "cadastralReference": "7929602QD2172N0001HY",
+          "address": "UR TERMINAL TRANSPORTES 7 MERIDA (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 39.8947192419318,
+          "longitude": -5.54455861765518,
+          "cadastralReference": "2093075TK8129S0001GU",
+          "address": "PZ ESTACION 1 NAVALMORAL DE LA MATA (CÁCERES)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.9621701258904,
+          "longitude": -5.86325586774761,
+          "cadastralReference": "1967503TJ5116N0001RI",
+          "address": "AV ALONSO MARTIN 2 ESTACIÓN DE AUTOBUSES DON BENITO (BADAJOZ)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 38.873827648471,
+          "longitude": -6.97304186036241,
+          "cadastralReference": "5950504PD7055B0001KY",
+          "address": "AV EUROPA 10 BADAJOZ (BADAJOZ)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-41388",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Transportes y Movilidad Sostenible",
+      "title": "Resolución de la Dirección General del Sector Ferroviario por la que se abre Información Pública y se convoca a los propietarios de los bienes y derechos afectados al levantamiento de las actas previas correspondientes al Expediente de Expropiación Forzosa 273ADIF2697 motivado por las obras del Proyecto constructivo para la supresión de los pasos a nivel del p.k. 25/600 y 25/797 de la línea RFIG 336 El Reguerón - Alacant-Terminal. T.M. de Elche (Alicante) en el término municipal de Elche/Elx (Alicante).",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41388",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41388",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41388.pdf",
+      "matches": {
+        "cadastralCount": 2,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [
+          {
+            "code": "001801500XH93F0001MX",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...alencia 9387 76 0 0 Rústica 02-02-2027/12:30 X-03.0651-0223 001801500XH93F0001MX Herrero Sánchez, José; Agullo Blasco, Josefa Pd Baya Alta 2..."
+          },
+          {
+            "code": "PARCELATITULAR",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...n individual. Término Municipal de Elche/Elx Finca Polígono/Ref. catastral Parcela Titular actual Domicilio Superficie parcela (m²) Expropiación (m²)..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "X-03.0651-0223",
+            "municipality": null,
+            "polygon": null,
+            "parcel": "28",
+            "cadastralReference": "001801500XH93F0001MX",
+            "owner": "Herrero Sánchez, José; Agullo Blasco, Josefa",
+            "use": "Urbano",
+            "surface": "02-02-2027/10:50",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41404",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 0,856 l/s de aguas subterráneas, denominado \"Pozo (Nuevo) nº2\", con destino a abastecimiento de población, en el término municipal de Orgaz (Toledo).",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41404",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41404",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41404.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 419240,
+            "y": 4386495,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de toma: X= 419.240; Y= 4.386.495",
+            "context": "...del pozo: 2,50 m. 17,00 m. Calificación del suelo: Rústico Coordenadas UTM Datum ETRS89 del punto de toma: X= 419.240; Y= 4.386.495 del huso 30 Título del derecho: Usos privativos por Disposi..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41405",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 2,40 l/s de aguas a derivar del arroyo Lobera, con destino a riego por gravedad, en el término municipal de Arenas de San Pedro (Ávila).",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41405",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41405",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41405.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 320319,
+            "y": 4454832,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de toma: X= 320.319; Y= 4.454.832",
+            "context": "...Volumen máximo anual (m³): 24000 Superficie regada (ha): 4 Coordenadas UTM Datum ETRS89 del punto de toma: X= 320.319; Y= 4.454.832 del huso 30 Título del derecho: Concesión otorgada por la C..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41406",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 4 l/s de aguas subterráneas, con destino a usos industriales (fábrica de gres porcelánico), en el término municipal de Camarma de Esteruelas (Madrid).",
+      "datePublication": "20261217",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41406",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41406",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41406.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 467066,
+            "y": 4487423,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 467.066; Y= 4.487.423",
+            "context": "...: 40 C.V. Diámetro y profundidad del sondeo: 0,35 m y 200 m Coordenadas UTM Datum ETRS89 del punto de captación: X= 467.066; Y= 4.487.423 del huso 30 Título del derecho: Concesión otorgada por reso..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
