@@ -1,0 +1,2043 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-18",
+    "analyzedAt": "2026-12-18T15:16:25.044Z",
+    "durationSeconds": 11.4,
+    "totalAnnouncementsAnalyzed": 172,
+    "totalMatchingAnnouncements": 29,
+    "totalCadastralReferencesFound": 38,
+    "totalCoordinatesFound": 5,
+    "totalParcelsInTablesFound": 72,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-26535",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Jaén n.º 2, por la que se suspende la inmatriculación y adjudicación de herencia de dos fincas rústicas.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26535",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26535",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26535.pdf",
+      "matches": {
+        "cadastralCount": 3,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "8314503VG2681S0001XZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...criptivas y gráficas de las fincas, referencias catastrales 8314503VG2681S0001XZ y 8314507VG2681S0001SZ. II. En dicho documento se han obser..."
+          },
+          {
+            "code": "8314507VG2681S0001SZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...las fincas, referencias catastrales 8314503VG2681S0001XZ y 8314507VG2681S0001SZ. II. En dicho documento se han observado las siguientes cir..."
+          },
+          {
+            "code": "8314503VG268150001XZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...o 106 y folios 48 y 50. Catastro Registro Tomo Libro Folio: 8314503VG268150001XZ 7751 1932 106 48. 8314507VG2681S0001SZ 7752 1932 106 50». I..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26536",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 1 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Eivissa n.º 4, por la que se suspende la calificación de una escritura de pacto sucesorio, con petición de inicio de un expediente del artículo 199 de la Ley Hipotecaria, por no acreditarse el pago del Impuesto sobre el Incremento de Valor de los Inmuebles de Naturaleza Urbana.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26536",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26536",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26536.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "07024A003007790000PB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "07",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "3",
+              "parcel": "779"
+            },
+            "isValidChecksum": true,
+            "context": "...s, con la identidad de la parcela catastral con referencia: 07024A003007790000PB, cuya georreferenciación catastral manifiestan que no coinc..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26538",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la negativa de la registradora de la propiedad de Olvera a inscribir la representación gráfica georreferenciada de una finca y consiguiente rectificación de su descripción, en virtud de escritura de aceptación y adjudicación de herencia, extinción de condominio y constitución de servidumbres, por manifestar su oposición la Administración titular del dominio público hidráulico colindante en el curso del procedimiento regulado en el artículo 199.2 de la Ley Hipotecaria.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26538",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26538",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26538.pdf",
+      "matches": {
+        "cadastralCount": 8,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "11042A018000090000RU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9"
+            },
+            "isValidChecksum": true,
+            "context": "...aciones catastrales descriptivas y gráficas de las parcelas 11042A018000090000RU, 11042A018000080000RZ, 11042A019000100000RR, 11042A01900009..."
+          },
+          {
+            "code": "11042A018000080000RZ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "8"
+            },
+            "isValidChecksum": true,
+            "context": "...scriptivas y gráficas de las parcelas 11042A018000090000RU, 11042A018000080000RZ, 11042A019000100000RR, 11042A019000090000RX, 11042A01900011..."
+          },
+          {
+            "code": "11042A019000100000RR",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "10"
+            },
+            "isValidChecksum": true,
+            "context": "...de las parcelas 11042A018000090000RU, 11042A018000080000RZ, 11042A019000100000RR, 11042A019000090000RX, 11042A019000110000RD, 11042A00100003..."
+          },
+          {
+            "code": "11042A019000090000RX",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "9"
+            },
+            "isValidChecksum": true,
+            "context": "...018000090000RU, 11042A018000080000RZ, 11042A019000100000RR, 11042A019000090000RX, 11042A019000110000RD, 11042A001000030000RL. 11042A00100004..."
+          },
+          {
+            "code": "11042A019000110000RD",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "11"
+            },
+            "isValidChecksum": true,
+            "context": "...018000080000RZ, 11042A019000100000RR, 11042A019000090000RX, 11042A019000110000RD, 11042A001000030000RL. 11042A001000040000RT y 11042A0200000..."
+          },
+          {
+            "code": "11042A001000030000RL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "1",
+              "parcel": "3"
+            },
+            "isValidChecksum": true,
+            "context": "...019000100000RR, 11042A019000090000RX, 11042A019000110000RD, 11042A001000030000RL. 11042A001000040000RT y 11042A020000010000RS, cuya correspo..."
+          },
+          {
+            "code": "11042A001000040000RT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "1",
+              "parcel": "4"
+            },
+            "isValidChecksum": true,
+            "context": "...019000090000RX, 11042A019000110000RD, 11042A001000030000RL. 11042A001000040000RT y 11042A020000010000RS, cuya correspondencia se afirma en e..."
+          },
+          {
+            "code": "11042A020000010000RS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "11",
+              "municipalityCode": "042",
+              "sector": "A",
+              "polygon": "20",
+              "parcel": "1"
+            },
+            "isValidChecksum": true,
+            "context": "...19000110000RD, 11042A001000030000RL. 11042A001000040000RT y 11042A020000010000RS, cuya correspondencia se afirma en el título calificado. De..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26541",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Lepe, por la que se deniega la inscripción de la georreferenciación de origen catastral de una finca, por haberse presentado alegaciones por parte del Ayuntamiento del lugar en que radica la finca.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26541",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26541",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-A-2026-26541.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "5896165PB5159N0001GK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...n la identidad física de la finca, que lleva por referencia 5896165PB5159N0001GK, una vez que se haya tramitado el expediente del artículo 1..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41495",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Transportes y Movilidad Sostenible",
+      "title": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación del Proyecto de Construcción de Supresión del Paso a Nivel del P.K. 89/360 En La Línea Aranguren ¿ La Asunción Universidad de La Red de Ancho Métrico (Ram) T.M. Guardo (Palencia).",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41495",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41495",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41495.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "PARCELATITULAR",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...fectados: Término Municipal de Guardo. Nº de Finca Polígono/Ref Catastral Parcela Titular Actual Nombre y Domicilio Expropiación (m²) Servidumbre (m²..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41504",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A, de información pública de la concesión de un aprovechamiento de aguas superficiales derivadas del río Duero, en los términos municipales de Villaralbo y Zamora (Zamora). Ref. exp: C-0207/2025 (INTEGRA-AYE) ZA.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41504",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41504",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41504.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 5,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 275986,
+            "y": 4598040,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "punto de coordenadas ETRS89 Huso 30 (X=275.986; Y=4.598.040",
+            "context": "...del cauce del río Duero (Azud de Villaralbo) situado en el punto de coordenadas ETRS89 Huso 30 (X=275.986; Y=4.598.040), en la parcela 9419 del polígono 4, en el término municipa..."
+          }
+        ],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Villaralbo",
+            "polygon": "1",
+            "parcel": "280",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Villaralbo",
+            "polygon": "1",
+            "parcel": "281",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Villaralbo",
+            "polygon": "1",
+            "parcel": "579-a",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Villaralbo",
+            "polygon": "1",
+            "parcel": "579-b",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Villaralbo",
+            "polygon": "4",
+            "parcel": "238",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41506",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal máximo aprovechable de 1 l/s de aguas subterráneas, con destino a abrevadero de ganado, en el término municipal de Cáceres (Cáceres).",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41506",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41506",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41506.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 198367,
+            "y": 4383176,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 198.367; Y= 4.383.176",
+            "context": "...polígono 15, finca registral 18933, T.M. Cáceres (Cáceres) Coordenadas UTM Datum ETRS89 del punto de captación: X= 198.367; Y= 4.383.176 del huso 30 Origen: Subterránea Unidad hidrogeológica: 03-9..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41508",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal total de 0,6 l/s de aguas subterráneas, mediante dos sondeos, con destino a abrevadero de ganado bovino, en el término municipal de Hinojal (Cáceres).",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41508",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41508",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41508.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 2,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "10101A015001440000MS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "10",
+              "municipalityCode": "101",
+              "sector": "A",
+              "polygon": "15",
+              "parcel": "144"
+            },
+            "isValidChecksum": true,
+            "context": "...gono 15, en T.M. de Hinojal (Cáceres) Referencia catastral: 10101A015001440000MS Coordenadas UTM Datum ETRS89 del punto de captación: X= 211..."
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 211830,
+            "y": 4400398,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 211.830; Y= 4.400.398",
+            "context": "...inojal (Cáceres) Referencia catastral: 10101A015001440000MS Coordenadas UTM Datum ETRS89 del punto de captación: X= 211.830; Y= 4.400.398 del huso 30 Diámetro (mm): 180 Profundidad (m): 90 Potencia..."
+          },
+          {
+            "type": "UTM",
+            "x": 211810,
+            "y": 4400395,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 211.810; Y= 4.400.395",
+            "context": "...inojal (Cáceres) Referencia catastral: 10101A015001440000MS Coordenadas UTM Datum ETRS89 del punto de captación: X= 211.810; Y= 4.400.395 del huso 30 Diámetro (mm): 180 Profundidad (m): 100 Potenci..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41509",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal máximo aprovechable de 1 l/s de aguas subterráneas, con destino a abrevadero de ganado, en el término municipal de Casar de Cáceres (Cáceres).",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41509",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41509",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41509.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 200222,
+            "y": 4380796,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 200.222; Y= 4.380.796",
+            "context": "...12, finca registral 15628, T.M. Casar de Cáceres (Cáceres) Coordenadas UTM Datum ETRS89 del punto de captación: X= 200.222; Y= 4.380.796 del huso 30 Uso: Abrevadero de ganado Clasificación del uso..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41513",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A, de información pública de la concesión de un aprovechamiento de aguas subterráneas, en el término municipal de Cogeces del Monte (Valladolid). Ref. exp.: C-0359/2026 (INTEGRA-AYE) VA.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41513",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41513",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41513.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 10,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "20",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "27",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "33",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "34",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "188",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "187",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "186",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "185",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "184",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cogeces del Monte",
+            "polygon": "6",
+            "parcel": "183",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41517",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Duero, O.A, de información pública de la concesión de un aprovechamiento de aguas subterráneas, en el término municipal de Caleruega (Burgos). Ref. exp.: C-0342/2026 (INTEGRA-AYE) BU.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41517",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41517",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41517.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 29,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "787",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "786",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "785",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "784",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "783",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "782",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "779",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "790",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "791",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "792",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "799",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "801",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "800",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "777",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "778",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "789",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "788",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "804",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "803",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "802",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "796",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "795",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "794",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "793",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "797",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "520",
+            "parcel": "748",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "520",
+            "parcel": "747",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "520",
+            "parcel": "746",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Caleruega",
+            "polygon": "521",
+            "parcel": "780",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41523",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Las Mesas (Cuenca) - 4083/2019.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41523",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41523",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41523.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 2,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Mesas (Las)",
+            "polygon": "38",
+            "parcel": "147",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 523138,
+              "y": 4354514
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Mesas (Las)",
+            "polygon": "38",
+            "parcel": "145",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 523034,
+              "y": 4354451
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41524",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Granátula de Calatrava (Ciudad Real) -2085/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41524",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41524",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41524.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 3,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Granátula de Calatrava",
+            "polygon": "55",
+            "parcel": "20",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 439772,
+              "y": 4291386
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granátula de Calatrava",
+            "polygon": "72",
+            "parcel": "79",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 439393,
+              "y": 4291534
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Granátula de Calatrava",
+            "polygon": "55",
+            "parcel": "15",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 439626,
+              "y": 4291458
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41525",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Moral de Calatrava (Ciudad Real) - 3337/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41525",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41525",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41525.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 2,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Moral de Calatrava",
+            "polygon": "57",
+            "parcel": "315",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 447792,
+              "y": 4297606
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Moral de Calatrava",
+            "polygon": "38",
+            "parcel": "256",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 449684,
+              "y": 4296094
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41526",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Manzanares (Ciudad Real - 4390/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41526",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41526",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41526.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 4,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "107",
+            "parcel": "77",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 464027,
+              "y": 4328577
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "107",
+            "parcel": "51",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 464377,
+              "y": 4329334
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "107",
+            "parcel": "51",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 464230,
+              "y": 4330140
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "107",
+            "parcel": "69",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 464603,
+              "y": 4329220
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41527",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Moral de Calatrava (Ciudad Real) - 6564/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41527",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41527",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41527.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Moral de Calatrava",
+            "polygon": "36",
+            "parcel": "270",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 451414,
+              "y": 4293147
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41528",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Alcázar de San Juan (Ciudad Real) - 6662/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41528",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41528",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41528.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Alcázar de San Juan",
+            "polygon": "38",
+            "parcel": "54",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 469964,
+              "y": 4332725
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41529",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Madridejos (Toledo) - 260/2022.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41529",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41529",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41529.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Madridejos",
+            "polygon": "8",
+            "parcel": "277",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 457010,
+              "y": 4372681
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41531",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Torralba de Calatrava (Ciudad Real) - 299/2024.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41531",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41531",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41531.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Torralbade Calatrava",
+            "polygon": "45",
+            "parcel": "47",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 432927,
+              "y": 4321335
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41532",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Llanos del Caudillo (Ciudad Real) - 5971/2021.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41532",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41532",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41532.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Llanosdel Caudillo",
+            "polygon": "8",
+            "parcel": "4",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 470224,
+              "y": 4329263
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41533",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Bolaños de Calatrava (Ciudad Real) - 904/2022.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41533",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41533",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41533.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Bolaños de Calatrava",
+            "polygon": "14",
+            "parcel": "50",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 446806,
+              "y": 4308238
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41534",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Granátula de Calatrava (Ciudad Real) - 4315/2023.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41534",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41534",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41534.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Granátula de Cva",
+            "polygon": "7",
+            "parcel": "119",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 436629,
+              "y": 4295085
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41535",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Almagro (Ciudad Real) - 2339/2024.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41535",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41535",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41535.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Almagro",
+            "polygon": "29",
+            "parcel": "214",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 434182,
+              "y": 4306499
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41536",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Argamasilla de Alba (Ciudad Real) 1855/2025.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41536",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41536",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41536.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 2,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Argamasilla de Alba",
+            "polygon": "69",
+            "parcel": "7",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 491532,
+              "y": 4321034
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Argamasilla de Alba",
+            "polygon": "131",
+            "parcel": "19",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 494367,
+              "y": 4320461
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41537",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Villarrubia de los Ojos (Ciudad Real) - 3653/2025.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41537",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41537",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41537.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Villarrubia de los Ojos",
+            "polygon": "12",
+            "parcel": "572",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 439634,
+              "y": 4337497
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41539",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Villarrubia de los Ojos (Ciudad Real) - 4481/2025.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41539",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41539",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41539.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Villarrubiade los Ojos",
+            "polygon": "16",
+            "parcel": "388",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 444698,
+              "y": 4333176
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41540",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Almagro (Ciudad Real)- 1237/2026.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41540",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41540",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41540.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Almagro",
+            "polygon": "35",
+            "parcel": "92",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 442833,
+              "y": 4298249
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41542",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Cataluña",
+      "title": "Anuncio de los Servicios Territoriales del Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya en Tarragona, por el que se somete a información pública la solicitud de declaración de utilidad pública del proyecto de la planta de almacenamiento denominada La Selva de 4,990 MW en el término municipal de La Selva del Camp, en la comarca del Baix Camp, y de las infraestructuras de evacuación correspondientes con una línea soterrada de 25 kV, también en el término municipal de La Selva del Camp (expte. FUE-2024-04233061).",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41542",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41542",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41542.pdf",
+      "matches": {
+        "cadastralCount": 19,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "43147A012090030000DM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "9003"
+            },
+            "isValidChecksum": true,
+            "context": "...AYUNTAMIENTO DE LA SELVA DEL CAMP La Selva del Camp 12 9003 43147A012090030000DM 1182,269 343,767 1918,963 2 BAIGET ESTEVE JOAN La Selva del..."
+          },
+          {
+            "code": "43147A012000050000DL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "5"
+            },
+            "isValidChecksum": true,
+            "context": "...43,767 1918,963 2 BAIGET ESTEVE JOAN La Selva del Camp 12 5 43147A012000050000DL 66,992 0,127 374,511 3 BALSELLS ALZAMORA LAIA La Selva del..."
+          },
+          {
+            "code": "43147A012000030000DQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "3"
+            },
+            "isValidChecksum": true,
+            "context": "...127 374,511 3 BALSELLS ALZAMORA LAIA La Selva del Camp 12 3 43147A012000030000DQ 2,716 - 29,899 4 CARALT PUJOL MARTA La Selva del Camp 12 6..."
+          },
+          {
+            "code": "43147A012000060000DT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "6"
+            },
+            "isValidChecksum": true,
+            "context": "...2,716 - 29,899 4 CARALT PUJOL MARTA La Selva del Camp 12 6 43147A012000060000DT 5,784 - 179,384 5 DE MAGRINYA CALAF MARIA La Selva del Camp..."
+          },
+          {
+            "code": "43147A012000090000DO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "9"
+            },
+            "isValidChecksum": true,
+            "context": "...- 179,384 5 DE MAGRINYA CALAF MARIA La Selva del Camp 12 9 43147A012000090000DO 0,728 - 110,748 6 EDISTRIBUCION REDESDIGITALES SLU La Selva..."
+          },
+          {
+            "code": "43147A012000380000DT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "38"
+            },
+            "isValidChecksum": true,
+            "context": "...6 EDISTRIBUCION REDESDIGITALES SLU La Selva del Camp 12 38 43147A012000380000DT 140,093 37,657 382,127 7 FORT HURTADO NURIA CALBET GABARRO..."
+          },
+          {
+            "code": "43147A012000180000DJ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "18"
+            },
+            "isValidChecksum": true,
+            "context": "...URTADO NURIA CALBET GABARRO AGUSTIN La Selva del Camp 12 18 43147A012000180000DJ 135,002 39,83 264,764 8 GASULL MASDEU ANTONIA ROIG GASULL J..."
+          },
+          {
+            "code": "43147A012000110000DM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "11"
+            },
+            "isValidChecksum": true,
+            "context": "...LL MASDEU ANTONIA ROIG GASULL JAUME La Selva del Camp 12 11 43147A012000110000DM 13,166 - 169,168 9 GASULL MASDEU ANTONIA ROIG GASULL JAUME..."
+          },
+          {
+            "code": "43147A012000270000DW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "27"
+            },
+            "isValidChecksum": true,
+            "context": "...LL MASDEU ANTONIA ROIG GASULL JAUME La Selva del Camp 12 27 43147A012000270000DW - - 55,313 10 GUIRAO GUILLEN JOSE LUIS SANCHEZ GARCIA TRINI..."
+          },
+          {
+            "code": "43147A012000170000DI",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "17"
+            },
+            "isValidChecksum": true,
+            "context": "...N JOSE LUIS SANCHEZ GARCIA TRINIDAD La Selva del Camp 12 17 43147A012000170000DI 187,283 43,423 566,158 11 MALLAFRE FERRE MARIA La Selva del..."
+          },
+          {
+            "code": "43147A012000210000DJ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "21"
+            },
+            "isValidChecksum": true,
+            "context": "...423 566,158 11 MALLAFRE FERRE MARIA La Selva del Camp 12 21 43147A012000210000DJ 81,998 21,866 224,565 12 MALLAFRE FERRE MARIA VILALTA MALLA..."
+          },
+          {
+            "code": "43147A012000220000DE",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "22"
+            },
+            "isValidChecksum": true,
+            "context": "...LLAFRE ABEL VILALTA MALLAFRE GERARD La Selva del Camp 12 22 43147A012000220000DE 218,364 58,382 569,479 13 PEREZ AGUILERA JERONIMO La Selva..."
+          },
+          {
+            "code": "43147A012000300000DW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "30"
+            },
+            "isValidChecksum": true,
+            "context": "...569,479 13 PEREZ AGUILERA JERONIMO La Selva del Camp 12 30 43147A012000300000DW - - 237,706 14 POBLET PAMIES DOLORES(HEREUS DE) La Selva de..."
+          },
+          {
+            "code": "43147A012000350000DQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "35"
+            },
+            "isValidChecksum": true,
+            "context": "...14 POBLET PAMIES DOLORES(HEREUS DE) La Selva del Camp 12 35 43147A012000350000DQ - - 79,619 15 PONS BRUFAU JOSEFA FLORES MARTINEZ ANTONIO JO..."
+          },
+          {
+            "code": "43147A012000100000DF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "10"
+            },
+            "isValidChecksum": true,
+            "context": "...JOSEFA FLORES MARTINEZ ANTONIO JOSE La Selva del Camp 12 10 43147A012000100000DF 15,976 - 90,914 16 SANCHEZ GARCIA TRINIDAD GUIRAO GUILLEN J..."
+          },
+          {
+            "code": "43147A012000420000DF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "42"
+            },
+            "isValidChecksum": true,
+            "context": "...A TRINIDAD GUIRAO GUILLEN JOSE LUIS La Selva del Camp 12 42 43147A012000420000DF 83,992 25,80 178,99 17 SANCHO SAVE AGUSTIN La Selva del Cam..."
+          },
+          {
+            "code": "43147A012001000000DQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "100"
+            },
+            "isValidChecksum": true,
+            "context": "...5,80 178,99 17 SANCHO SAVE AGUSTIN La Selva del Camp 12 100 43147A012001000000DQ 1,857 - 189,108 18 TORRELL BERNAL SALVADOR TORRELL VENTURA..."
+          },
+          {
+            "code": "43147A012000940000DW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "94"
+            },
+            "isValidChecksum": true,
+            "context": "...RNAL SALVADOR TORRELL VENTURA ESTER La Selva del Camp 12 94 43147A012000940000DW 2,707 - 74,313 19 TORRES VALDIVIA FRANCISCO DONOSO CARMONA..."
+          },
+          {
+            "code": "43147A012001010000DP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "147",
+              "sector": "A",
+              "polygon": "12",
+              "parcel": "101"
+            },
+            "isValidChecksum": true,
+            "context": "...RANCISCO DONOSO CARMONA INMACULADA La Selva del Camp 12 101 43147A012001010000DP 59,589 15,903 168,418 Tarragona, 12 de noviembre de 2026.-..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41545",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Extremadura",
+      "title": "Anuncio del Servicio de Ordenación Industrial, Energética y Minera, de la Dirección General de Industria, Energía y Minas por el que se cita a los interesados para el levantamiento de actas previas a la ocupación en el Proyecto denominado Ejecución de nuevas líneas subterráneas de AT, de 45 kV, de enlace entre la ST Los Arenales y la ST Cáceres y STR Cáceres-2, en el término municipal de Cáceres. Expediente AT-9671.",
+      "datePublication": "20261218",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41545",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41545",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41545.pdf",
+      "matches": {
+        "cadastralCount": 4,
+        "coordinatesCount": 0,
+        "parcelsCount": 4,
+        "cadastralReferences": [
+          {
+            "code": "10900A01900033",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "10",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "33"
+            },
+            "isValidChecksum": null,
+            "context": "...ng. LSAT m2 Ocup. Tem. m2 Ocup. Tem. Acceso m2 DIA Y HORA 1 10900A01900033 SC 1.02 Conejero Cáceres FUNDACIÓN MERCEDES CALLES Y CARLOS..."
+          },
+          {
+            "code": "10900A01900132",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "10",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "132"
+            },
+            "isValidChecksum": null,
+            "context": "...2.25 282.00 846.00 1,410.00 1,400.00 20/01/2027 - 10:00h 2 10900A01900132 SC 1.02 Conejero Cáceres LUIS IGNACIO ACHA ITURMENDI 2.00 1..."
+          },
+          {
+            "code": "10900A01900130",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "10",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "130"
+            },
+            "isValidChecksum": null,
+            "context": "....00 10.00 135.00 405.00 675.00 550.00 20/01/2027 - 10:30h 3 10900A01900130 SC 1.02 Conejero Cáceres LUIS IGNACIO ACHA ITURMENDI 0.00 0..."
+          },
+          {
+            "code": "10900A01900034",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "10",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "34"
+            },
+            "isValidChecksum": null,
+            "context": "...DI 0.00 0.00 15.00 45.00 75.00 300.00 20/01/2027 - 10:30h 4 10900A01900034 SC 1.02 Cañada de Conejero Cáceres MIGUEL MARÍA HURTADO URR..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "10900A01900033",
+            "owner": null,
+            "use": null,
+            "surface": "1,400.00",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "10900A01900132",
+            "owner": null,
+            "use": null,
+            "surface": "550.00",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "10900A01900130",
+            "owner": null,
+            "use": null,
+            "surface": "300.00",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Cáceres",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "10900A01900034",
+            "owner": null,
+            "use": null,
+            "surface": "2,375.00",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}

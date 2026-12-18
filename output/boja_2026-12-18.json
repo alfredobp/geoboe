@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-18",
+    "analyzedAt": "2026-12-18T15:21:30.815Z",
+    "durationSeconds": 4.9,
+    "totalAnnouncementsAnalyzed": 52,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 1,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-243-41",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Fomento y Movilidad",
+      "title": "Acuerdo de 4 de diciembre de 2026, de la Delegación Territorial Vivienda, Juventud y Ordenación del Territorio y de Fomento y Movilidad en Granada, sobre expropiación forzosa de terrenos a ocupar con motivo de la ejecución de la obra.",
+      "datePublication": "18/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/243/BOJA26-243-00003-16676-01_00347901.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/243/BOJA26-243-00003-16676-01_00347901.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "18160A001000230000IU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "160",
+              "sector": "A",
+              "polygon": "1",
+              "parcel": "23"
+            },
+            "isValidChecksum": true,
+            "context": "...dumbre Día y Hora 1 TOLEDANO MARTÍNEZ ANDRÉS (HEREDEROS DE) 18160A001000230000IU Polígono 1 Parcela 23 Rústico. 1.018 521,16 0 0 21.1.2027 1..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
