@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-19",
+    "analyzedAt": "2026-12-19T14:30:53.164Z",
+    "durationSeconds": 6,
+    "totalAnnouncementsAnalyzed": 65,
+    "totalMatchingAnnouncements": 3,
+    "totalCadastralReferencesFound": 3,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-26632",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de Fuenlabrada n.º 3, por la que se suspende la cancelación de una anotación preventiva en virtud de sentencia judicial.",
+      "datePublication": "20261219",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26632",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26632",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26632.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "1600601VK3519N0033XR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...al adjunto vincula de forma unívoca la Referencia Catastral 1600601VK3519N0033XR con dicha dirección y con la titularidad de Pool Water Blue..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26634",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Almoradí a inscribir una obra nueva declarada por antigüedad sobre finca constando la referencia catastral de la parcela cuya correspondencia se afirma incorporada en el folio real de finca distinta.",
+      "datePublication": "20261219",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26634",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26634",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26634.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "001600500YH01C0001LY",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...su correspondencia con la parcela con referencia catastral 001600500YH01C0001LY, si bien a los solos efectos descriptivos y de localización..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26646",
+      "section": "3",
+      "epigraph": "Convenios colectivos de trabajo",
+      "department": "Ministerio de Trabajo y Economía Social",
+      "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Zurich Insurance Europe AG, Sucursal en España; Zurich Vida, Compañía de Seguros y Reaseguros, SA, Sociedad Unipersonal; Zurich Services AIE; y Serviaide, SAU.",
+      "datePublication": "20261219",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26646",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26646",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26646.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "FIJADOSANTERIORMENTE",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...os para comer). 3. Otros horarios. No obstante los horarios fijados anteriormente, la Empresa podrá pactar una distribución distinta de los m..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
