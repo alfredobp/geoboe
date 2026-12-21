@@ -1,0 +1,1141 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-21",
+    "analyzedAt": "2026-12-21T18:02:38.708Z",
+    "durationSeconds": 11,
+    "totalAnnouncementsAnalyzed": 169,
+    "totalMatchingAnnouncements": 14,
+    "totalCadastralReferencesFound": 29,
+    "totalCoordinatesFound": 16,
+    "totalParcelsInTablesFound": 26,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-B-2026-41839",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal total de 8,89 l/s, mediante tres tomas, de aguas a derivar del río Tajo, con destino a riego, en el término municipal de Montearagón (Toledo).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41839",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41839",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41839.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 3,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 360124,
+            "y": 4423084,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 360.124; Y= 4.423.084",
+            "context": "...regada (ha): 64,2330 Potencia máxima autorizada (C.V.): 25 Coordenadas UTM Datum ETRS89 del punto de captación: X= 360.124; Y= 4.423.084 del huso 30 Observaciones: El volumen total es de 280581 m³..."
+          },
+          {
+            "type": "UTM",
+            "x": 361419,
+            "y": 4422541,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 361.419; Y= 4.422.541",
+            "context": "...e regada (ha): 8,7013 Potencia máxima autorizada (C.V.): 20 Coordenadas UTM Datum ETRS89 del punto de captación: X= 361.419; Y= 4.422.541 del huso 30 Observaciones: El volumen total es de 280581 m³..."
+          },
+          {
+            "type": "UTM",
+            "x": 358867,
+            "y": 4422446,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 358.867; Y= 4.422.446",
+            "context": "...regada (ha): 17,2000 Potencia máxima autorizada (C.V.): 35 Coordenadas UTM Datum ETRS89 del punto de captación: X= 358.867; Y= 4.422.446 del huso 30 Observaciones: El volumen total es de 280581 m³..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41840",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 3,53 l/s de aguas subterráneas, con destino a riego, en el término municipal de Noblejas (Toledo).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41840",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41840",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41840.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 462368,
+            "y": 4432036,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 462.368; Y= 4.432.036",
+            "context": "...guilla de Abajo\", parcela 31, Polígono 1, Noblejas (Toledo) Coordenadas UTM Datum ETRS89 del punto de captación: X= 462.368; Y= 4.432.036 del huso 30 Caudal máximo concedido (l/s): 3,53 Cuadal máxi..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41841",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 1,52 l/s de aguas subterráneas, con destino a riego, en el término municipal de Rielves (Toledo).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41841",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41841",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41841.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 397995,
+            "y": 4425278,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 397.995; Y= 4.425.278",
+            "context": "...ino municipal y provincia de la captación: Rielves (Toledo) Coordenadas UTM Datum ETRS89 del punto de captación: X= 397.995; Y= 4.425.278 del huso 30 Caudal máximo (l/s): 8 Caudal medio equivalente..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41845",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 9,60 l/s de aguas a derivar del río Tajo, con destino a riego con elevación en finca Huerta de la Rosa, en el término municipal de Toledo (Toledo).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41845",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41845",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41845.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 414431,
+            "y": 4413165,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de toma: X= 414.431; Y= 4.413.165",
+            "context": "...l/s durante 7 horas diarias Superficie regada (ha): 9,5556 Coordenadas UTM Datum ETRS89 del punto de toma: X= 414.431; Y= 4.413.165 del huso 30 Título del derecho: Prescripción acreditada por..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41846",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de 1,14 l/s de aguas subterráneas, con destino a riego, en el término municipal de Tembleque (Toledo).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41846",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41846",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41846.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 454085,
+            "y": 4388889,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de captación: X= 454.085; Y= 4.388.889",
+            "context": "...diano\", Parcela 58, Polígono 63, en T.M. Tembleque (Toledo) Coordenadas UTM Datum ETRS89 del punto de captación: X= 454.085; Y= 4.388.889 del huso 30 Lugar de aplicación del aprovechamiento: Al sit..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41847",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Tajo de información pública en el expediente de extinción del derecho a un aprovechamiento de un caudal máximo derivable de 13,7 l/s de aguas a derivar del río Henares, con destino a usos industriales y abastecimiento, en el T.M. de Guadalajara (Guadalajara).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41847",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41847",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41847.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 486121,
+            "y": 4503599,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM Datum ETRS89 del punto de toma: X= 486.121 Y= 4.503.599",
+            "context": "...Parcela 15, Polígono 3, en T.M. Guadalajara (Guadalajara). Coordenadas UTM Datum ETRS89 del punto de toma: X= 486.121 Y= 4.503.599 del huso 30 Localización del uso: Parcela 15, Polígono 3, e..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41854",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Ebro sobre información pública de una solicitud de concesión de un aprovechamiento de aguas públicas subterráneas en el término municipal de Medina de Pomar (Burgos).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41854",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41854",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41854.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "0639106VN6503N0001MW",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de cauces, en el paraje Cl Baracaldo 12, parcela referencia 0639106VN6503N0001MW, en término municipal de Medina de Pomar (Burgos) referenci..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41856",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Comisaria de Aguas de la Confederación Hidrográfica del Cantábrico, O.A. de información pública del procedimiento de autorización de vertido. Expediente V/33/02957-1 en el término municipal de Amieva, provincia de Asturias.",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41856",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41856",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41856.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 324212,
+            "y": 4793412,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM ETRS89: X= 324.212, Y= 4.793.412",
+            "context": "...Sebarga con 200 hab eq, con un volumen anual de 18.250 m³. Coordenadas UTM ETRS89: X= 324.212, Y= 4.793.412, HUSO= 30. Las instalaciones de depuración cuentan con pozo..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41859",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "title": "Resolución de la Tesorería General de la Seguridad Social por la que se anuncia primera subasta pública para la enajenación de inmuebles de su propiedad en la provincia de Barcelona, localidad Barcelona.",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41859",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41859",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41859.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "3053910DF3835C0001UZ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...no y 371,70 m2 a la planta baja. Su referencia catastral es 3053910DF3835C0001UZ, con una superficie de 1246 m2. De acuerdo con el informe d..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41861",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma del País Vasco",
+      "title": "Anuncio de la Agencia Vasca del Agua sobre la solicitud de autorización de las obras de ejecución de un itinerario ciclista-peatonal entre el tramo final del proyecto Lasarte-Urnieta y el tramo ejecutado del bidegorri entre el alto de Irurain y Andoain, discurriendo por la zona de policía de cauces de ambas márgenes de las regatas Lekun y Almortzategi, con cruce sobre los mismos, en el término municipal de Urnieta (Gipuzkoa).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41861",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41861",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41861.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 581481,
+            "y": 4788012,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM (30N ETRS89)): X = 581.481; Y = 4.788.012",
+            "context": "...territorio histórico: Urnieta (Gipuzkoa) Zona de actuación (Coordenadas UTM (30N ETRS89)): X = 581.481; Y = 4.788.012 Las actuaciones consisten en la ejecución de un itinerario..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41862",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Cataluña",
+      "title": "Resolución del Departamento de Territorio, Vivienda y Transición Ecológica, Servicios Territoriales en Les Terres de L'Ebre, por la cual se otorga a la empresa Nedgia Catalunya, SA, la autorización administrativa, la declaración de utilidad pública y la aprobación del proyecto ejecutivo para la adaptación de las infraestructuras existentes y la ejecución de las instalaciones necesarias para la inyección de gas renovable de SPV Bio Salas, SL, en la red RAA-08, en el término municipal de Tortosa, en la comarca del Baix Ebre (exp. FUE-2026-05209306 y exp. DUP FUE-2026-05165388).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41862",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41862",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41862.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 2,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "43157A03200001",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "43",
+              "municipalityCode": "157",
+              "sector": "A",
+              "polygon": "32",
+              "parcel": "1"
+            },
+            "isValidChecksum": null,
+            "context": "...partirá del módulo de inyección a instalar en la parcela de referencia catastral 43157A03200001, en el oeste del núcleo urbano de Tortosa, con coordenadas..."
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 297153.281,
+            "y": 4516153.2825,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "coordenadas ETRS89 UTM 31 aproximadas X= 297.153,2810 Y = 4.516.153,2825",
+            "context": "...157A03200001, en el oeste del núcleo urbano de Tortosa, con coordenadas ETRS89 UTM 31 aproximadas X= 297.153,2810 Y = 4.516.153,2825. - La red, de rango MOP 16 bar y construida en acero DN 4\",..."
+          },
+          {
+            "type": "UTM",
+            "x": 297018.9692,
+            "y": 4515910.5183,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "coordenadas ETRS89 UTM 31 aproximadas X=297.018,9692 Y=4.515.910,5183",
+            "context": "...08\", situada en el Polígono Industrial Catalunya Sud, a las coordenadas ETRS89 UTM 31 aproximadas X=297.018,9692 Y=4.515.910,5183 dentro del término municipal de Tortosa. - Características..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41863",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Andalucía",
+      "title": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía e Innovación en Granada, por el que se convoca el levantamiento de actas previas a la ocupación de los bienes y derechos afectados por el proyecto de instalación eléctrica que se indica.",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41863",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41863",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41863.pdf",
+      "matches": {
+        "cadastralCount": 8,
+        "coordinatesCount": 0,
+        "parcelsCount": 8,
+        "cadastralReferences": [
+          {
+            "code": "18080A005002790000YU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "080",
+              "sector": "A",
+              "polygon": "5",
+              "parcel": "279"
+            },
+            "isValidChecksum": true,
+            "context": "...de desconocerse NIF/Razón social Fecha Hora Lugar 1 Freila 18080A005002790000YU 27144347T 19288068S 5 febrero 2027 10:30 Ayuntamiento de Fr..."
+          },
+          {
+            "code": "18080A005002320000YF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "080",
+              "sector": "A",
+              "polygon": "5",
+              "parcel": "232"
+            },
+            "isValidChecksum": true,
+            "context": "...88068S 5 febrero 2027 10:30 Ayuntamiento de Freila 3 Freila 18080A005002320000YF 24020933D 5 febrero 2027 10:50 Ayuntamiento de Freila 4 Fre..."
+          },
+          {
+            "code": "18080A005002310000YT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "080",
+              "sector": "A",
+              "polygon": "5",
+              "parcel": "231"
+            },
+            "isValidChecksum": true,
+            "context": "...20933D 5 febrero 2027 10:50 Ayuntamiento de Freila 4 Freila 18080A005002310000YT 24090610L 5 febrero 2027 11:20 Ayuntamiento de Freila 6 Zúj..."
+          },
+          {
+            "code": "18198A007002640000OZ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "198",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "264"
+            },
+            "isValidChecksum": true,
+            "context": "...090610L 5 febrero 2027 11:20 Ayuntamiento de Freila 6 Zújar 18198A007002640000OZ Cuerva Vergara Ignacio 5 febrero 2027 12:20 Ayuntamiento de..."
+          },
+          {
+            "code": "18198A007002490000OO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "198",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "249"
+            },
+            "isValidChecksum": true,
+            "context": "...Ignacio 5 febrero 2027 12:20 Ayuntamiento de Zújar 7 Zújar 18198A007002490000OO 23985426Z 5 febrero 2027 12:40 Ayuntamiento de Zújar 8 Zúja..."
+          },
+          {
+            "code": "18198A007002470000OF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "198",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "247"
+            },
+            "isValidChecksum": true,
+            "context": "...3985426Z 5 febrero 2027 12:40 Ayuntamiento de Zújar 8 Zújar 18198A007002470000OF 52510883C 5 febrero 2027 13:00 Ayuntamiento de Zújar 10 Zúj..."
+          },
+          {
+            "code": "18198A007002460000OT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "198",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "246"
+            },
+            "isValidChecksum": true,
+            "context": "...510883C 5 febrero 2027 13:00 Ayuntamiento de Zújar 10 Zújar 18198A007002460000OT 52510883C 5 febrero 2027 13:20 Ayuntamiento de Zújar 11 Zúj..."
+          },
+          {
+            "code": "18198A007002590000OE",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "198",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "259"
+            },
+            "isValidChecksum": true,
+            "context": "...510883C 5 febrero 2027 13:20 Ayuntamiento de Zújar 11 Zújar 18198A007002590000OE 23985407H 5 febrero 2027 13:40 Ayuntamiento de Zújar Granad..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "1",
+            "municipality": "Freila",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18080A005002790000YU",
+            "owner": "27144347T 19288068S",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "3",
+            "municipality": "Freila",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18080A005002320000YF",
+            "owner": "24020933D",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "4",
+            "municipality": "Freila",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18080A005002310000YT",
+            "owner": "24090610L",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "6",
+            "municipality": "Zújar",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18198A007002640000OZ",
+            "owner": "Cuerva Vergara Ignacio",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "7",
+            "municipality": "Zújar",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18198A007002490000OO",
+            "owner": "23985426Z",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "8",
+            "municipality": "Zújar",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18198A007002470000OF",
+            "owner": "52510883C",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "10",
+            "municipality": "Zújar",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18198A007002460000OT",
+            "owner": "52510883C",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "11",
+            "municipality": "Zújar",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18198A007002590000OE",
+            "owner": "23985407H",
+            "use": null,
+            "surface": "5 febrero 2027",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41864",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Andalucía",
+      "title": "Anuncio de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Industria, Energía e Innovación en Granada, por el que se convoca el levantamiento de actas previas a la ocupación de los bienes y derechos afectados por el proyecto de instalación eléctrica que se indica.",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41864",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41864",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41864.pdf",
+      "matches": {
+        "cadastralCount": 18,
+        "coordinatesCount": 0,
+        "parcelsCount": 18,
+        "cadastralReferences": [
+          {
+            "code": "18024A002000240000GI",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "24"
+            },
+            "isValidChecksum": true,
+            "context": "...so de desconocerse NIF/Razón social Fecha Hora Lugar 7 Baza 18024A002000240000GI 52529057R 2 febrero 2027 9:30 Ayuntamiento de Baza 8 Baza 1..."
+          },
+          {
+            "code": "18024A002000190000GD",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "19"
+            },
+            "isValidChecksum": true,
+            "context": "...I 52529057R 2 febrero 2027 9:30 Ayuntamiento de Baza 8 Baza 18024A002000190000GD 74603210L 24054276W 2 febrero 2027 9:50 Ayuntamiento de Baz..."
+          },
+          {
+            "code": "18024A002000230000GX",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "23"
+            },
+            "isValidChecksum": true,
+            "context": "...L 24054276W 2 febrero 2027 9:50 Ayuntamiento de Baza 9 Baza 18024A002000230000GX 23637094V Hros. de Antonio Valenzuela Valdivieso 2 febrero..."
+          },
+          {
+            "code": "18024A002000280000GZ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "28"
+            },
+            "isValidChecksum": true,
+            "context": "...aldivieso 2 febrero 2027 10:05 Ayuntamiento de Baza 10 Baza 18024A002000280000GZ Hros. de Antonio Valenzuela Valdivieso 2 febrero 2027 10:05..."
+          },
+          {
+            "code": "18024A002000290000GU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "29"
+            },
+            "isValidChecksum": true,
+            "context": "...aldivieso 2 febrero 2027 10:05 Ayuntamiento de Baza 11 Baza 18024A002000290000GU 23637094V Hros. de Antonio Valenzuela Valdivieso 2 febrero..."
+          },
+          {
+            "code": "18024A002000300000GS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "30"
+            },
+            "isValidChecksum": true,
+            "context": "...aldivieso 2 febrero 2027 10:05 Ayuntamiento de Baza 12 Baza 18024A002000300000GS 45718393M 45717079W 2 febrero 2027 10:50 Ayuntamiento de Ba..."
+          },
+          {
+            "code": "18024A002000340000GW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "34"
+            },
+            "isValidChecksum": true,
+            "context": "...45717079W 2 febrero 2027 10:50 Ayuntamiento de Baza 14 Baza 18024A002000340000GW 52519535R 2 febrero 2027 11:10 Ayuntamiento de Baza 15 Baza..."
+          },
+          {
+            "code": "18024A002000330000GH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "2",
+              "parcel": "33"
+            },
+            "isValidChecksum": true,
+            "context": "...52519535R 2 febrero 2027 11:10 Ayuntamiento de Baza 15 Baza 18024A002000330000GH 74618727B 2 febrero 2027 11:25 Ayuntamiento de Baza 17 Baza..."
+          },
+          {
+            "code": "18024A003000890000GO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "3",
+              "parcel": "89"
+            },
+            "isValidChecksum": true,
+            "context": "...74618727B 2 febrero 2027 11:25 Ayuntamiento de Baza 17 Baza 18024A003000890000GO 74618727B 2 febrero 2027 11:25 Ayuntamiento de Baza 18 Baza..."
+          },
+          {
+            "code": "18024A003000020000GJ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "024",
+              "sector": "A",
+              "polygon": "3",
+              "parcel": "2"
+            },
+            "isValidChecksum": true,
+            "context": "...74618727B 2 febrero 2027 11:25 Ayuntamiento de Baza 18 Baza 18024A003000020000GJ 74610151Z 2 febrero 2027 11:50 Ayuntamiento de Baza 24 Bena..."
+          },
+          {
+            "code": "18030A013000440000RQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "44"
+            },
+            "isValidChecksum": true,
+            "context": "...51Z 2 febrero 2027 11:50 Ayuntamiento de Baza 24 Benamaurel 18030A013000440000RQ Montes Cabrera Ramón 2 febrero 2027 12:40 Ayuntamiento de B..."
+          },
+          {
+            "code": "18030A013003700000RT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "370"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 12:40 Ayuntamiento de Benamaurel 25 Benamaurel 18030A013003700000RT 52514810Z 2 febrero 2027 12:55 Ayuntamiento de Benamaurel 2..."
+          },
+          {
+            "code": "18030A013000380000RB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "38"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 12:55 Ayuntamiento de Benamaurel 26 Benamaurel 18030A013000380000RB 52514267T 52513504L 2 febrero 2027 13:15 Ayuntamiento de Be..."
+          },
+          {
+            "code": "18030A013000430000RG",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "43"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 13:15 Ayuntamiento de Benamaurel 27 Benamaurel 18030A013000430000RG 52519535R 2 febrero 2027 13:55 Ayuntamiento de Benamaurel 2..."
+          },
+          {
+            "code": "18030A013000400000RA",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "40"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 13:55 Ayuntamiento de Benamaurel 29 Benamaurel 18030A013000400000RA 52514267T 52513504L 2 febrero 2027 13:15 Ayuntamiento de Be..."
+          },
+          {
+            "code": "18030A013000410000RB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "13",
+              "parcel": "41"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 13:15 Ayuntamiento de Benamaurel 30 Benamaurel 18030A013000410000RB 52514267T 52513504L 2 febrero 2027 13:15 Ayuntamiento de Be..."
+          },
+          {
+            "code": "18030A015002270000RO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "15",
+              "parcel": "227"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 13:15 Ayuntamiento de Benamaurel 32 Benamaurel 18030A015002270000RO 52514267T 52513504L 2 febrero 2027 13:15 Ayuntamiento de Be..."
+          },
+          {
+            "code": "18030A015002280000RK",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "030",
+              "sector": "A",
+              "polygon": "15",
+              "parcel": "228"
+            },
+            "isValidChecksum": true,
+            "context": "...febrero 2027 13:15 Ayuntamiento de Benamaurel 33 Benamaurel 18030A015002280000RK 74610126N 74610151Z 2 febrero 2027 14:15 Ayuntamiento de Be..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "7",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000240000GI",
+            "owner": "52529057R",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "8",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000190000GD",
+            "owner": "74603210L 24054276W",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "9",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000230000GX",
+            "owner": "23637094V Hros. de Antonio Valenzuela Valdivieso",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "10",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000280000GZ",
+            "owner": "Hros. de Antonio Valenzuela Valdivieso",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "11",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000290000GU",
+            "owner": "23637094V Hros. de Antonio Valenzuela Valdivieso",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "12",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000300000GS",
+            "owner": "45718393M 45717079W",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "14",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000340000GW",
+            "owner": "52519535R",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "15",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A002000330000GH",
+            "owner": "74618727B",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "17",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A003000890000GO",
+            "owner": "74618727B",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "18",
+            "municipality": "Baza",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18024A003000020000GJ",
+            "owner": "74610151Z",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "24",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013000440000RQ",
+            "owner": "Montes Cabrera Ramón",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "25",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013003700000RT",
+            "owner": "52514810Z",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "26",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013000380000RB",
+            "owner": "52514267T 52513504L",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "27",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013000430000RG",
+            "owner": "52519535R",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "29",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013000400000RA",
+            "owner": "52514267T 52513504L",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "30",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A013000410000RB",
+            "owner": "52514267T 52513504L",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "32",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A015002270000RO",
+            "owner": "52514267T 52513504L",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "33",
+            "municipality": "Benamaurel",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "18030A015002280000RK",
+            "owner": "74610126N 74610151Z",
+            "use": null,
+            "surface": "2 febrero 2027",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-41865",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Andalucía",
+      "title": "Anuncio de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Almería, por la que se somete a información pública el estudio técnico para la delimitación cartográfica del dominio público hidráulico de la rambla de Alquián y de su tributario rambla balsa de los mayorales, en el término municipal de Almería (Expediente DC_AL_INT_01).",
+      "datePublication": "20261221",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41865",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41865",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/21/pdfs/BOE-B-2026-41865.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 4,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 557229,
+            "y": 4081738,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "X: 557.229; Y: 4.081.738",
+            "context": "...la plataforma del Corredor Mediterráneo de Alta Velocidad (X: 557.229; Y: 4.081.738) hasta su desembocadura en el dominio público marítimo-terr..."
+          },
+          {
+            "type": "UTM",
+            "x": 557081,
+            "y": 4077613,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "X: 557.081; Y: 4.077.613",
+            "context": "...su desembocadura en el dominio público marítimo-terrestre (X: 557.081; Y: 4.077.613). Longitud: 4,33 km. Rambla Balsa de los Mayorales: desde l..."
+          },
+          {
+            "type": "UTM",
+            "x": 556541,
+            "y": 4081987,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "X: 556.541; Y: 4.081.987",
+            "context": "...la plataforma del Corredor Mediterráneo de Alta Velocidad (X: 556.541; Y: 4.081.987) hasta su confluencia con la Rambla de Alquián (X: 556.991;..."
+          },
+          {
+            "type": "UTM",
+            "x": 556991,
+            "y": 4081145,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "X: 556.991; Y: 4.081.145",
+            "context": "...: 4.081.987) hasta su confluencia con la Rambla de Alquián (X: 556.991; Y: 4.081.145). Longitud: 1,04 km. Conforme al artículo 4 del Reglamento..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}

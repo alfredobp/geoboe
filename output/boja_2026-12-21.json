@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-21",
+    "analyzedAt": "2026-12-21T18:02:53.888Z",
+    "durationSeconds": 4.6,
+    "totalAnnouncementsAnalyzed": 56,
+    "totalMatchingAnnouncements": 2,
+    "totalCadastralReferencesFound": 1,
+    "totalCoordinatesFound": 1,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-244-42",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Economía, Hacienda y Fondos Europeos",
+      "title": "Orden de 15 de diciembre de 2026, por la que se acepta la cesión de uso, mediante mutación demanial externa, acordada por el Ayuntamiento de Cantillana (Sevilla), a favor de la Administración de la Junta de Andalucía, de parte de la parcela sita en la calle Bomba, Ndup-D, incluida en el Plan Parcial «Sector Pedro Sánchez II», de dicha localidad, con destino a la construcción de una oficina de empleo, y se adscribe al Servicio Andaluz de Empleo (SAE).",
+      "datePublication": "21/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/244/BOJA26-244-00002-16765-01_00347990.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/244/BOJA26-244-00002-16765-01_00347990.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "1467902TG5616N0001TA",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...o Sánchez II», de dicho municipio. Con referencia catastral 1467902TG5616N0001TA, figura inscrito en el Registro de la Propiedad de Lora del..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOJA-2026-244-70",
+      "source": "BOJA",
+      "section": "5. Anuncios",
+      "department": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+      "title": "Anuncio de 14 de diciembre de 2026, de la Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Cádiz, de trámite de información pública en procedimiento autorizaciones de vertido de aguas residuales depuradas. (PP. 2435/2026).",
+      "datePublication": "21/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/244/BOJA26-244-00002-16687-01_00347912.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/244/BOJA26-244-00002-16687-01_00347912.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 244289,
+            "y": 4002981,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "punto de vertido: UTM (ETRS89 HUSO 30) X: 244.289 e Y: 4.002.981",
+            "context": "...de las marismas de Barbate-Cabo de Gracia). Coordenadas del punto de vertido: UTM (ETRS89 HUSO 30) X: 244.289 e Y: 4.002.981. Término municipal: Barbate (Zahara de los Atunes). Demarca..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
