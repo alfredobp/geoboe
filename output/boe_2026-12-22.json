@@ -1,0 +1,4263 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-22",
+    "analyzedAt": "2026-12-22T16:00:22.624Z",
+    "durationSeconds": 12.8,
+    "totalAnnouncementsAnalyzed": 197,
+    "totalMatchingAnnouncements": 17,
+    "totalCadastralReferencesFound": 147,
+    "totalCoordinatesFound": 4,
+    "totalParcelsInTablesFound": 157,
+    "totalGeolocatedPoints": 15,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-26901",
+      "section": "3",
+      "epigraph": "Lugares de memoria democrática",
+      "department": "Ministerio de Política Territorial y Memoria Democrática",
+      "title": "Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática el «Municipio de Portbou».",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26901",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26901",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26901.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 42.426272,
+            "longitude": 3.162442,
+            "dms": {
+              "lat": "42° 25' 34.58\" N",
+              "lon": "3° 9' 44.79\" E"
+            },
+            "raw": "42 ° 25′ 34.58″ N, 3 ° 9′ 44.79″ E",
+            "context": "...onde al Ayuntamiento de Portbou. – Coordenadas geográficas: 42 ° 25′ 34.58″ N, 3 ° 9′ 44.79″ E. Tercero. Publicidad. La resolución será notificada a los i..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26902",
+      "section": "3",
+      "epigraph": "Lugares de memoria democrática",
+      "department": "Ministerio de Política Territorial y Memoria Democrática",
+      "title": "Resolución de 16 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática el «Campo Aragón».",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26902",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26902",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26902.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 42.337028,
+            "longitude": -7.859639,
+            "dms": {
+              "lat": "42° 20' 13.3\" N",
+              "lon": "7° 51' 34.7\" W"
+            },
+            "raw": "42° 20' 13.3\" N 7° 51' 34.7\" W",
+            "context": "...ncello de Ourense. 3. Ubicación: – Coordenadas geográficas: 42° 20' 13.3\" N 7° 51' 34.7\" W. Tercero. Publicidad. La resolución será notificada a los i..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-26903",
+      "section": "3",
+      "epigraph": "Lugares de memoria democrática",
+      "department": "Ministerio de Política Territorial y Memoria Democrática",
+      "title": "Resolución de 16 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática la «Cárcel de Yeserías».",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26903",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26903",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26903.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 40.396028,
+            "longitude": -3.692611,
+            "dms": {
+              "lat": "40° 23' 45.7\" N",
+              "lon": "3° 41' 33.4\" W"
+            },
+            "raw": "40°23'45.7\"N 3°41'33.4\"W",
+            "context": "...Inserción Social Victoria Kent. – Coordenadas geográficas: 40°23'45.7\"N 3°41'33.4\"W. Tercero. Publicidad. La resolución será notificada a los i..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42006",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Subdirección General de Dominio Público Hidráulico e Infraestructuras de la Dirección General del Agua del Ministerio para la Transición Ecológica y el Reto Demográfico, relativo a la información pública del \"Proyecto de ampliación y mejora de la red de saneamiento a la EDAR de Albacete\" y de la relación de bienes y derechos afectados. Clave: 08.302-0224/2111.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42006",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42006",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42006.pdf",
+      "matches": {
+        "cadastralCount": 19,
+        "coordinatesCount": 0,
+        "parcelsCount": 22,
+        "cadastralReferences": [
+          {
+            "code": "02900A051091620001KB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9162"
+            },
+            "isValidChecksum": true,
+            "context": "...NTAMIENTO DE ALBACETE 0,00 21.938,27 20.791,89 0002 51 9162 02900A051091620001KB FFCC MADRID ALICANTE - ADIF ADMINISTRADOR DE INFRAESTRUCTUR...",
+            "coordinates": {
+              "latitude": 39.0020905713521,
+              "longitude": -1.84948912348401,
+              "address": "Polígono 51 Parcela 9162 FFCC MADRID ALICANTE. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "code": "02900A051091620000JL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9162"
+            },
+            "isValidChecksum": true,
+            "context": "...AESTRUCTURAS FERROVIARIAS 0,00 737,81 3.946,29 0003 51 9162 02900A051091620000JL FFCC MADRID ALICANTE - ADIF ADMINISTRADOR DE INFRAESTRUCTUR...",
+            "coordinates": {
+              "latitude": 39.0020905713521,
+              "longitude": -1.84948912348401,
+              "address": "Polígono 51 Parcela 9162 FFCC MADRID ALICANTE. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "code": "02900A051091360000JR",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9136"
+            },
+            "isValidChecksum": true,
+            "context": "...RAESTRUCTURAS FERROVIARIAS 0,00 70,91 1.663,23 0004 51 9136 02900A051091360000JR CANAL CONFEDERIACIÓN HIDROGRÁFICA JUCAR O.A. CONFEDERACION..."
+          },
+          {
+            "code": "02900A051001950000JY",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "195"
+            },
+            "isValidChecksum": true,
+            "context": "...ION HIDROGRAFICA DEL JUCAR 0,00 1.645,99 138,32 0005 51 195 02900A051001950000JY AGRARIO, PASTOS MARTINEZ TENDERO JUAN ANTONIO/MARTINEZ TEND..."
+          },
+          {
+            "code": "02900A051001960000JG",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "196"
+            },
+            "isValidChecksum": true,
+            "context": "...ONIO/MARTINEZ TENDERO JUAN 0,00 748,80 8.257,98 0006 51 196 02900A051001960000JG AGRARIO, PASTOS SANCHEZ GONZALEZ PEDRO ANTONIO 0,00 7,75 14..."
+          },
+          {
+            "code": "02900A051003480000JW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "348"
+            },
+            "isValidChecksum": true,
+            "context": "...SANCHEZ GONZALEZ PEDRO ANTONIO 0,00 7,75 148,75 0007 51 348 02900A051003480000JW AGRARIO, PASTOS ARTIGAO FERNANDEZ JOSE/ARTIGAO FERNANDEZ MA..."
+          },
+          {
+            "code": "02900A051001970000JQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "197"
+            },
+            "isValidChecksum": true,
+            "context": "...JOSE/ARTIGAO FERNANDEZ MARIA 0,00 58,90 307,35 0008 51 197 02900A051001970000JQ EDIFICACIÓN ESTADO DE RUINA (PASTOS) PEREZ LOPEZ ADELINA/VE..."
+          },
+          {
+            "code": "02900A051091090000JE",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9109"
+            },
+            "isValidChecksum": true,
+            "context": "...DELINA/VERGARA PEREZ ISABEL 0,00 0,00 1.169,00 0009 51 9109 02900A051091090000JE CAMINOS UNIDAD DE CARRETERAS DE ALBACETE DEL MINISTERIO DE..."
+          },
+          {
+            "code": "02900A051091490000JW",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9149"
+            },
+            "isValidChecksum": true,
+            "context": "...TE DEL MINISTERIO DE FOMENTO 0,00 38,11 219,89 0010 51 9149 02900A051091490000JW AUTOVIA A 31 MADRID - ALICANTE UNIDAD DE CARRETERAS DE ALBA..."
+          },
+          {
+            "code": "02900A051091510000JH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9151"
+            },
+            "isValidChecksum": true,
+            "context": "...ETE DEL MINISTERIO DE FOMENTO 0,00 332,64 0,00 0011 51 9151 02900A051091510000JH CARRETERA CAMINO SERVICIO - AUTOVIA A 31 AYUNTAMIENTO DE AL..."
+          },
+          {
+            "code": "02900A051002020000JF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "202"
+            },
+            "isValidChecksum": true,
+            "context": "...ETE AYUNTAMIENTO DE ALBACETE 4.773,30 0,00 0,00 0013 51 202 02900A051002020000JF AGRARIO, LABOR REGADÍO GOMEZ PEINADO ALFONSA 827,00 0,00 0,..."
+          },
+          {
+            "code": "02900A051002010000JT",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "201"
+            },
+            "isValidChecksum": true,
+            "context": "...REGADÍO GOMEZ PEINADO ALFONSA 827,00 0,00 0,00 0014 51 201 02900A051002010000JT AGRARIO, LABOR REGADÍO GOMEZ PEINADO ALFONSA 9.792,00 0,00..."
+          },
+          {
+            "code": "02900A051091370000JD",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9137"
+            },
+            "isValidChecksum": true,
+            "context": "...REGADÍO GOMEZ PEINADO ALFONSA 9.792,00 0,00 0,00 0015 51 -- 02900A051091370000JD CANAL CONFEDERIACIÓN HIDROGRÁFICA JUCAR O.A. CONFEDERACION..."
+          },
+          {
+            "code": "02900A051001980000JP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "198"
+            },
+            "isValidChecksum": true,
+            "context": "...ION HIDROGRAFICA DEL JUCAR 86,87 17,60 1.362,00 0016 51 198 02900A051001980000JP AGRARIO, LABOR REGADÍO CANTOS GARCIA FRANCISCO 14.677,30 0,..."
+          },
+          {
+            "code": "02900A051001990000JL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "199"
+            },
+            "isValidChecksum": true,
+            "context": "...ANTOS GARCIA FRANCISCO 14.677,30 0,00 13.323,70 0017 51 199 02900A051001990000JL AGRARIO, LABOR REGADÍO SERRANO BELMONTE MANUEL 6.979,14 0,0..."
+          },
+          {
+            "code": "02900A051002150000JS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "215"
+            },
+            "isValidChecksum": true,
+            "context": "...ON HIDROGRAFICA DEL JUCAR 110,00 46,17 6.359,70 0020 51 215 02900A051002150000JS AGRARIO, LABOR REGADÍO JIMENEZ SANCHEZ JESUS 4.757,00 198,7..."
+          },
+          {
+            "code": "02900A051091450000JS",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9145"
+            },
+            "isValidChecksum": true,
+            "context": "...O JIMENEZ SANCHEZ JESUS 4.757,00 198,78 471,00 0031 51 9145 02900A051091450000JS AGRARIO, LABOR REGADÍO AYUNTAMIENTO DE ALBACETE 127,34 0,00..."
+          },
+          {
+            "code": "02900A051002400000JK",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "240"
+            },
+            "isValidChecksum": true,
+            "context": "...GADÍO AYUNTAMIENTO DE ALBACETE 127,34 0,00 0,00 0032 51 240 02900A051002400000JK AGRARIO, LABOR REGADÍO MARTINEZ PALACIOS ABUNDIA 14.401,00...",
+            "coordinates": {
+              "latitude": 39.0114705517484,
+              "longitude": -1.83343242912883,
+              "address": "TN DISEMINADOS 123 Polígono 51 Parcela 240 DEHESA. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "code": "02900A051091570000JQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "02",
+              "municipalityCode": "900",
+              "sector": "A",
+              "polygon": "51",
+              "parcel": "9157"
+            },
+            "isValidChecksum": true,
+            "context": "...TINEZ PALACIOS ABUNDIA 14.401,00 0,00 5.136,86 0033 51 9157 02900A051091570000JQ VIAL DE DOMINIO PÚBLICO (CALLE AYUNTAMIENTO ALBACETE) AYUNT..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "0001",
+            "municipality": null,
+            "polygon": "--",
+            "parcel": "--",
+            "cadastralReference": null,
+            "owner": "AYUNTAMIENTO DE ALBACETE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0002",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9162",
+            "cadastralReference": "02900A051091620001KB",
+            "owner": "ADMINISTRADOR DE INFRAESTRUCTURAS FERROVIARIAS",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 39.0020905713521,
+              "longitude": -1.84948912348401,
+              "address": "Polígono 51 Parcela 9162 FFCC MADRID ALICANTE. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "fincaNumber": "0003",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9162",
+            "cadastralReference": "02900A051091620000JL",
+            "owner": "ADMINISTRADOR DE INFRAESTRUCTURAS FERROVIARIAS",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 39.0020905713521,
+              "longitude": -1.84948912348401,
+              "address": "Polígono 51 Parcela 9162 FFCC MADRID ALICANTE. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "fincaNumber": "0004",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9136",
+            "cadastralReference": "02900A051091360000JR",
+            "owner": "CONFEDERACION HIDROGRAFICA DEL JUCAR",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0005",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "195",
+            "cadastralReference": "02900A051001950000JY",
+            "owner": "MARTINEZ TENDERO JUAN ANTONIO/MARTINEZ TENDERO JUAN",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0006",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "196",
+            "cadastralReference": "02900A051001960000JG",
+            "owner": "SANCHEZ GONZALEZ PEDRO ANTONIO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0007",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "348",
+            "cadastralReference": "02900A051003480000JW",
+            "owner": "ARTIGAO FERNANDEZ JOSE/ARTIGAO FERNANDEZ MARIA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0008",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "197",
+            "cadastralReference": "02900A051001970000JQ",
+            "owner": "PEREZ LOPEZ ADELINA/VERGARA PEREZ ISABEL",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0009",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9109",
+            "cadastralReference": "02900A051091090000JE",
+            "owner": "UNIDAD DE CARRETERAS DE ALBACETE DEL MINISTERIO DE FOMENTO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0010",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9149",
+            "cadastralReference": "02900A051091490000JW",
+            "owner": "UNIDAD DE CARRETERAS DE ALBACETE DEL MINISTERIO DE FOMENTO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0011",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9151",
+            "cadastralReference": "02900A051091510000JH",
+            "owner": "AYUNTAMIENTO DE ALBACETE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0012",
+            "municipality": null,
+            "polygon": "218",
+            "parcel": "--",
+            "cadastralReference": null,
+            "owner": "AYUNTAMIENTO DE ALBACETE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0013",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "202",
+            "cadastralReference": "02900A051002020000JF",
+            "owner": "GOMEZ PEINADO ALFONSA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0014",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "201",
+            "cadastralReference": "02900A051002010000JT",
+            "owner": "GOMEZ PEINADO ALFONSA",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0015",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "--",
+            "cadastralReference": "02900A051091370000JD",
+            "owner": "CONFEDERACION HIDROGRAFICA DEL JUCAR",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0016",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "198",
+            "cadastralReference": "02900A051001980000JP",
+            "owner": "CANTOS GARCIA FRANCISCO",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0017",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "199",
+            "cadastralReference": "02900A051001990000JL",
+            "owner": "SERRANO BELMONTE MANUEL",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0018",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9137",
+            "cadastralReference": "02900A051091370000JD",
+            "owner": "CONFEDERACION HIDROGRAFICA DEL JUCAR",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0020",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "215",
+            "cadastralReference": "02900A051002150000JS",
+            "owner": "JIMENEZ SANCHEZ JESUS",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0031",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9145",
+            "cadastralReference": "02900A051091450000JS",
+            "owner": "AYUNTAMIENTO DE ALBACETE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "0032",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "240",
+            "cadastralReference": "02900A051002400000JK",
+            "owner": "MARTINEZ PALACIOS ABUNDIA",
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 39.0114705517484,
+              "longitude": -1.83343242912883,
+              "address": "TN DISEMINADOS 123 Polígono 51 Parcela 240 DEHESA. ALBACETE (ALBACETE)"
+            }
+          },
+          {
+            "fincaNumber": "0033",
+            "municipality": null,
+            "polygon": "51",
+            "parcel": "9157",
+            "cadastralReference": "02900A051091570000JQ",
+            "owner": "AYUNTAMIENTO DE ALBACETE",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 39.0020905713521,
+          "longitude": -1.84948912348401,
+          "cadastralReference": "02900A051091620001KB",
+          "address": "Polígono 51 Parcela 9162 FFCC MADRID ALICANTE. ALBACETE (ALBACETE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 39.0114705517484,
+          "longitude": -1.83343242912883,
+          "cadastralReference": "02900A051002400000JK",
+          "address": "TN DISEMINADOS 123 Polígono 51 Parcela 240 DEHESA. ALBACETE (ALBACETE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-42007",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Manzanares (Ciudad Real) -4753/2025.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42007",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42007",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42007.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 3,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "117",
+            "parcel": "1",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 473351,
+              "y": 4327634
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "10",
+            "parcel": "53",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 473521,
+              "y": 4328410
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Manzanares",
+            "polygon": "117",
+            "parcel": "1",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 474187,
+              "y": 4328277
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42014",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Miño-Sil, O.A. de información pública del expediente de concesión para el aprovechamiento de 0,147 l/s de agua procedente del manantial Augalevada, situado en la parroquia de Solbeira (Santo Adrao), término municipal de Viana do Bolo (Ourense), con destino a abastecimiento de población del núcleo de Seoane de Arriba.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42014",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42014",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42014.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 658183,
+            "y": 4665224,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas (UTM-ETRS89): X = 658.183 Y = 4.665.224",
+            "context": "...rao) Término Municipal y Provincia: Viana do Bolo (Ourense) Coordenadas (UTM-ETRS89): X = 658.183 Y = 4.665.224 Breve descripción de las obras y finalidad: Las aguas que a..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42016",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Ribera del Fresno (Badajoz) - 673/2021.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42016",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42016",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42016.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Ribera del Fresno",
+            "polygon": "34",
+            "parcel": "49",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42019",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio del Servicio de Régimen de Usuarios de la Confederación Hidrográfica del Duero, O.A. de información pública sobre la tramitación de un procedimiento de extinción del derecho a un aprovechamiento de aguas subterráneas en el término municipal de Florida de Liébana (Salamanca) Expediente ED-0014/2026).",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42019",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42019",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42019.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "37129A503000380000AU",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "37",
+              "municipalityCode": "129",
+              "sector": "A",
+              "polygon": "503",
+              "parcel": "38"
+            },
+            "isValidChecksum": true,
+            "context": "...a la citada parcela le corresponde la Referencia catastral 37129A503000380000AU. Valladolid, 17 de diciembre de 2026.- Jefe del Servicio de..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42022",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Hornachos (Badajoz) - 00721/2021.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42022",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42022",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42022.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Hornachos",
+            "polygon": "35",
+            "parcel": "394",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42027",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Hornachos (Badajoz) - 722/2021.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42027",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42027",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42027.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Hornachos",
+            "polygon": "33",
+            "parcel": "330",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42030",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Puebla de Sancho Pérez (Badajoz) - 772/2021.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42030",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42030",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42030.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 2,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Puebla de Sancho Pérez",
+            "polygon": "8",
+            "parcel": "136",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Puebla de Sancho Pérez",
+            "polygon": "8",
+            "parcel": "139",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42033",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Confederación Hidrográfica del Guadiana de sometimiento a información pública de solicitud de concesión de aguas subterráneas en el término municipal de Ribera del Fresno (Badajoz) - 796/2021.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42033",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42033",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42033.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 1,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Ribera del Fresno",
+            "polygon": "10",
+            "parcel": "140",
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42035",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio del Área de Industria y Energía de la Delegación del Gobierno en Andalucía por el que se somete a información pública, la solicitud de Autorización administrativa previa y Autorización administrativa de construcción del módulo por baterías \"BESS Las Quinientas\", para su hibridación con la instalación fotovoltaica y eólica \"Las Quinientas\", en la provincia de Cádiz. Expdte. PFot-032-ALM.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42035",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42035",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42035.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "53020A07900188",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "53",
+              "municipalityCode": "020",
+              "sector": "A",
+              "polygon": "79",
+              "parcel": "188"
+            },
+            "isValidChecksum": null,
+            "context": "...s: · Peticionario: BRUC LAS QUINIENTAS, S.L.U. · Ubicación: Ref. Catastral 53020A07900188 (Polígono 79 Parcela 188) · Término municipal: Jerez de la..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42038",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Dirección General de la Costa y el Mar, en procedimiento aprobado por Orden Ministerial de 1 de diciembre de 2026, de revisión, entre los vértices M-50 y M-109, del deslinde de bienes de DPM-T aprobado por O. M. de 11/02/1997, en el tramo de costa comprendido entre la margen sur del Barranco d'Aigua Oliva y el extremo norte de la Playa de la Mar Xica, correspondiente a las playas del Fondalet y del Surrac, T. M. de Benicarló (Castellón) DES01/24/12/0003.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42038",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42038",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42038.pdf",
+      "matches": {
+        "cadastralCount": 2,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "1765116BE8716N0001GT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...copropietarios de las parcelas con referencias catastrales 1765116BE8716N0001GT y 1765107BE8716N0001UT, parcialmente incluidas en la zona d..."
+          },
+          {
+            "code": "1765107BE8716N0001UT",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...parcelas con referencias catastrales 1765116BE8716N0001GT y 1765107BE8716N0001UT, parcialmente incluidas en la zona de servidumbre de protec...",
+            "coordinates": {
+              "latitude": 40.4094851418599,
+              "longitude": 0.426763955269119,
+              "address": "CN JARDIN 33 BENICARLO (CASTELLÓN)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 40.4094851418599,
+          "longitude": 0.426763955269119,
+          "cadastralReference": "1765107BE8716N0001UT",
+          "address": "CN JARDIN 33 BENICARLO (CASTELLÓN)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-42046",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Canarias",
+      "title": "Resolución de la Dirección General de Energía por la que se concede la autorización administrativa y se declara, en concreto, la utilidad pública del proyecto denominado \"Línea aérea subterránea media tensión y centro de transformación privado para servicios auxiliares de la subestación SE 66 kV Drago\", en el término municipal de Icod de los Vinos, Isla de Tenerife, promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE24/004.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42046",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42046",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42046.pdf",
+      "matches": {
+        "cadastralCount": 13,
+        "coordinatesCount": 0,
+        "parcelsCount": 13,
+        "cadastralReferences": [
+          {
+            "code": "38022A007006010001AQ",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "601"
+            },
+            "isValidChecksum": true,
+            "context": "...ión temporal (m²) Naturaleza del terreno 1 En Investigación 38022A007006010001AQ 7 601 0,3 3,4 Industrial 2 Ayuntamiento de Icod de Los Vino..."
+          },
+          {
+            "code": "38022A007090220000PK",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "9022"
+            },
+            "isValidChecksum": true,
+            "context": "...601 0,3 3,4 Industrial 2 Ayuntamiento de Icod de Los Vinos 38022A007090220000PK 7 9022 AR-1 190,7 Vía comunicación pública 3 Ayuntamiento d..."
+          },
+          {
+            "code": "38022A022090140000PH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9014"
+            },
+            "isValidChecksum": true,
+            "context": "...ía comunicación pública 3 Ayuntamiento de Icod de Los Vinos 38022A022090140000PH 22 9014 111,4 AR-1 311,9 Vía comunicación pública 4 Gonzale..."
+          },
+          {
+            "code": "38022A007002240000PX",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "224"
+            },
+            "isValidChecksum": true,
+            "context": "...311,9 Vía comunicación pública 4 Gonzalez Luis Juan Manuel 38022A007002240000PX 7 224 5,1 36,9 Agrario 5 Rodriguez Luis Juan 38022A00700223..."
+          },
+          {
+            "code": "38022A007002230000PD",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "223"
+            },
+            "isValidChecksum": true,
+            "context": "...007002240000PX 7 224 5,1 36,9 Agrario 5 Rodriguez Luis Juan 38022A007002230000PD 7 223 12,8 56,0 Agrario 6 Rodriguez Luis Juan 38022A0070022..."
+          },
+          {
+            "code": "38022A007002230001AF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "223"
+            },
+            "isValidChecksum": true,
+            "context": "...07002230000PD 7 223 12,8 56,0 Agrario 6 Rodriguez Luis Juan 38022A007002230001AF 7 223 Industrial 7 Martin Gonzalez Remedios 38022A022001260..."
+          },
+          {
+            "code": "38022A022001260000PP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "126"
+            },
+            "isValidChecksum": true,
+            "context": "...A007002230001AF 7 223 Industrial 7 Martin Gonzalez Remedios 38022A022001260000PP 22 126 11,6 103,7 Agrario 8 Rodriguez Rodriguez Telesforo 3..."
+          },
+          {
+            "code": "38022A022001270000PL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "127"
+            },
+            "isValidChecksum": true,
+            "context": "...P 22 126 11,6 103,7 Agrario 8 Rodriguez Rodriguez Telesforo 38022A022001270000PL 22 127 1,9 22,7 Agrario 9 Red Eléctrica de España Sociedad..."
+          },
+          {
+            "code": "38022A022001290000PF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "129"
+            },
+            "isValidChecksum": true,
+            "context": "...1,9 22,7 Agrario 9 Red Eléctrica de España Sociedad Anónima 38022A022001290000PF 22 129 3,8 60,6 Agrario 10 Red Eléctrica de España Sociedad..."
+          },
+          {
+            "code": "38022A022001300000PL",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "130"
+            },
+            "isValidChecksum": true,
+            "context": "...,8 60,6 Agrario 10 Red Eléctrica de España Sociedad Anónima 38022A022001300000PL 22 130 1,4 28,2 Agrario 11 Red Eléctrica de España, Socieda..."
+          },
+          {
+            "code": "38022A022001320000PF",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "132"
+            },
+            "isValidChecksum": true,
+            "context": "...o 11 Red Eléctrica de España, Sociedad Anónima Unipersonal. 38022A022001320000PF 22 132 1,8 37,4 Agrario 12 Red Eléctrica de España, Socieda...",
+            "coordinates": {
+              "latitude": 28.3544826883662,
+              "longitude": -16.7233821437594,
+              "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A022001330000PM",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "133"
+            },
+            "isValidChecksum": true,
+            "context": "...io 12 Red Eléctrica de España, Sociedad Anónima Unipersonal 38022A022001330000PM 22 133 10,9 111,1 Agrario 13 Rolo Delgado Jose Manuel y her..."
+          },
+          {
+            "code": "38022A022001340000PO",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "134"
+            },
+            "isValidChecksum": true,
+            "context": "...3 10,9 111,1 Agrario 13 Rolo Delgado Jose Manuel y hermanos 38022A022001340000PO 22 134 20,5 107,4 Agrario Santa Cruz de Tenerife, 11 de dic..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "601",
+            "cadastralReference": "38022A007006010001AQ",
+            "owner": "En Investigación",
+            "use": "Industrial",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "9022",
+            "cadastralReference": "38022A007090220000PK",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía comunicación pública",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9014",
+            "cadastralReference": "38022A022090140000PH",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía comunicación pública",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "224",
+            "cadastralReference": "38022A007002240000PX",
+            "owner": "Gonzalez Luis Juan Manuel",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "223",
+            "cadastralReference": "38022A007002230000PD",
+            "owner": "Rodriguez Luis Juan",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "223",
+            "cadastralReference": "38022A007002230001AF",
+            "owner": "Rodriguez Luis Juan",
+            "use": "Industrial",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "126",
+            "cadastralReference": "38022A022001260000PP",
+            "owner": "Martin Gonzalez Remedios",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "127",
+            "cadastralReference": "38022A022001270000PL",
+            "owner": "Rodriguez Rodriguez Telesforo",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "129",
+            "cadastralReference": "38022A022001290000PF",
+            "owner": "Red Eléctrica de España Sociedad Anónima",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "130",
+            "cadastralReference": "38022A022001300000PL",
+            "owner": "Red Eléctrica de España Sociedad Anónima",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "132",
+            "cadastralReference": "38022A022001320000PF",
+            "owner": "Red Eléctrica de España, Sociedad Anónima Unipersonal.",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": {
+              "latitude": 28.3544826883662,
+              "longitude": -16.7233821437594,
+              "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "133",
+            "cadastralReference": "38022A022001330000PM",
+            "owner": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "134",
+            "cadastralReference": "38022A022001340000PO",
+            "owner": "Rolo Delgado Jose Manuel y hermanos",
+            "use": "Agrario",
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 28.3544826883662,
+          "longitude": -16.7233821437594,
+          "cadastralReference": "38022A022001320000PF",
+          "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-42047",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Canarias",
+      "title": "Resolución de la Dirección General de Energía por la que se concede autorización administrativa y se declara, en concreto, la utilidad pública del proyecto denominado \"Nueva subestación Drago 66 kV\", en el término municipal de Icod de los Vinos, isla de Tenerife, promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE19/077.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42047",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42047",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42047.pdf",
+      "matches": {
+        "cadastralCount": 4,
+        "coordinatesCount": 0,
+        "parcelsCount": 4,
+        "cadastralReferences": [
+          {
+            "code": "38022A02200134",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "134"
+            },
+            "isValidChecksum": null,
+            "context": "...aturaleza del terreno 1 Rolo Delgado Jose Manuel y hermanos 38022A02200134 22 134 1.926 619 - 340 Labor o labradío secano 2 Red Eléctr..."
+          },
+          {
+            "code": "38022A02200133",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "133"
+            },
+            "isValidChecksum": null,
+            "context": "...ano 2 Red Eléctrica de España, Sociedad Anónima Unipersonal 38022A02200133 22 133 5.034 1.665 182 668 Labor o labradío secano 3 García..."
+          },
+          {
+            "code": "38022A02200135",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "135"
+            },
+            "isValidChecksum": null,
+            "context": "...Labor o labradío secano 3 García García Natalio (Herederos) 38022A02200135 22 135 4.343 - - 134 Labor o labradío secano 4 Red Eléctric..."
+          },
+          {
+            "code": "38022A02200132",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "132"
+            },
+            "isValidChecksum": null,
+            "context": "...ano 4 Red Eléctrica de España, Sociedad Anónima Unipersonal 38022A02200132 22 132 702 - - 47 Labor o labradío secano Santa Cruz de Ten...",
+            "coordinates": {
+              "latitude": 28.3544826883662,
+              "longitude": -16.7233821437594,
+              "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "1.926",
+            "cadastralReference": "38022A02200134",
+            "owner": "Rolo Delgado Jose Manuel y hermanos",
+            "use": "Labor o labradío secano",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "5.034",
+            "cadastralReference": "38022A02200133",
+            "owner": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+            "use": "Labor o labradío secano",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "4.343",
+            "cadastralReference": "38022A02200135",
+            "owner": "García García Natalio (Herederos)",
+            "use": "Labor o labradío secano",
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "702",
+            "cadastralReference": "38022A02200132",
+            "owner": "Red Eléctrica de España, Sociedad Anónima Unipersonal",
+            "use": "Labor o labradío secano",
+            "surface": null,
+            "coordinates": {
+              "latitude": 28.3544826883662,
+              "longitude": -16.7233821437594,
+              "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 28.3544826883662,
+          "longitude": -16.7233821437594,
+          "cadastralReference": "38022A02200132",
+          "address": "Polígono 22 Parcela 132 EL LANCE. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-42048",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma de Canarias",
+      "title": "Resolución de la Dirección General de Energía por la que se concede la autorización administrativa y declaración, en concreto, de utilidad pública, del proyecto denominado \"Reformado de los proyectos de ejecución de las líneas subterráneas de transporte de energía eléctrica a 66 kV, doble circuito Drago-Icod de los Vinos y Drago-Cuesta de la Villa/Los Realejos\", promovido por Red Eléctrica de España, Sociedad Anónima Unipersonal, expediente SE-2019R078079.",
+      "datePublication": "20261222",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42048",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42048",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-B-2026-42048.pdf",
+      "matches": {
+        "cadastralCount": 107,
+        "coordinatesCount": 0,
+        "parcelsCount": 109,
+        "cadastralReferences": [
+          {
+            "code": "38022A02200133",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "133"
+            },
+            "isValidChecksum": null,
+            "context": "...reno 1 Red Eléctrica de España Sociedad Anónima Unipersonal 38022A02200133 22 133 278 - ATD 0.1; ATD 0.2 5 296 Labor o Labradío secano..."
+          },
+          {
+            "code": "38022A02300227",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "227"
+            },
+            "isValidChecksum": null,
+            "context": "...nzalez Francisco Armando: González Rodríguez Antonia Ubilda 38022A02300227 23 227 26 - - - 79 Labor o Labradío secano 17 Ayuntamiento..."
+          },
+          {
+            "code": "38022A02300238",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "238"
+            },
+            "isValidChecksum": null,
+            "context": "...abor o Labradío secano 17 Ayuntamiento de Icod de Los Vinos 38022A02300238 23 238 128 - - - 12 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A02309003",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "9003"
+            },
+            "isValidChecksum": null,
+            "context": "...o (Camino Los Pajares) 18 Ayuntamiento de Icod de Los Vinos 38022A02309003 23 9003 1.206 - - - 19 Vía de comunicación de dominio públi..."
+          },
+          {
+            "code": "38022A02200145",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "145"
+            },
+            "isValidChecksum": null,
+            "context": "...dominio público (Camino Los Pajares) 21 Diaz Rodriguez Juan 38022A02200145 22 145 - - - - 32 Labor o Labradío secano 22 Ayuntamiento d..."
+          },
+          {
+            "code": "38022A02300246",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "246"
+            },
+            "isValidChecksum": null,
+            "context": "...abor o Labradío secano 22 Ayuntamiento de Icod de Los Vinos 38022A02300246 23 246 90 - ATS 1.2 2 6 Vía de comunicación de dominio públ..."
+          },
+          {
+            "code": "38022A02200146",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "146"
+            },
+            "isValidChecksum": null,
+            "context": "...o (Camino Los Pajares) 23 Ayuntamiento de Icod de Los Vinos 38022A02200146 22 146 - - - - 56 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A02300247",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "23",
+              "parcel": "247"
+            },
+            "isValidChecksum": null,
+            "context": "...jares) 25 Herederos de Palenzuela Hernandez Ignacio Gonzalo 38022A02300247 23 247 24 - - - 41 Labor o Labradío secano 27 Penth Bruno;...",
+            "coordinates": {
+              "latitude": 28.3511232395254,
+              "longitude": -16.7238573310313,
+              "address": "Polígono 23 Parcela 247 LA HAYA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A02200719",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "719"
+            },
+            "isValidChecksum": null,
+            "context": "...--------- Babschanik Andreas; Coello Manna Elaine Aparecida 38022A02200719 22 719 - - - - 27 Labor o Labradío secano 28 Penth Bruno; P..."
+          },
+          {
+            "code": "38022A02200517",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "517"
+            },
+            "isValidChecksum": null,
+            "context": "...--------- Babschanik Andreas; Coello Manna Elaine Aparecida 38022A02200517 22 517 27 - ATS 1.1 2 79 Labor o Labradío secano 33 Ayuntam..."
+          },
+          {
+            "code": "38022A02209014",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9014"
+            },
+            "isValidChecksum": null,
+            "context": "...abor o Labradío secano 33 Ayuntamiento de Icod de Los Vinos 38022A02209014 22 9014 2.869 - CE 1.1; CE 1.2/ATD 2.1; ATD 2.2 74/5 1.397..."
+          },
+          {
+            "code": "38022A02200730",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "730"
+            },
+            "isValidChecksum": null,
+            "context": "...rtin Luis Demetrio Tomas; Gonzalez Hernandez Maria Remedios 38022A02200730 22 730 - - - - 24 Labor o Labradío secano 35 De Leon Gonzal..."
+          },
+          {
+            "code": "38022A02200184",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "184"
+            },
+            "isValidChecksum": null,
+            "context": "...bradío secano 35 De Leon Gonzalez Olga; Alvarez Leon Fabian 38022A02200184 22 184 109 - - - 7 Labor o Labradío secano 37 Ayuntamiento..."
+          },
+          {
+            "code": "38022A02209007",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9007"
+            },
+            "isValidChecksum": null,
+            "context": "...abor o Labradío secano 37 Ayuntamiento de Icod de Los Vinos 38022A02209007 22 9007 1 - - - 82 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A02200183",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "183"
+            },
+            "isValidChecksum": null,
+            "context": "...z Beatriz; Delgado Hernández Noelia; Delgado Hernández Abel 38022A02200183 22 183 118 - CE 1.2 13 230 Pastos Labor o Labradío secano 4..."
+          },
+          {
+            "code": "38022A02200523",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "523"
+            },
+            "isValidChecksum": null,
+            "context": "...0 Pastos Labor o Labradío secano 44 Propietario Desconocido 38022A02200523 22 523 4 - CE 1.1/ATD 2.1 12/1 172 Labor o labradío regadío..."
+          },
+          {
+            "code": "38022A02200168",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "168"
+            },
+            "isValidChecksum": null,
+            "context": "...ria; Lugo Rodríguez, Juan Pedro; Lugo Rodríguez, Candelaria 38022A02200168 22 168 - - - - 14 Labor o Labradío secano 62 Ayuntamiento d..."
+          },
+          {
+            "code": "38022A02100465",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "465"
+            },
+            "isValidChecksum": null,
+            "context": "...abor o Labradío secano 62 Ayuntamiento de Icod de Los Vinos 38022A02100465 21 465 28 - - - - Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A02200506",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "506"
+            },
+            "isValidChecksum": null,
+            "context": "...lico (Camino El Lance) 63 Ayuntamiento de Icod de Los Vinos 38022A02200506 22 506 78 - - - 21 Vía de comunicación de dominio público (...",
+            "coordinates": {
+              "latitude": 28.3500673396759,
+              "longitude": -16.7201792566516,
+              "address": "Polígono 22 Parcela 506 MATATOROS. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A02100255",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "255"
+            },
+            "isValidChecksum": null,
+            "context": "...lico (Camino El Lance) 64 Ayuntamiento de Icod de Los Vinos 38022A02100255 21 255 70 - - - 37 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A02109012",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9012"
+            },
+            "isValidChecksum": null,
+            "context": "...lico (Camino El Lance) 65 Ayuntamiento de Icod de Los Vinos 38022A02109012 21 9012 573 - - - 66 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A02200716",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "716"
+            },
+            "isValidChecksum": null,
+            "context": "...lico (Camino El Lance) 66 Ayuntamiento de Icod de Los Vinos 38022A02200716 22 716 18 - - - 2 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A02200166",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "166"
+            },
+            "isValidChecksum": null,
+            "context": "...ico (Camino El Lance) 67 Zink Jochen Karl Heinz; Zink Karla 38022A02200166 22 166 12 - - - 52 Matorral Labor o Labradío secano 68 Luis..."
+          },
+          {
+            "code": "38022A02200158",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "158"
+            },
+            "isValidChecksum": null,
+            "context": "...52 Matorral Labor o Labradío secano 68 Luis Dorta Clemente 38022A02200158 22 158 5 - - - 7 Labor o Labradío secano Matorral 71 Horstm..."
+          },
+          {
+            "code": "38022A02209000",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9000"
+            },
+            "isValidChecksum": null,
+            "context": "...15 19 - - - - 7 Urbano 75 Ayuntamiento de Icod de Los Vinos 38022A02209000 22 9000 3.734 - CE 2.1; CE 2.2/ATD 4.2; ATD 5.1; ATS 3.1; A..."
+          },
+          {
+            "code": "38022A02109000",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9000"
+            },
+            "isValidChecksum": null,
+            "context": "...os ---------------------------- Cabildo Insular de Tenerife 38022A02109000 21 9000 5.394 - CE 3.1; CE 3.2; CE 4.1/ATD 10.1; ATD 7.1; A..."
+          },
+          {
+            "code": "38022A02200635",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "635"
+            },
+            "isValidChecksum": null,
+            "context": "...366, Camino La Patita) 94 Ayuntamiento de Icod de Los Vinos 38022A02200635 22 635 3 - - - 8 Vía de comunicación de dominio público (Ca..."
+          },
+          {
+            "code": "38022A02200636",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "636"
+            },
+            "isValidChecksum": null,
+            "context": "...lico (Camino El Lance) 95 Ayuntamiento de Icod de Los Vinos 38022A02200636 22 636 - - - - 17 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A02200033",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "33"
+            },
+            "isValidChecksum": null,
+            "context": "...e) 98 Ggkdrd Inversiones y Construcciones Sociedad Limitada 38022A02200033 22 33 - - - - 97 Improductivo 99 Ayuntamiento de Icod de Lo...",
+            "coordinates": {
+              "latitude": 28.3532641527709,
+              "longitude": -16.7181940566094,
+              "address": "CL SABUERO 31 Polígono 22 Parcela 33 EL LANCE. ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A02200022",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "22"
+            },
+            "isValidChecksum": null,
+            "context": "...- - - 97 Improductivo 99 Ayuntamiento de Icod de Los Vinos 38022A02200022 22 22 10 - - - 14 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A02200694",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "694"
+            },
+            "isValidChecksum": null,
+            "context": "...io público (Camino El Sabuguero) 100 González Martín Isabel 38022A02200694 22 694 20 - CE 2.1 30 144 Improductivo 101 González Martín..."
+          },
+          {
+            "code": "38022A00700140",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "140"
+            },
+            "isValidChecksum": null,
+            "context": "...20 - CE 2.1 30 144 Improductivo 101 González Martín Isabel 38022A00700140 7 140 2 - - - 17 Labor o labradío regadío 102 Ayuntamiento..."
+          },
+          {
+            "code": "38022A00709024",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "7",
+              "parcel": "9024"
+            },
+            "isValidChecksum": null,
+            "context": "...or o labradío regadío 102 Ayuntamiento de Icod de Los Vinos 38022A00709024 7 9024 54 - - - 42 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A02209004",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9004"
+            },
+            "isValidChecksum": null,
+            "context": "...aturaleza del terreno 103 Ayuntamiento de Icod de Los Vinos 38022A02209004 22 9004 56 - - - 39 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A02209011",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9011"
+            },
+            "isValidChecksum": null,
+            "context": "...(Camino El Sabuguero) 104 Ayuntamiento de Icod de Los Vinos 38022A02209011 22 9011 1.415 - ATS 5.2; ATS 6.1 3 881 Vía de comunicación..."
+          },
+          {
+            "code": "38022A02209005",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "9005"
+            },
+            "isValidChecksum": null,
+            "context": "...(Camino El Sabuguero) 106 Ayuntamiento de Icod de Los Vinos 38022A02209005 22 9005 588 - - - 3 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A02200696",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "22",
+              "parcel": "696"
+            },
+            "isValidChecksum": null,
+            "context": "...(Camino El Sabuguero) 113 Ayuntamiento de Icod de Los Vinos 38022A02200696 22 696 - - - - 440 Zona verde 114 Ayuntamiento de Icod de L...",
+            "coordinates": {
+              "latitude": 28.3533539921274,
+              "longitude": -16.7163204574676,
+              "address": "Polígono 22 Parcela 696 CAMINO DOÑA JUANA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A02109014",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9014"
+            },
+            "isValidChecksum": null,
+            "context": "...- - - 440 Zona verde 114 Ayuntamiento de Icod de Los Vinos 38022A02109014 21 9014 395 - - - 416 Vía de comunicación de dominio públic..."
+          },
+          {
+            "code": "38022A02109015",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9015"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino La Patita) 115 Ayuntamiento de Icod de Los Vinos 38022A02109015 21 9015 21 - - - 75 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A00900039",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "39"
+            },
+            "isValidChecksum": null,
+            "context": "...nzalez Maria de Los Angeles; Luis Hernandez Mercedes Nieves 38022A00900039 9 39 - - - - 20 Viña secano Improductivo 181 Cabildo Insula..."
+          },
+          {
+            "code": "38022A00909000",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "9000"
+            },
+            "isValidChecksum": null,
+            "context": "...20 Viña secano Improductivo 181 Cabildo Insular de Tenerife 38022A00909000 9 9000 12 - - - 725 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A01909000",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "9000"
+            },
+            "isValidChecksum": null,
+            "context": "...7 4 - - - - 36 Urbano 193 Ayuntamiento de Icod de Los Vinos 38022A01909000 19 9000 4.332 - ATS 11.2; ATS 12.1; ATS 8.2; ATS 9.1 5 2.45..."
+          },
+          {
+            "code": "38022A01909017",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "9017"
+            },
+            "isValidChecksum": null,
+            "context": "...4 5 - - - - 15 Viñedo 210 Ayuntamiento de Icod de Los Vinos 38022A01909017 19 9017 287 - CE 4.1; CE 5.1/ATD 10.1; ATD 11.1; ATS 11.2 5..."
+          },
+          {
+            "code": "38022A02109007",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9007"
+            },
+            "isValidChecksum": null,
+            "context": "...(Camino La Mejorana) 213 Ayuntamiento de Icod de Los Vinos 38022A02109007 21 9007 1.576 - CE 4.1/ATS 9.2 1/2 1 Vía de comunicación de..."
+          },
+          {
+            "code": "38022A02100518",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "518"
+            },
+            "isValidChecksum": null,
+            "context": "...minio público (Camino La Patita) 214 Diaz Luis Natalia Rita 38022A02100518 21 518 - - - - 21 Labor o Labradío secano 215 Ayuntamiento..."
+          },
+          {
+            "code": "38022A02100054",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "54"
+            },
+            "isValidChecksum": null,
+            "context": "...bor o Labradío secano 215 Ayuntamiento de Icod de Los Vinos 38022A02100054 21 54 5 - - - 53 Vía de comunicación de dominio público (Ca..."
+          },
+          {
+            "code": "38022A02100051",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "51"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino La Patita) 216 Ayuntamiento de Icod de Los Vinos 38022A02100051 21 51 76 - - - 279 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A02000001",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "20",
+              "parcel": "1"
+            },
+            "isValidChecksum": null,
+            "context": "...mino La Patita) 217 Herederos de Delgado Rodriguez Cornelio 38022A02000001 20 1 59 - - - 89 Improductivo 218 Ayuntamiento de Icod de L..."
+          },
+          {
+            "code": "38022A02109006",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "21",
+              "parcel": "9006"
+            },
+            "isValidChecksum": null,
+            "context": "...- - - 89 Improductivo 218 Ayuntamiento de Icod de Los Vinos 38022A02109006 21 9006 4 - - - 48 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A02009004",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "20",
+              "parcel": "9004"
+            },
+            "isValidChecksum": null,
+            "context": "...o (Camino La Deseada) 219 Ayuntamiento de Icod de Los Vinos 38022A02009004 20 9004 286 - - - 72 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "38022A01900527",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "527"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino La Patita) 221 Ayuntamiento de Icod de Los Vinos 38022A01900527 19 527 23 - - - 92 Vía de comunicación de dominio público (...",
+            "coordinates": {
+              "latitude": 28.3562584886611,
+              "longitude": -16.7070536086897,
+              "address": "CL PATITA 26 Polígono 19 Parcela 527 LA PATITA. ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A01909006",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "9006"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino La Patita) 225 Ayuntamiento de Icod de Los Vinos 38022A01909006 19 9006 2.079 - CE 4.2; CE 5.1/ATD 10.2 81/3 449 Vía de com..."
+          },
+          {
+            "code": "38022A01900055",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "55"
+            },
+            "isValidChecksum": null,
+            "context": "...tizal 234A Garcia Hernandez Angela; Velázquez Pérez Rosenda 38022A01900055 19 55 7 - - - 57 Viña secano 234B Ayuntamiento de Icod de L..."
+          },
+          {
+            "code": "38022A01000200",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "10",
+              "parcel": "200"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino Las Lajas) 277 Ayuntamiento de Icod de Los Vinos 38022A01000200 10 200 4 - - - 13 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A01900183",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "183"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino Las Lajas) 282 Ayuntamiento de Icod de Los Vinos 38022A01900183 19 183 5 - - - 17 Vía de comunicación de dominio público (C..."
+          },
+          {
+            "code": "38022A01909016",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "9016"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino Las Lajas) 286 Ayuntamiento de Icod de Los Vinos 38022A01909016 19 9016 1.415 - ATS 12.2; ATS 13.1 3 260 Vía de comunicació..."
+          },
+          {
+            "code": "38022A01009000",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "10",
+              "parcel": "9000"
+            },
+            "isValidChecksum": null,
+            "context": "...co (Camino Las Lajas) 287 Ayuntamiento de Icod de Los Vinos 38022A01009000 10 9000 346 - - - 860 Vía de comunicación de dominio públic..."
+          },
+          {
+            "code": "38022A01900425",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "425"
+            },
+            "isValidChecksum": null,
+            "context": "...dominio público (Camino Las Lajas) 289 Delgado Leon Manuel 38022A01900425 19 425 5 - - - 23 Labor o Labradío secano Improductivo 290..."
+          },
+          {
+            "code": "38022A01809018",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9018"
+            },
+            "isValidChecksum": null,
+            "context": "...o secano Improductivo 290 Ayuntamiento de Icod de Los Vinos 38022A01809018 18 9018 - - - - 26 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A01900197",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "19",
+              "parcel": "197"
+            },
+            "isValidChecksum": null,
+            "context": "...úblico (Camino Pino Cafoño) 293 Miranda Domínguez José Luis 38022A01900197 19 197 116 - - - 366 Pinar maderable 294 Pimentel Rosquete..."
+          },
+          {
+            "code": "38022A01800056",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "56"
+            },
+            "isValidChecksum": null,
+            "context": "...16 - - - 366 Pinar maderable 294 Pimentel Rosquete Santiago 38022A01800056 18 56 4 - - - 104 Pinar maderable 295 Ayuntamiento de Icod..."
+          },
+          {
+            "code": "38022A01809010",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9010"
+            },
+            "isValidChecksum": null,
+            "context": "...- 104 Pinar maderable 295 Ayuntamiento de Icod de Los Vinos 38022A01809010 18 9010 - - - - 84 Vía de comunicación de dominio público (...",
+            "coordinates": {
+              "latitude": 28.3613710536001,
+              "longitude": -16.7009577950539,
+              "address": "Polígono 18 Parcela 9010 CM DE ICOD A LAJAS. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A01800058",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "58"
+            },
+            "isValidChecksum": null,
+            "context": "...inio público (Camino Timudos) 297 Miranda Diaz Jose Ignacio 38022A01800058 18 58 - - - - 306 Pastos 298 Miranda Diaz Jose Ignacio 3802..."
+          },
+          {
+            "code": "38022A01800059",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "59"
+            },
+            "isValidChecksum": null,
+            "context": "...0058 18 58 - - - - 306 Pastos 298 Miranda Diaz Jose Ignacio 38022A01800059 18 59 338 - CE 5.2; CE 6.1/ATD 13.2; ATD 14.1 93/5 315 Impr..."
+          },
+          {
+            "code": "38022A01800061",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "61"
+            },
+            "isValidChecksum": null,
+            "context": "...315 Improductivo Pinar maderable 299 Miranda Delgado Rafael 38022A01800061 18 61 - - - - 109 Pastos 300 Miranda Delgado Rafael 38022A0..."
+          },
+          {
+            "code": "38022A01800060",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "60"
+            },
+            "isValidChecksum": null,
+            "context": "...1800061 18 61 - - - - 109 Pastos 300 Miranda Delgado Rafael 38022A01800060 18 60 99 - - - 33 Pastos 301 Ayuntamiento de Icod de Los Vi..."
+          },
+          {
+            "code": "38022A01800063",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "63"
+            },
+            "isValidChecksum": null,
+            "context": "...60 99 - - - 33 Pastos 301 Ayuntamiento de Icod de Los Vinos 38022A01800063 18 63 - - - - 37 Vía de comunicación de dominio público (Ca..."
+          },
+          {
+            "code": "38022A01800161",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "161"
+            },
+            "isValidChecksum": null,
+            "context": "...ominio público (Camino Pino Cafoño) 302 Gorrin Socas Eliseo 38022A01800161 18 161 - - - - 13 Labor o Labradío secano Pinar maderable 3..."
+          },
+          {
+            "code": "38022A01809011",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9011"
+            },
+            "isValidChecksum": null,
+            "context": "...ecano Pinar maderable 303 Ayuntamiento de Icod de Los Vinos 38022A01809011 18 9011 2.261 - CE 6.1/ATS 14.2; ATS 15.1 7/3 2.160 Vía de..."
+          },
+          {
+            "code": "38022A01809009",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9009"
+            },
+            "isValidChecksum": null,
+            "context": "...(Camino Pino Cafoño) 306 Ayuntamiento de Icod de Los Vinos 38022A01809009 18 9009 - - - - 22 Vía de comunicación de dominio público (..."
+          },
+          {
+            "code": "38022A01800073",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "73"
+            },
+            "isValidChecksum": null,
+            "context": "...117 - - - - 12 Urbano 316 Ayuntamiento de Icod de Los Vinos 38022A01800073 18 73 - - - - 9 Vía de comunicación de dominio público (Cal..."
+          },
+          {
+            "code": "38022A01709004",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "17",
+              "parcel": "9004"
+            },
+            "isValidChecksum": null,
+            "context": "...ico (Calzada El Pino) 339 Ayuntamiento de Icod de Los Vinos 38022A01709004 17 9004 617 - - - 142 Vía de comunicación de dominio públic..."
+          },
+          {
+            "code": "38022A01809005",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "18",
+              "parcel": "9005"
+            },
+            "isValidChecksum": null,
+            "context": "...48 - - - - 14 Pastos 342 Ayuntamiento de Icod de Los Vinos 38022A01809005 18 9005 525 - CE 7.1/ATD 16.1 50/4 468 Vía de comunicación...",
+            "coordinates": {
+              "latitude": 28.357726227528,
+              "longitude": -16.6938950610701,
+              "address": "Polígono 18 Parcela 9005 CM STA BARBARA A GUA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "38022A01700158",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "17",
+              "parcel": "158"
+            },
+            "isValidChecksum": null,
+            "context": "...Urbano 345 Martin Perez Felipe; González Ravelo Juan Ángel 38022A01700158 17 158 166 CE 6.2/ATD 15.2 56 Labor o Labradío secano Impro..."
+          },
+          {
+            "code": "38022A01709009",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "38",
+              "municipalityCode": "022",
+              "sector": "A",
+              "polygon": "17",
+              "parcel": "9009"
+            },
+            "isValidChecksum": null,
+            "context": "...------------------------------- Cabildo Insular de Tenerife 38022A01709009 17 9009 32 - - - 183 Vía de comunicación de dominio público..."
+          },
+          {
+            "code": "000704800CS33E",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 48 de "
+          },
+          {
+            "code": "1871519CS3317S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 19 de "
+          },
+          {
+            "code": "1871411CS3317S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 11 de "
+          },
+          {
+            "code": "1871409CS3317S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 9 de "
+          },
+          {
+            "code": "Referencia Catastral",
+            "length": 20,
+            "type": "rustic_or_urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela Parcela de "
+          },
+          {
+            "code": "2074101CS3327S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 1 de "
+          },
+          {
+            "code": "2075204CS3327S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 4 de "
+          },
+          {
+            "code": "2176911CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 11 de "
+          },
+          {
+            "code": "2278932CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 32 de ",
+            "coordinates": {
+              "latitude": 28.3559599919114,
+              "longitude": -16.7139629151254,
+              "address": "CR AMPARO DEL 196 ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "2278931CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 31 de "
+          },
+          {
+            "code": "2377602CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 2 de "
+          },
+          {
+            "code": "2478501CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 1 de "
+          },
+          {
+            "code": "2478502CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 2 de "
+          },
+          {
+            "code": "2278909CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 9 de "
+          },
+          {
+            "code": "2278970CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 70 de "
+          },
+          {
+            "code": "2278908CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 8 de "
+          },
+          {
+            "code": "2580704CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 4 de "
+          },
+          {
+            "code": "2777402CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 2 de "
+          },
+          {
+            "code": "2777405CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 5 de "
+          },
+          {
+            "code": "002303700CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 37 de ",
+            "coordinates": {
+              "latitude": 28.3571890587554,
+              "longitude": -16.7064158804237,
+              "address": "CL PATITA 37 Polígono 19 Parcela 37 ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "3080947CS3327N",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 47 de "
+          },
+          {
+            "code": "2980503CS3328S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 3 de "
+          },
+          {
+            "code": "3080953CS3328S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 53 de "
+          },
+          {
+            "code": "3080955CS3328S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 55 de "
+          },
+          {
+            "code": "3082283CS3328S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 83 de "
+          },
+          {
+            "code": "3082280CS3338S",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 80 de "
+          },
+          {
+            "code": "001903300CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 33 de "
+          },
+          {
+            "code": "001911700CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 117 de "
+          },
+          {
+            "code": "001911900CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 119 de "
+          },
+          {
+            "code": "002004800CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 48 de "
+          },
+          {
+            "code": "002005000CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 50 de ",
+            "coordinates": {
+              "latitude": 28.3629412743906,
+              "longitude": -16.695196370546,
+              "address": "CL PENICHET 57 ICOD DE LOS VINOS (SANTA BARBARA) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "code": "002005100CS33G",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 51 de "
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "133",
+            "cadastralReference": "38022A02200133",
+            "owner": "Red Eléctrica de España Sociedad Anónima Unipersonal",
+            "use": "Labor o Labradío secano",
+            "surface": "296",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "227",
+            "cadastralReference": "38022A02300227",
+            "owner": "Herederos de Gonzalez Gonzalez Francisco Armando: González Rodríguez Antonia Ubilda",
+            "use": "Labor o Labradío secano",
+            "surface": "79",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "238",
+            "cadastralReference": "38022A02300238",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Los Pajares)",
+            "surface": "12",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "9003",
+            "cadastralReference": "38022A02309003",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Los Pajares)",
+            "surface": "19",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "145",
+            "cadastralReference": "38022A02200145",
+            "owner": "Diaz Rodriguez Juan",
+            "use": "Labor o Labradío secano",
+            "surface": "32",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "246",
+            "cadastralReference": "38022A02300246",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Los Pajares)",
+            "surface": "6",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "146",
+            "cadastralReference": "38022A02200146",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Los Pajares)",
+            "surface": "56",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "247",
+            "cadastralReference": "38022A02300247",
+            "owner": "Herederos de Palenzuela Hernandez Ignacio Gonzalo",
+            "use": "Labor o Labradío secano",
+            "surface": "41",
+            "coordinates": {
+              "latitude": 28.3511232395254,
+              "longitude": -16.7238573310313,
+              "address": "Polígono 23 Parcela 247 LA HAYA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "719",
+            "cadastralReference": "38022A02200719",
+            "owner": "Penth Bruno; Penth Geb Schmidt Judith Sabine ------------------------------- Babschanik Andreas; Coello Manna Elaine Aparecida",
+            "use": "Labor o Labradío secano",
+            "surface": "27",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "517",
+            "cadastralReference": "38022A02200517",
+            "owner": "Penth Bruno; Penth Geb Schmidt Judith Sabine ------------------------------- Babschanik Andreas; Coello Manna Elaine Aparecida",
+            "use": "Labor o Labradío secano",
+            "surface": "79",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9014",
+            "cadastralReference": "38022A02209014",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Fuente de la Vega)",
+            "surface": "1.397",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "730",
+            "cadastralReference": "38022A02200730",
+            "owner": "Martin Luis Demetrio Tomas; Gonzalez Hernandez Maria Remedios",
+            "use": "Labor o Labradío secano",
+            "surface": "24",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "184",
+            "cadastralReference": "38022A02200184",
+            "owner": "De Leon Gonzalez Olga; Alvarez Leon Fabian",
+            "use": "Labor o Labradío secano",
+            "surface": "7",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9007",
+            "cadastralReference": "38022A02209007",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino)",
+            "surface": "82",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "183",
+            "cadastralReference": "38022A02200183",
+            "owner": "Herederos de Delgado Padron Martin Manuel: Delgado Hernández José Gregorio; Delgado Hernández Beatriz; Delgado Hernández Noelia; Delgado Hernández Abel",
+            "use": "Pastos Labor o Labradío secano",
+            "surface": "230",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "523",
+            "cadastralReference": "38022A02200523",
+            "owner": "Propietario Desconocido",
+            "use": "Labor o labradío regadío",
+            "surface": "172",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "48",
+            "cadastralReference": "000704800CS33E",
+            "owner": "Herederos De Luis Martin Anastasio: Luis Machado Margarita; Luis Machado Juan Primitivo; Luis Machado Hilda; Luis Machado María del Carmen",
+            "use": "Urbano",
+            "surface": "10",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "168",
+            "cadastralReference": "38022A02200168",
+            "owner": "Herederos De Lugo Luis Juan: Rodríguez Carballo, Candelaria; Lugo Rodríguez, Juan Pedro; Lugo Rodríguez, Candelaria",
+            "use": "Labor o Labradío secano",
+            "surface": "14",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "465",
+            "cadastralReference": "38022A02100465",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "-",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "506",
+            "cadastralReference": "38022A02200506",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "21",
+            "coordinates": {
+              "latitude": 28.3500673396759,
+              "longitude": -16.7201792566516,
+              "address": "Polígono 22 Parcela 506 MATATOROS. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "255",
+            "cadastralReference": "38022A02100255",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "37",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9012",
+            "cadastralReference": "38022A02109012",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "66",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "716",
+            "cadastralReference": "38022A02200716",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "2",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "166",
+            "cadastralReference": "38022A02200166",
+            "owner": "Zink Jochen Karl Heinz; Zink Karla",
+            "use": "Matorral Labor o Labradío secano",
+            "surface": "52",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "158",
+            "cadastralReference": "38022A02200158",
+            "owner": "Luis Dorta Clemente",
+            "use": "Labor o Labradío secano Matorral",
+            "surface": "7",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18715",
+            "parcel": "19",
+            "cadastralReference": "1871519CS3317S",
+            "owner": "Horstmann Patrick",
+            "use": "Urbano",
+            "surface": "7",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9000",
+            "cadastralReference": "38022A02209000",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "640",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18714",
+            "parcel": "11",
+            "cadastralReference": "1871411CS3317S",
+            "owner": "Rodriguez Gonzalez Oliver",
+            "use": "Improductivo",
+            "surface": "36",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18714",
+            "parcel": "9",
+            "cadastralReference": "1871409CS3317S",
+            "owner": "Gorrin Pescoso Feliciana",
+            "use": "Urbano",
+            "surface": "5",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9000",
+            "cadastralReference": "38022A02109000",
+            "owner": "Ayuntamiento de Icod de Los Vinos ---------------------------- Cabildo Insular de Tenerife",
+            "use": "Vía de comunicación de dominio público (Camino El Lance, Carretera del Amparo TF-366, Camino La Patita)",
+            "surface": "3.236",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "635",
+            "cadastralReference": "38022A02200635",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "8",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "636",
+            "cadastralReference": "38022A02200636",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "17",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "33",
+            "cadastralReference": "38022A02200033",
+            "owner": "Ggkdrd Inversiones y Construcciones Sociedad Limitada",
+            "use": "Improductivo",
+            "surface": "97",
+            "coordinates": {
+              "latitude": 28.3532641527709,
+              "longitude": -16.7181940566094,
+              "address": "CL SABUERO 31 Polígono 22 Parcela 33 EL LANCE. ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "22",
+            "cadastralReference": "38022A02200022",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Sabuguero)",
+            "surface": "14",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "694",
+            "cadastralReference": "38022A02200694",
+            "owner": "González Martín Isabel",
+            "use": "Improductivo",
+            "surface": "144",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "140",
+            "cadastralReference": "38022A00700140",
+            "owner": "González Martín Isabel",
+            "use": "Labor o labradío regadío",
+            "surface": "17",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "7",
+            "parcel": "9024",
+            "cadastralReference": "38022A00709024",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Sabuguero)",
+            "surface": "42",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "Polígono",
+            "parcel": "Parcela",
+            "cadastralReference": "Referencia Catastral",
+            "owner": "Propietario",
+            "use": "Naturaleza del terreno",
+            "surface": "Ocupación temporal (m2)",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9004",
+            "cadastralReference": "38022A02209004",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Sabuguero)",
+            "surface": "39",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9011",
+            "cadastralReference": "38022A02209011",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Sabuguero)",
+            "surface": "881",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "9005",
+            "cadastralReference": "38022A02209005",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Sabuguero)",
+            "surface": "3",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "696",
+            "cadastralReference": "38022A02200696",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Zona verde",
+            "surface": "440",
+            "coordinates": {
+              "latitude": 28.3533539921274,
+              "longitude": -16.7163204574676,
+              "address": "Polígono 22 Parcela 696 CAMINO DOÑA JUANA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9014",
+            "cadastralReference": "38022A02109014",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "416",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9015",
+            "cadastralReference": "38022A02109015",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "75",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20741",
+            "parcel": "1",
+            "cadastralReference": "2074101CS3327S",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino El Lance)",
+            "surface": "21",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20752",
+            "parcel": "4",
+            "cadastralReference": "2075204CS3327S",
+            "owner": "Gonzalez Leon Maria Verena; Gonzalez Luis Domingo",
+            "use": "Urbano",
+            "surface": "6",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21769",
+            "parcel": "11",
+            "cadastralReference": "2176911CS3327N",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Carretera El Amparo TF-366)",
+            "surface": "62",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22789",
+            "parcel": "32",
+            "cadastralReference": "2278932CS3327N",
+            "owner": "Herederos de Exposito Perez Cirila ------------------------------------------ Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Carretera El Amparo)",
+            "surface": "92",
+            "coordinates": {
+              "latitude": 28.3559599919114,
+              "longitude": -16.7139629151254,
+              "address": "CR AMPARO DEL 196 ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22789",
+            "parcel": "31",
+            "cadastralReference": "2278931CS3327N",
+            "owner": "Rodriguez Exposito Ana Araceli; Luis Gonzalez Manuel Angel ------------------------------------- Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Carretera El Amparo)",
+            "surface": "49",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23776",
+            "parcel": "2",
+            "cadastralReference": "2377602CS3327N",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Carretera El Amparo TF-366)",
+            "surface": "9",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "24785",
+            "parcel": "1",
+            "cadastralReference": "2478501CS3327N",
+            "owner": "Martin Gonzalez Ofelia; Oran Martin Jesus Ramon; Oran Martin Edgar Willian; Oran Martin Daida Grimanesa; Oran Martin Jaabs Sibisse",
+            "use": "Urbano",
+            "surface": "120",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "24785",
+            "parcel": "2",
+            "cadastralReference": "2478502CS3327N",
+            "owner": "Herederos de Rodriguez Gonzalez Marcos",
+            "use": "Urbano",
+            "surface": "51",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22789",
+            "parcel": "9",
+            "cadastralReference": "2278909CS3327N",
+            "owner": "Leon Gonzalez Jesus Manuel; Luis Luis Maria Del Pilar",
+            "use": "Urbano",
+            "surface": "79",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22789",
+            "parcel": "70",
+            "cadastralReference": "2278970CS3327N",
+            "owner": "Perez Delgado Alberto; Afonso Leon Maria del Cristo",
+            "use": "Urbano",
+            "surface": "50",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "22789",
+            "parcel": "8",
+            "cadastralReference": "2278908CS3327N",
+            "owner": "Herederos de Perez Perez Benito ---------------------------- Perez Delgado Alberto; Afonso Leon Maria del Cristo",
+            "use": "Urbano",
+            "surface": "10",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "9",
+            "parcel": "39",
+            "cadastralReference": "38022A00900039",
+            "owner": "Socas Socas Julio; Socas Socas Pedro; Socas De Leon Jorge; Pimentel Gonzalez Maria de Los Angeles; Luis Hernandez Mercedes Nieves",
+            "use": "Viña secano Improductivo",
+            "surface": "20",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "9",
+            "parcel": "9000",
+            "cadastralReference": "38022A00909000",
+            "owner": "Cabildo Insular de Tenerife",
+            "use": "Vía de comunicación de dominio público (Carretera El Amparo TF-366)",
+            "surface": "725",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "25807",
+            "parcel": "4",
+            "cadastralReference": "2580704CS3327N",
+            "owner": "Rodriguez Gonzalez Julia Ydolidia; Luis Perez Daniel; Luis Rodriguez Juan Pedro",
+            "use": "Urbano",
+            "surface": "36",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "9000",
+            "cadastralReference": "38022A01909000",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de Comunicación de dominio público (Camino La Patita, Camino La Gabriela, Camino El Brezo)",
+            "surface": "2.456",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "27774",
+            "parcel": "2",
+            "cadastralReference": "2777402CS3327N",
+            "owner": "Garcia Pimentel Maria del Carmen; Garcia Pimentel Emerita; ---------------------------------------- Martín González María Candelaria; Martín González Leticia",
+            "use": "Urbano",
+            "surface": "17",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "27774",
+            "parcel": "5",
+            "cadastralReference": "2777405CS3327N",
+            "owner": "Gomez Pimentel Francisco Javier",
+            "use": "Viñedo",
+            "surface": "15",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "9017",
+            "cadastralReference": "38022A01909017",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Mejorana)",
+            "surface": "1.286",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9007",
+            "cadastralReference": "38022A02109007",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "1",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "518",
+            "cadastralReference": "38022A02100518",
+            "owner": "Diaz Luis Natalia Rita",
+            "use": "Labor o Labradío secano",
+            "surface": "21",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "54",
+            "cadastralReference": "38022A02100054",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "53",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "51",
+            "cadastralReference": "38022A02100051",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "279",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "1",
+            "cadastralReference": "38022A02000001",
+            "owner": "Herederos de Delgado Rodriguez Cornelio",
+            "use": "Improductivo",
+            "surface": "89",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "21",
+            "parcel": "9006",
+            "cadastralReference": "38022A02109006",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Deseada)",
+            "surface": "48",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "9004",
+            "cadastralReference": "38022A02009004",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "72",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "527",
+            "cadastralReference": "38022A01900527",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "92",
+            "coordinates": {
+              "latitude": 28.3562584886611,
+              "longitude": -16.7070536086897,
+              "address": "CL PATITA 26 Polígono 19 Parcela 527 LA PATITA. ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "9006",
+            "cadastralReference": "38022A01909006",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino La Patita)",
+            "surface": "449",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "23",
+            "parcel": "37",
+            "cadastralReference": "002303700CS33G",
+            "owner": "Herederos de Gonzalez Machado Manuela: Rosquete González Candelaria Rosario; Rosquete González Juan Arquipo",
+            "use": "Pastizal",
+            "surface": "26",
+            "coordinates": {
+              "latitude": 28.3571890587554,
+              "longitude": -16.7064158804237,
+              "address": "CL PATITA 37 Polígono 19 Parcela 37 ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "55",
+            "cadastralReference": "38022A01900055",
+            "owner": "Garcia Hernandez Angela; Velázquez Pérez Rosenda",
+            "use": "Viña secano",
+            "surface": "57",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": "38022A01900055",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Lomo Las Lajas)",
+            "surface": "42",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "30809",
+            "parcel": "47",
+            "cadastralReference": "3080947CS3327N",
+            "owner": "Leon Delgado Justo Efrain",
+            "use": "Urbano",
+            "surface": "21",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "29805",
+            "parcel": "3",
+            "cadastralReference": "2980503CS3328S",
+            "owner": "Morales Alonso Salvador; Perez Delgado Maria Remedios",
+            "use": "Urbano",
+            "surface": "22",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "Polígono",
+            "parcel": "Parcela",
+            "cadastralReference": "Referencia Catastral",
+            "owner": "Propietario",
+            "use": "Naturaleza del terreno",
+            "surface": "Ocupación temporal (m2)",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "30809",
+            "parcel": "53",
+            "cadastralReference": "3080953CS3328S",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Lomo Las Lajas)",
+            "surface": "60",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "30809",
+            "parcel": "55",
+            "cadastralReference": "3080955CS3328S",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Lomo Las Lajas)",
+            "surface": "23",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "30822",
+            "parcel": "83",
+            "cadastralReference": "3082283CS3328S",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "85",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "30822",
+            "parcel": "80",
+            "cadastralReference": "3082280CS3338S",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "37",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "10",
+            "parcel": "200",
+            "cadastralReference": "38022A01000200",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "13",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "183",
+            "cadastralReference": "38022A01900183",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "17",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "9016",
+            "cadastralReference": "38022A01909016",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "260",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "10",
+            "parcel": "9000",
+            "cadastralReference": "38022A01009000",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Las Lajas)",
+            "surface": "860",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "425",
+            "cadastralReference": "38022A01900425",
+            "owner": "Delgado Leon Manuel",
+            "use": "Labor o Labradío secano Improductivo",
+            "surface": "23",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "9018",
+            "cadastralReference": "38022A01809018",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Pino Cafoño)",
+            "surface": "26",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "197",
+            "cadastralReference": "38022A01900197",
+            "owner": "Miranda Domínguez José Luis",
+            "use": "Pinar maderable",
+            "surface": "366",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "56",
+            "cadastralReference": "38022A01800056",
+            "owner": "Pimentel Rosquete Santiago",
+            "use": "Pinar maderable",
+            "surface": "104",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "9010",
+            "cadastralReference": "38022A01809010",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Timudos)",
+            "surface": "84",
+            "coordinates": {
+              "latitude": 28.3613710536001,
+              "longitude": -16.7009577950539,
+              "address": "Polígono 18 Parcela 9010 CM DE ICOD A LAJAS. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "58",
+            "cadastralReference": "38022A01800058",
+            "owner": "Miranda Diaz Jose Ignacio",
+            "use": "Pastos",
+            "surface": "306",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "59",
+            "cadastralReference": "38022A01800059",
+            "owner": "Miranda Diaz Jose Ignacio",
+            "use": "Improductivo Pinar maderable",
+            "surface": "315",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "61",
+            "cadastralReference": "38022A01800061",
+            "owner": "Miranda Delgado Rafael",
+            "use": "Pastos",
+            "surface": "109",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "60",
+            "cadastralReference": "38022A01800060",
+            "owner": "Miranda Delgado Rafael",
+            "use": "Pastos",
+            "surface": "33",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "63",
+            "cadastralReference": "38022A01800063",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Pino Cafoño)",
+            "surface": "37",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "161",
+            "cadastralReference": "38022A01800161",
+            "owner": "Gorrin Socas Eliseo",
+            "use": "Labor o Labradío secano Pinar maderable",
+            "surface": "13",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "9011",
+            "cadastralReference": "38022A01809011",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Pino Cafoño)",
+            "surface": "2.160",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "9009",
+            "cadastralReference": "38022A01809009",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Calzada El Pino)",
+            "surface": "22",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "33",
+            "cadastralReference": "001903300CS33G",
+            "owner": "Alonso Martin Marcos",
+            "use": "Labor o labradío regadío Improductivo",
+            "surface": "10",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "117",
+            "cadastralReference": "001911700CS33G",
+            "owner": "Alonso Leon Jose Gregorio; Gonzalez Morales Maria Macarena",
+            "use": "Urbano",
+            "surface": "12",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "73",
+            "cadastralReference": "38022A01800073",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Calzada El Pino)",
+            "surface": "9",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "19",
+            "parcel": "119",
+            "cadastralReference": "001911900CS33G",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Calzada El Pino)",
+            "surface": "29",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "17",
+            "parcel": "9004",
+            "cadastralReference": "38022A01709004",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Penichet)",
+            "surface": "142",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "48",
+            "cadastralReference": "002004800CS33G",
+            "owner": "Lopez Gonzalez Ana Rosa; Gonzalez Martin Juan Francisco",
+            "use": "Pastos",
+            "surface": "14",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "9005",
+            "cadastralReference": "38022A01809005",
+            "owner": "Ayuntamiento de Icod de Los Vinos",
+            "use": "Vía de comunicación de dominio público (Camino Penichet)",
+            "surface": "468",
+            "coordinates": {
+              "latitude": 28.357726227528,
+              "longitude": -16.6938950610701,
+              "address": "Polígono 18 Parcela 9005 CM STA BARBARA A GUA. ICOD DE LOS VINOS (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "50",
+            "cadastralReference": "002005000CS33G",
+            "owner": "Herederos de Gonzalez Gonzalez Domingo: González González Benedicta",
+            "use": "Urbano",
+            "surface": "53",
+            "coordinates": {
+              "latitude": 28.3629412743906,
+              "longitude": -16.695196370546,
+              "address": "CL PENICHET 57 ICOD DE LOS VINOS (SANTA BARBARA) (S.C. TENERIFE)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "17",
+            "parcel": "158",
+            "cadastralReference": "38022A01700158",
+            "owner": "Martin Perez Felipe; González Ravelo Juan Ángel",
+            "use": "Labor o Labradío secano Improductivo",
+            "surface": "56",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "51",
+            "cadastralReference": "002005100CS33G",
+            "owner": "Herederos De Gonzalez Perez Ezequiel: González García Ezequiel; González García Luz Marina; García Delgado Cándida",
+            "use": "Urbano",
+            "surface": "22",
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": "17",
+            "parcel": "9009",
+            "cadastralReference": "38022A01709009",
+            "owner": "Ayuntamiento de Icod de Los Vinos -------------------------------------- Cabildo Insular de Tenerife",
+            "use": "Vía de comunicación de dominio público (Caserío El Miradero)",
+            "surface": "183",
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 28.3511232395254,
+          "longitude": -16.7238573310313,
+          "cadastralReference": "38022A02300247",
+          "address": "Polígono 23 Parcela 247 LA HAYA. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3500673396759,
+          "longitude": -16.7201792566516,
+          "cadastralReference": "38022A02200506",
+          "address": "Polígono 22 Parcela 506 MATATOROS. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3532641527709,
+          "longitude": -16.7181940566094,
+          "cadastralReference": "38022A02200033",
+          "address": "CL SABUERO 31 Polígono 22 Parcela 33 EL LANCE. ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3533539921274,
+          "longitude": -16.7163204574676,
+          "cadastralReference": "38022A02200696",
+          "address": "Polígono 22 Parcela 696 CAMINO DOÑA JUANA. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3562584886611,
+          "longitude": -16.7070536086897,
+          "cadastralReference": "38022A01900527",
+          "address": "CL PATITA 26 Polígono 19 Parcela 527 LA PATITA. ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3613710536001,
+          "longitude": -16.7009577950539,
+          "cadastralReference": "38022A01809010",
+          "address": "Polígono 18 Parcela 9010 CM DE ICOD A LAJAS. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.357726227528,
+          "longitude": -16.6938950610701,
+          "cadastralReference": "38022A01809005",
+          "address": "Polígono 18 Parcela 9005 CM STA BARBARA A GUA. ICOD DE LOS VINOS (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3559599919114,
+          "longitude": -16.7139629151254,
+          "cadastralReference": "2278932CS3327N",
+          "address": "CR AMPARO DEL 196 ICOD DE LOS VINOS (AMPARO EL) (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3571890587554,
+          "longitude": -16.7064158804237,
+          "cadastralReference": "002303700CS33G",
+          "address": "CL PATITA 37 Polígono 19 Parcela 37 ICOD DE LOS VINOS (CUEVA VIENTO) (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 28.3629412743906,
+          "longitude": -16.695196370546,
+          "cadastralReference": "002005000CS33G",
+          "address": "CL PENICHET 57 ICOD DE LOS VINOS (SANTA BARBARA) (S.C. TENERIFE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}
