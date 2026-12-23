@@ -1,0 +1,381 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-23",
+    "analyzedAt": "2026-12-23T15:54:51.674Z",
+    "durationSeconds": 8.4,
+    "totalAnnouncementsAnalyzed": 56,
+    "totalMatchingAnnouncements": 2,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 3,
+    "totalParcelsInTablesFound": 21,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-246-41",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Universidad, Industria, Energía e Innovación",
+      "title": "Resolución de 17 de noviembre de 2026, de la Delegación Territorial de Economía, Hacienda y Fondos Europeos y de Universidad, Industria, Energía e Innovación en Cádiz, por la que se declara, en concreto, de utilidad pública la instalación eléctrica de alta tensión «Línea aérea-subterránea a 66kV D/C “Jerez-Mirabal/Mirabal-Montealto”», término municipal de Jerez de la Frontera (Cádiz). AT-16283/25. (PP. 2379/2026).",
+      "datePublication": "23/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/246/BOJA26-246-00008-16314-01_00347539.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/246/BOJA26-246-00008-16314-01_00347539.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 21,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 759301.87,
+              "y": 4065519.55
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 759377.12,
+              "y": 4065533.06
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 759423.13,
+              "y": 4065564.5
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 759838.05,
+              "y": 4065679.08
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760199.41,
+              "y": 4065775.95
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760232.7,
+              "y": 4065787.16
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760337.64,
+              "y": 4065815.25
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760385.5,
+              "y": 4065830.7
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760442.14,
+              "y": 4065851.07
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760582.37,
+              "y": 4065914.28
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760594.39,
+              "y": 4065923.92
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760744.77,
+              "y": 4065933.83
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760812.74,
+              "y": 4065934.8
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760837.39,
+              "y": 4065940.76
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 760931.47,
+              "y": 4065928.55
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761112.53,
+              "y": 4065908.14
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761300.13,
+              "y": 4065905.32
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761357.83,
+              "y": 4065904.56
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761487.97,
+              "y": 4065902.87
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761494.2,
+              "y": 4065897.3
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "Jerez de la Frontera",
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 761496.11,
+              "y": 4065885.72
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOJA-2026-246-43",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Sostenibilidad y Medio Ambiente",
+      "title": "Acuerdo de 16 de diciembre de 2026, de la Delegación Territorial de Sostenibilidad y Medio Ambiente en Jaén, sobre la autorización ambiental integrada que se cita, en los términos municipales de Baños de la Encina y Guarromán (Jaén).",
+      "datePublication": "23/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/246/BOJA26-246-00002-16893-01_00348117.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/246/BOJA26-246-00002-16893-01_00348117.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 3,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 437820,
+            "y": 4226518,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "coordenadas UTM ETRS89 30N X: 437.820 m Y: 4.226.518",
+            "context": "...gitud de 894 m, hasta el punto de inyección, situado en las coordenadas UTM ETRS89 30N X: 437.820 m Y: 4.226.518 m. Se halla ubicada íntegramente en el t.m. de Baños de la..."
+          },
+          {
+            "type": "UTM",
+            "x": 432867,
+            "y": 4225468,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "coordenadas UTM ETRS89 30N X: 432.867 m Y: 4.225.468",
+            "context": "...e del punto de conexión con la red municipal situado en las coordenadas UTM ETRS89 30N X: 432.867 m Y: 4.225.468 m, cuyo recorrido sigue un camino existente que se halla en..."
+          },
+          {
+            "type": "UTM",
+            "x": 438926,
+            "y": 4225942,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "coordenadas UTM ETRS89 30N X: 438.926 m Y: 4.225.942",
+            "context": "...ruce con autovía) de 25 kV, desde la subestación «Guadiel» (coordenadas UTM ETRS89 30N X: 438.926 m Y: 4.225.942 m), discurriendo en dirección noreste hacia la planta, hast..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}

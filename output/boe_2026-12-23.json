@@ -1,0 +1,614 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-23",
+    "analyzedAt": "2026-12-23T15:54:43.104Z",
+    "durationSeconds": 15,
+    "totalAnnouncementsAnalyzed": 219,
+    "totalMatchingAnnouncements": 11,
+    "totalCadastralReferencesFound": 13,
+    "totalCoordinatesFound": 4,
+    "totalParcelsInTablesFound": 16,
+    "totalGeolocatedPoints": 3,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-26992",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 2 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Almuñécar, por la que se deniega la inscripción de la georreferenciación de la finca, por dudas en la identidad de la finca, derivadas de las alegaciones formuladas por uno de los colindantes notificados en la tramitación del expediente del artículo 199 de la Ley Hipotecaria.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26992",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26992",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26992.pdf",
+      "matches": {
+        "cadastralCount": 3,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "18018A039001470000EP",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "18",
+              "municipalityCode": "018",
+              "sector": "A",
+              "polygon": "39",
+              "parcel": "147"
+            },
+            "isValidChecksum": true,
+            "context": "...nde con la identidad de la parcela con referencia catastral 18018A039001470000EP, segregan de la misma una porción de terreno solar de 1.179...",
+            "coordinates": {
+              "latitude": 36.7361743974119,
+              "longitude": -3.71128544807383,
+              "address": "Polígono 39 Parcela 147 COTOBRO. ALMUÑECAR (GRANADA)"
+            }
+          },
+          {
+            "code": "356532000VF36F0001TG",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...de la finca registral y parcela catastral 18016000299299 y 356532000VF36F0001TG, presenta alegaciones oponiéndose a la inscripción por inva...",
+            "coordinates": {
+              "latitude": 36.7357416723647,
+              "longitude": -3.71136210069992,
+              "address": "DS COTOBRO POL 39 20(G) ALMUÑECAR (GRANADA)"
+            }
+          },
+          {
+            "code": "18016000299299",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...cita inscripción. A. P. M., titular de la finca registral y parcela catastral 18016000299299 y 356532000VF36F0001TG, presenta alegaciones oponiéndose a..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 36.7361743974119,
+          "longitude": -3.71128544807383,
+          "cadastralReference": "18018A039001470000EP",
+          "address": "Polígono 39 Parcela 147 COTOBRO. ALMUÑECAR (GRANADA)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 36.7357416723647,
+          "longitude": -3.71136210069992,
+          "cadastralReference": "356532000VF36F0001TG",
+          "address": "DS COTOBRO POL 39 20(G) ALMUÑECAR (GRANADA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-27000",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 8 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27000",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27000",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-27000.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2011904DS472150016DO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...Propiedad n.º 2 de San Bartolomé de Tirajana. Catastro N.º 2011904DS472150016DO. Ante la emisión masiva de circulares por parte de la Titul..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-27029",
+      "section": "3",
+      "epigraph": "Lugares de memoria democrática",
+      "department": "Ministerio de Política Territorial y Memoria Democrática",
+      "title": "Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática la «Antigua Prisión Provincial de Cáceres».",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27029",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27029",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-27029.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "6840901QD2764B0001HR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ráficas: 39°29'4.38\"N 6°21'50.47\"W. – Referencia catastral: 6840901QD2764B0001HR. – Dirección: Avenida Héroes de Baler 6, 10004 Cáceres (Các..."
+          }
+        ],
+        "coordinates": [
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 39.48455,
+            "longitude": -6.364019,
+            "dms": {
+              "lat": "39° 29' 4.38\" N",
+              "lon": "6° 21' 50.47\" W"
+            },
+            "raw": "39°29'4.38\"N 6°21'50.47\"W",
+            "context": "...l Estado (SIEPSE). b) Ubicación: – Coordenadas geográficas: 39°29'4.38\"N 6°21'50.47\"W. – Referencia catastral: 6840901QD2764B0001HR. – Dirección:..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-27034",
+      "section": "3",
+      "epigraph": "Convenios",
+      "department": "Ministerio de Ciencia, Innovación y Universidades",
+      "title": "Resolución de 14 de diciembre de 2026, del Consorcio para el Diseño, Construcción, Equipamiento y Explotación del Centro de Láseres Pulsados Ultracortos Ultraintensos, por la que se publica el Convenio con la Fundación Parque Científico Universidad de Salamanca, para la licitación conjunta del aprovechamiento fotovoltaico en régimen de autoconsumo de las cubiertas de los edificios ubicados en el Parque Científico de la Universidad de Salamanca.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27034",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27034",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-27034.pdf",
+      "matches": {
+        "cadastralCount": 5,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "1219503TL7411N0004DK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...l CLPU se refieren dentro de la misma parcela con el número 1219503TL7411N0004DK (denominadas M5), mientras que las que ocupa la FPC serían..."
+          },
+          {
+            "code": "1219503TL7411N0001PG",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...5), mientras que las que ocupa la FPC serían referidas como 1219503TL7411N0001PG, 1219503TL7411N0002AH (correspondiente al edificio denomina..."
+          },
+          {
+            "code": "1219503TL7411N0002AH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ue ocupa la FPC serían referidas como 1219503TL7411N0001PG, 1219503TL7411N0002AH (correspondiente al edificio denominado M2), 1219503TL7411N..."
+          },
+          {
+            "code": "1219503TL7411N0003SJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...3TL7411N0002AH (correspondiente al edificio denominado M2), 1219503TL7411N0003SJ (edificio pendiente de licitación de la finalización de la..."
+          },
+          {
+            "code": "1219503TL7411N0005FL",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...e la finalización de la obra y denominado M4) y el edificio 1219503TL7411N0005FL (denominado M3). VIII. Dadas las características de la ubic..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42166",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Transportes y Movilidad Sostenible",
+      "title": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación del Proyecto Constructivo de Renovación de Vía entre Karrantza y Aranguren (Pk 599+760 - Pk 625+707) en la línea 780 Bilbao-Santander de la Red de Ancho Métrico.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42166",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42166",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42166.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 0,
+        "parcelsCount": 16,
+        "cadastralReferences": [],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": "Y-48.0084-0001",
+            "municipality": null,
+            "polygon": "9",
+            "parcel": "254",
+            "cadastralReference": null,
+            "owner": "Fernandez Lorenzo, Domingo Jose Bo\\Travesedo 81 48879 Artzentales; ADIF Gerencia de Área de Patrimonio y Urbanismo Norte Estación de Bilbao-Abando PZ Circular 2 48008 Bilbao",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0002",
+            "municipality": null,
+            "polygon": "11",
+            "parcel": "78",
+            "cadastralReference": null,
+            "owner": "Aldana Iglesias, Rosa Maria Bo\\La Reneja 36 (Traslaviña) 48879 Artzentales",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0003",
+            "municipality": null,
+            "polygon": "11",
+            "parcel": "79",
+            "cadastralReference": null,
+            "owner": "Aldana Iglesias, Rosa Maria Bo\\La Reneja 36 (Traslaviña) 48879 Artzentales",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0004",
+            "municipality": null,
+            "polygon": "16",
+            "parcel": "32",
+            "cadastralReference": null,
+            "owner": "Ayuntamiento De Artzentales-Artzentalesko Udala Bo\\San Miguel De Linares 48879 Artzentales",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0005",
+            "municipality": null,
+            "polygon": "16",
+            "parcel": "33",
+            "cadastralReference": null,
+            "owner": "Santobeña Picasarri, Maria Carmen Cl\\Maria Nieves Gallastegi Galarza 006 48960 Usansolo",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0006",
+            "municipality": null,
+            "polygon": "16",
+            "parcel": "65",
+            "cadastralReference": null,
+            "owner": "Ayuntamiento De Artzentales-Artzentalesko Udala Bo\\San Miguel De Linares 48879 Artzentales",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0007",
+            "municipality": null,
+            "polygon": "16",
+            "parcel": "152",
+            "cadastralReference": null,
+            "owner": "Llaguno Allende, Angelica Bo\\Las Campizas 30 (Gorgolas) 48879 Artzentales; Ayuntamiento De Artzentales-Artzentalesko Udala Bo\\San Miguel De Linares 48879 Artzentales",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0008",
+            "municipality": null,
+            "polygon": "16",
+            "parcel": "169",
+            "cadastralReference": null,
+            "owner": "Desconocido",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0084-0009",
+            "municipality": null,
+            "polygon": "18",
+            "parcel": "168",
+            "cadastralReference": null,
+            "owner": "Desconocido",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0001",
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "32",
+            "cadastralReference": null,
+            "owner": "Ortiz Peral, Angel Bo\\El Callejo 15 48890 Karrantza Harana/Valle De Carranza",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0002",
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "33",
+            "cadastralReference": null,
+            "owner": "Ortiz Peral, Angel Bo\\El Callejo 15 48890 Karrantza Harana/Valle De Carranza",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0003",
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "34",
+            "cadastralReference": null,
+            "owner": "Badiola Garcia, Maria Teresa Bo\\Ambasaguas 53 3 D 48890 Karrantza Harana/Valle De Carranza",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0004",
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "35",
+            "cadastralReference": null,
+            "owner": "Badiola Garcia, Maria Teresa Bo\\Ambasaguas 53 3 D 48890 Karrantza Harana/Valle De Carranza",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0005",
+            "municipality": null,
+            "polygon": "20",
+            "parcel": "36",
+            "cadastralReference": null,
+            "owner": "Ortiz Peral, Angel Bo\\El Callejo 15 48890 Karrantza Harana/Valle De Carranza",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0006",
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "20",
+            "cadastralReference": null,
+            "owner": "Gomez Perez, Jose Luis Av\\Lehendakari Jose Antonio Aguirre 017 U 48860 Zalla",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": "Y-48.0221-0007",
+            "municipality": null,
+            "polygon": "22",
+            "parcel": "26",
+            "cadastralReference": null,
+            "owner": "Isusi Arteaga-Gurtubay, Estibaliz Pz\\Cantabria 1 3B Izq 48902 Barakaldo",
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42169",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Demarcación de Costas en Murcia sobre solicitud de prórroga de la concesión administrativa de ocupación de dominio público marítimo-terrestre, con destino a hotel en el término municipal de Mazarrón (Murcia). Referencia C-242-9.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42169",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42169",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42169.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2585017XG5528N0001RR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...marítimo-terrestre, de la parcela con referencia catastral 2585017XG5528N0001RR, ubicada en Calle del Hotel, 209 Pl:00 Pt:01 30860, en el t..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42177",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Ebro sobre información pública de una solicitud de concesión de un aprovechamiento de aguas públicas en el término municipal de Nuévalos (Zaragoza). Expediente 2024-A-91.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42177",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42177",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42177.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 601897,
+            "y": 4560704,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "coordenadas UTM ETRS89 Huso 30 X: 601.897, Y: 4.560.704",
+            "context": "...liza en el término municipal de Nuévalos (Zaragoza), en las coordenadas UTM ETRS89 Huso 30 X: 601.897, Y: 4.560.704. El caudal medio equivalente al mes de máximo consumo es de..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42180",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Ebro sobre información pública de una solicitud de concesión de un aprovechamiento de aguas públicas en el término municipal de Monreal (Navarra). Expediente 2025-A-48.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42180",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42180",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42180.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 623220,
+            "y": 4728376,
+            "huso": 30,
+            "datum": null,
+            "raw": "coordenadas UTM huso 30 X: 623.220, Y: 4.728.376",
+            "context": "...rovechamiento consiste en una toma de agua desde Río Elorz (coordenadas UTM huso 30 X: 623.220, Y: 4.728.376), mediante motobomba con un caudal máximo instantáneo de 1,..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42201",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "title": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Palencia por la que se anuncia segunda subasta pública mediante procedimiento abierto de bien inmueble de su propiedad.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42201",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42201",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42201.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "7672607UN7477S0001KI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...m²; y planta tercera, 156,94 m². Su referencia catastral es 7672607UN7477S0001KI, con una superficie de 920 m². El inmueble se encuentra lib...",
+            "coordinates": {
+              "latitude": 42.8659843443704,
+              "longitude": -4.49844581665971,
+              "address": "CL SAN ROQUE 10 CERVERA DE PISUERGA (PALENCIA)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 42.8659843443704,
+          "longitude": -4.49844581665971,
+          "cadastralReference": "7672607UN7477S0001KI",
+          "address": "CL SAN ROQUE 10 CERVERA DE PISUERGA (PALENCIA)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-B-2026-42202",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "title": "Resolución de la Dirección Provincial de la Tesorería General de la Seguridad Social de Palencia por la que se anuncia segunda subasta pública mediante procedimiento abierto de bien inmueble de su propiedad.",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42202",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42202",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42202.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "3522204UM7532S0119RU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ficie construida de 1.294,87 m2. Su referencia catastral es 3522204UM7532S0119RU, con una superficie de 868 m2. No tiene cargas. El edificio..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-B-2026-42204",
+      "section": "5",
+      "epigraph": null,
+      "department": "Comunidad Autónoma del País Vasco",
+      "title": "Anuncio de la Agencia Vasca del Agua sobre la información pública de una solicitud de autorización de obras en el término municipal de Andoain (Gipuzkoa).",
+      "datePublication": "20261223",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42204",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42204",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-B-2026-42204.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 578929,
+            "y": 4785737,
+            "huso": null,
+            "datum": "ETRS89",
+            "raw": "Coordenadas UTM (30N ETRS89)): X = 578.929; Y = 4.785.737",
+            "context": "...erritorio histórico: Andoain (Gipuzkoa). Zona de actuación (Coordenadas UTM (30N ETRS89)): X = 578.929; Y = 4.785.737. Las actuaciones consisten en la habilitación de un paso te..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
