@@ -1,0 +1,482 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-24",
+    "analyzedAt": "2026-12-24T15:48:17.163Z",
+    "durationSeconds": 3.5,
+    "totalAnnouncementsAnalyzed": 25,
+    "totalMatchingAnnouncements": 3,
+    "totalCadastralReferencesFound": 9,
+    "totalCoordinatesFound": 1,
+    "totalParcelsInTablesFound": 22,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-247-34",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural",
+      "title": "Acuerdo de 24 de septiembre de 2026, de la Delegación Territorial de Agricultura Pesca, Agua y Desarrollo Rural en Granada, por el que se somete a información pública una solicitud de concesión de aguas para riego en el municipio de Motril. (PP. 2147/2026).",
+      "datePublication": "24/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00002-14756-01_00345985.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00002-14756-01_00345985.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 1,
+        "parcelsCount": 0,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "UTM",
+            "x": 460312,
+            "y": 4068873,
+            "huso": 30,
+            "datum": "ETRS89",
+            "raw": "punto de coordenadas X:460.312, Y:4.068.873",
+            "context": "...subterráneas fuera de masa. Captación: Sondeo ubicado en el punto de coordenadas X:460.312, Y:4.068.873 (UTM ETRS89 Huso 30). Segundo. La publicación en el Boletín..."
+          }
+        ],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOJA-2026-247-37",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Sostenibilidad y Medio Ambiente",
+      "title": "Resolución 16 de diciembre de 2026, de la Dirección General de Política Forestal y Biodiversidad, por la que se aprueba el procedimiento administrativo de deslinde parcial de la vía pecuaria denominada Cañada Real de Albadalejo, Cuartillos, a su paso por las instalaciones del Consorcio de Aguas de la Zona Gaditana, en el término municipal de Jerez de la Frontera, provincia de Cádiz.",
+      "datePublication": "24/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00004-17031-01_00348256.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00004-17031-01_00348256.pdf",
+      "matches": {
+        "cadastralCount": 2,
+        "coordinatesCount": 0,
+        "parcelsCount": 22,
+        "cadastralReferences": [
+          {
+            "code": "53020A11909025",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "53",
+              "municipalityCode": "020",
+              "sector": "A",
+              "polygon": "119",
+              "parcel": "9025"
+            },
+            "isValidChecksum": null,
+            "context": "...rcelas identificadas según datos catastrales de titularidad-referencia catastral: 53020A11909025. Junta de Andalucía. Margen derecha (sur): Discurre por la..."
+          },
+          {
+            "code": "53020A11900042",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "53",
+              "municipalityCode": "020",
+              "sector": "A",
+              "polygon": "119",
+              "parcel": "42"
+            },
+            "isValidChecksum": null,
+            "context": "...ústica, identificada según datos catastrales de titularidad-referencia catastral: 53020A11900042. Agropecuaria Alcántara, S.a. Fin (este): Con la parcela id..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 230974.96,
+              "y": 4063570.69
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231032.42,
+              "y": 4063563.96
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231052.87,
+              "y": 4063560.46
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231092.85,
+              "y": 4063554
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231120.57,
+              "y": 4063552.92
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231152.2,
+              "y": 4063552.89
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231165.79,
+              "y": 4063552.52
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231244.77,
+              "y": 4063565.01
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231301.99,
+              "y": 4063557.76
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231341.05,
+              "y": 4063552.82
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231354.92,
+              "y": 4063550.18
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 230974.96,
+              "y": 4063570.69
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231032.42,
+              "y": 4063563.96
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231052.87,
+              "y": 4063560.46
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231092.85,
+              "y": 4063554
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231120.57,
+              "y": 4063552.92
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231152.2,
+              "y": 4063552.89
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231165.79,
+              "y": 4063552.52
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231244.77,
+              "y": 4063565.01
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231301.99,
+              "y": 4063557.76
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231341.05,
+              "y": 4063552.82
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 231354.92,
+              "y": 4063550.18
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOJA-2026-247-39",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Sostenibilidad y Medio Ambiente",
+      "title": "Acuerdo de 3 de diciembre de 2026, de la Delegación Territorial de Sostenibilidad y Medio Ambiente en Huelva, de apertura de un período de información pública del proyecto que se cita, en el término municipal de Huelva.",
+      "datePublication": "24/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00002-17035-01_00348260.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/247/BOJA26-247-00002-17035-01_00348260.pdf",
+      "matches": {
+        "cadastralCount": 7,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "7510902PB8371S0001ED",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ediente AAI/HU/109). Emplazamiento: Referencias catastrales 7510902PB8371S0001ED, 7510903PB8371S0001SD, 7510904PB8371S0001ZD 7510905PB8371S0..."
+          },
+          {
+            "code": "7510903PB8371S0001SD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...mplazamiento: Referencias catastrales 7510902PB8371S0001ED, 7510903PB8371S0001SD, 7510904PB8371S0001ZD 7510905PB8371S0001UD, 7510906PB8371S0..."
+          },
+          {
+            "code": "7510904PB8371S0001ZD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...ias catastrales 7510902PB8371S0001ED, 7510903PB8371S0001SD, 7510904PB8371S0001ZD 7510905PB8371S0001UD, 7510906PB8371S0001HD, 7510913PB8371S0..."
+          },
+          {
+            "code": "7510905PB8371S0001UD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...02PB8371S0001ED, 7510903PB8371S0001SD, 7510904PB8371S0001ZD 7510905PB8371S0001UD, 7510906PB8371S0001HD, 7510913PB8371S0001YD, 7510914PB8371S..."
+          },
+          {
+            "code": "7510906PB8371S0001HD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...03PB8371S0001SD, 7510904PB8371S0001ZD 7510905PB8371S0001UD, 7510906PB8371S0001HD, 7510913PB8371S0001YD, 7510914PB8371S0001GD (superficie 35...."
+          },
+          {
+            "code": "7510913PB8371S0001YD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...04PB8371S0001ZD 7510905PB8371S0001UD, 7510906PB8371S0001HD, 7510913PB8371S0001YD, 7510914PB8371S0001GD (superficie 35.998 m²). Uso urbano. T..."
+          },
+          {
+            "code": "7510914PB8371S0001GD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...5PB8371S0001UD, 7510906PB8371S0001HD, 7510913PB8371S0001YD, 7510914PB8371S0001GD (superficie 35.998 m²). Uso urbano. Término municipal: Huel..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
