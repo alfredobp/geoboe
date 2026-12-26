@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-25T15:53:02.728Z",
-  "count": 40,
+  "generatedAt": "2026-12-26T15:01:36.145Z",
+  "count": 41,
   "datasets": [
+    {
+      "file": "output/boe_2026-12-26.json",
+      "filename": "boe_2026-12-26.json",
+      "source": "BOE",
+      "date": "2026-12-26",
+      "announcements": 3,
+      "cadastral": 3,
+      "geolocated": 2
+    },
     {
       "file": "output/boe_2026-12-25.json",
       "filename": "boe_2026-12-25.json",

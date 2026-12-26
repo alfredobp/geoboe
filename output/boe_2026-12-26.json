@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-26",
+    "analyzedAt": "2026-12-26T15:01:32.809Z",
+    "durationSeconds": 6.2,
+    "totalAnnouncementsAnalyzed": 49,
+    "totalMatchingAnnouncements": 3,
+    "totalCadastralReferencesFound": 3,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 2,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2026-27270",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20261226",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27270",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27270",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27270.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "3202211DS473050181SB",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...ado a su vez en la Finca Registral Matriz n.º 01022321 CRU: 3202211DS473050181SB II. Expone Primero. Inexistencia absoluta de título habilit..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2026-27290",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 16 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20261226",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27290",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27290",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27290.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2011904DS4721S0026BH",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la finca número 15.784, integrada en la finca matriz número 2011904DS4721S0026BH de San Bartolomé de Tirajana, presentó en el Registro de la...",
+            "coordinates": {
+              "latitude": 27.765118887317,
+              "longitude": -15.5893963528708,
+              "address": "CL CAMPO INTERNACIONAL 6(P) SAN BARTOLOME DE TIRAJANA (LAS PALMAS)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 27.765118887317,
+          "longitude": -15.5893963528708,
+          "cadastralReference": "2011904DS4721S0026BH",
+          "address": "CL CAMPO INTERNACIONAL 6(P) SAN BARTOLOME DE TIRAJANA (LAS PALMAS)",
+          "source": "Catastro OVC"
+        }
+      ]
+    },
+    {
+      "id": "BOE-A-2026-27298",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 16 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación de la registradora de la propiedad de Monóvar, por la que se suspende la inscripción de la finalización de obra referente a un complejo residencial urbanístico sobre una finca registral.",
+      "datePublication": "20261226",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27298",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27298",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27298.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2156002XH8625N",
+            "length": 14,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "...mente, el día 5 de mayo de 2026, un croquis catastral de la parcela catastral 2156002XH8625N, fue objeto de la siguiente nota de calificación: «Entrada...",
+            "coordinates": {
+              "latitude": 38.5182864007233,
+              "longitude": -0.912396790233846,
+              "address": "CL PINOSO 2(A) SALINAS (ALICANTE)"
+            }
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": [
+        {
+          "latitude": 38.5182864007233,
+          "longitude": -0.912396790233846,
+          "cadastralReference": "2156002XH8625N",
+          "address": "CL PINOSO 2(A) SALINAS (ALICANTE)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}
