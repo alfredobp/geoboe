@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-26T15:01:36.145Z",
-  "count": 41,
+  "generatedAt": "2026-12-28T19:19:02.297Z",
+  "count": 43,
   "datasets": [
+    {
+      "file": "output/boja_2026-12-28.json",
+      "filename": "boja_2026-12-28.json",
+      "source": "BOJA",
+      "date": "2026-12-28",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
+    {
+      "file": "output/bop_cadiz_2026-12-28.json",
+      "filename": "bop_cadiz_2026-12-28.json",
+      "source": "BOP-CÁDIZ",
+      "date": "2026-12-28",
+      "announcements": 0,
+      "cadastral": 0,
+      "geolocated": 0
+    },
     {
       "file": "output/boe_2026-12-26.json",
       "filename": "boe_2026-12-26.json",

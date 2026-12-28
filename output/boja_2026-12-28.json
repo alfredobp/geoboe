@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-28",
+    "analyzedAt": "2026-12-28T19:18:58.194Z",
+    "durationSeconds": 5.9,
+    "totalAnnouncementsAnalyzed": 37,
+    "totalMatchingAnnouncements": 0,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": []
+}
