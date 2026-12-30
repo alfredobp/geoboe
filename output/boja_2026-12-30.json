@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "source": "BOJA",
+    "date": "2026-12-30",
+    "analyzedAt": "2026-12-30T17:03:39.529Z",
+    "durationSeconds": 7.4,
+    "totalAnnouncementsAnalyzed": 38,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 1,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOJA-2026-250-35",
+      "source": "BOJA",
+      "section": "3. Otras disposiciones",
+      "department": "Consejería de Economía, Hacienda y Fondos Europeos",
+      "title": "Orden de 22 de diciembre de 2026, por la que se acepta la afectación por mutación demanial externa, acordada por la Diputación Provincial de Huelva, a favor de la Administración de la Junta de Andalucía, de una parte de la planta baja del Pabellón D, Edificio Los Álamos, ubicado en el Complejo Vistalegre de Huelva, por un plazo de 20 años, con posibilidad de prórroga por 10 años más, con destino a ubicar el Laboratorio de Salud Pública de Huelva.",
+      "datePublication": "30/12/2026",
+      "urlHtml": "https://juntadeandalucia.es/eboja/2026/250/BOJA26-250-00002-17160-01_00348385.pdf",
+      "urlPdf": "https://juntadeandalucia.es/eboja/2026/250/BOJA26-250-00002-17160-01_00348385.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "5480901PB8258S0001FR",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...n el Complejo Vistalegre (Huelva). Con referencia catastral 5480901PB8258S0001FR, figura inscrito en el Registro de la Propiedad núm. 2 de H..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}

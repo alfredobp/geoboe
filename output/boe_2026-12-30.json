@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-30",
+    "analyzedAt": "2026-12-30T17:03:31.517Z",
+    "durationSeconds": 3.2,
+    "totalAnnouncementsAnalyzed": 14,
+    "totalMatchingAnnouncements": 0,
+    "totalCadastralReferencesFound": 0,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": []
+}
