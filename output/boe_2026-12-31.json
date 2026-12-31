@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2026-12-31",
+    "analyzedAt": "2026-12-31T16:36:25.503Z",
+    "durationSeconds": 10.1,
+    "totalAnnouncementsAnalyzed": 108,
+    "totalMatchingAnnouncements": 1,
+    "totalCadastralReferencesFound": 1,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 0,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-B-2026-43011",
+      "section": "5",
+      "epigraph": null,
+      "department": "Ministerio de Hacienda",
+      "title": "Anuncio de la Delegación de Economía y Hacienda en Pontevedra del acuerdo de inicio de un procedimiento de investigación de la posible titularidad de la Administración General del Estado de una finca urbana sita en la Rúa Méndez Núñez 2, término municipal de Vigo.",
+      "datePublication": "20261231",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-43011",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43011",
+      "urlPdf": "https://www.boe.es/boe/dias/2026/12/31/pdfs/BOE-B-2026-43011.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2665712NG2726N0001QI",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...vedra), con una superficie de 58 m², y referencia catastral 2665712NG2726N0001QI, que se correspondería en el Registro de la Propiedad con l..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    }
+  ]
+}
