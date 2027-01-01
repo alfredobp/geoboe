@@ -1,0 +1,1666 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2027-01-01",
+    "analyzedAt": "2027-01-01T16:51:11.790Z",
+    "durationSeconds": 5.6,
+    "totalAnnouncementsAnalyzed": 62,
+    "totalMatchingAnnouncements": 4,
+    "totalCadastralReferencesFound": 67,
+    "totalCoordinatesFound": 0,
+    "totalParcelsInTablesFound": 58,
+    "totalGeolocatedPoints": 2,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2027-56",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20270101",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-56",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-56",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-56.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "3509101DS4730N0026IK",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la finca número 20.824 integrada en la finca matriz número «3509101DS4730N0026IK» de San Bartolomé de Tirajana, presentó en el Registro de l..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-65",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación del registrador de la propiedad de Pastrana-Sacedón, por la que se deniega la inscripción de la representación gráfica georreferenciada catastral de una finca urbana y se da por concluido el expediente regulado en el artículo 199 de la Ley Hipotecaria.",
+      "datePublication": "20270101",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-65",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-65",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-65.pdf",
+      "matches": {
+        "cadastralCount": 6,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2945508WK1624N0001TO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...nacid de Zorita que corresponde con la Referencia catastral 2945508WK1624N0001To [sic] ante el expediente del art. 199 LH instado bajo asien..."
+          },
+          {
+            "code": "2945519WK1624N0001IO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...tros, añade al fondo un colindante, C. S. I., con catastral 2945519WK1624N0001IO que se corresponde con la Calle (…) y añade una superficie..."
+          },
+          {
+            "code": "2945507WK1624N0001LD",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": false,
+            "context": "...de la finca que se pretende modificar (referencia catastral 2945507WK1624N0001LD) vemos que en el año 1998 aparecía con 95 metros, en 2010 c..."
+          },
+          {
+            "code": "2945507WK1624N0001LO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...egistral n.º 3559, CRU 19007000381120, referencia catastral 2945507WK1624N0001LO (…) En la escritura se describe la finca conforme a su desc..."
+          },
+          {
+            "code": "2945506WK1624N0001PO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...vienda colindante de la calle (…), con referencia catastral 2945506WK1624N0001PO, presentó escrito por el que expresamente prestó su conform..."
+          },
+          {
+            "code": "2945531WK1624N0001HO",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...bajo una nueva parcela catastral independiente (referencia 2945531WK1624N0001HO) cuya titularidad ha sido formalmente calificada como «en i..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-66",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 11 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra un asiento de inscripción practicada, tras la tramitación de un expediente del artículo 201.3.b) de la Ley Hipotecaria, firmada por el registrador de la propiedad de Palencia n.º 2.",
+      "datePublication": "20270101",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-66",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-66",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-66.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "34010A324000430000PB",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "34",
+              "municipalityCode": "010",
+              "sector": "A",
+              "polygon": "324",
+              "parcel": "43"
+            },
+            "isValidChecksum": true,
+            "context": "...la identidad de la parcela con referencia catastral número 34010A324000430000PB. El exceso de cabida se acreditó con certificación catastra..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-81",
+      "section": "3",
+      "epigraph": "Instalaciones eléctricas",
+      "department": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+      "title": "Resolución de 26 de octubre de 2026, de la Dirección General de Política Energética y Minas, por la que se otorga a Recova Solar, SLU, autorización administrativa previa de modificaciones, autorización administrativa de construcción de las modificaciones y declaración de utilidad pública de las modificaciones para la instalación fotovoltaica Recova Solar Ampliación, de 50,40 MW de potencia instalada, y su infraestructura de evacuación, en Colmenar de Oreja (Madrid).",
+      "datePublication": "20270101",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-81",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-81",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/01/pdfs/BOE-A-2027-81.pdf",
+      "matches": {
+        "cadastralCount": 59,
+        "coordinatesCount": 0,
+        "parcelsCount": 58,
+        "cadastralReferences": [
+          {
+            "code": "28043A057102250000AH",
+            "length": 20,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "10225"
+            },
+            "isValidChecksum": true,
+            "context": "...d pública. En concreto, la parcela con referencia catastral 28043A057102250000AH para la construcción del proyecto «Abastecimiento a Aranjue..."
+          },
+          {
+            "code": "28043A05900001",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "59",
+              "parcel": "1"
+            },
+            "isValidChecksum": null,
+            "context": "...unicipio Ref. Catastral Polígono Parcela COLMENAR DE OREJA. 28043A05900001 59 1 COLMENAR DE OREJA. 28043A00900002 9 2 COLMENAR DE OREJ..."
+          },
+          {
+            "code": "28043A00900002",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "2"
+            },
+            "isValidChecksum": null,
+            "context": "...a COLMENAR DE OREJA. 28043A05900001 59 1 COLMENAR DE OREJA. 28043A00900002 9 2 COLMENAR DE OREJA. 28043A00900019 9 19 COLMENAR DE OREJ..."
+          },
+          {
+            "code": "28043A00900019",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "19"
+            },
+            "isValidChecksum": null,
+            "context": "...1 COLMENAR DE OREJA. 28043A00900002 9 2 COLMENAR DE OREJA. 28043A00900019 9 19 COLMENAR DE OREJA. 28043A00800022 8 22 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800022",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "22"
+            },
+            "isValidChecksum": null,
+            "context": "...2 COLMENAR DE OREJA. 28043A00900019 9 19 COLMENAR DE OREJA. 28043A00800022 8 22 COLMENAR DE OREJA. 28043A00800034 8 34 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800034",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "34"
+            },
+            "isValidChecksum": null,
+            "context": "...9 COLMENAR DE OREJA. 28043A00800022 8 22 COLMENAR DE OREJA. 28043A00800034 8 34 COLMENAR DE OREJA. 28043A00800036 8 36 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800036",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "36"
+            },
+            "isValidChecksum": null,
+            "context": "...2 COLMENAR DE OREJA. 28043A00800034 8 34 COLMENAR DE OREJA. 28043A00800036 8 36 COLMENAR DE OREJA. 28043A00800037 8 37 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800037",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "37"
+            },
+            "isValidChecksum": null,
+            "context": "...4 COLMENAR DE OREJA. 28043A00800036 8 36 COLMENAR DE OREJA. 28043A00800037 8 37 COLMENAR DE OREJA. 28043A00800038 8 38 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800038",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "38"
+            },
+            "isValidChecksum": null,
+            "context": "...6 COLMENAR DE OREJA. 28043A00800037 8 37 COLMENAR DE OREJA. 28043A00800038 8 38 COLMENAR DE OREJA. 28043A00800065 8 65 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800065",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "65"
+            },
+            "isValidChecksum": null,
+            "context": "...7 COLMENAR DE OREJA. 28043A00800038 8 38 COLMENAR DE OREJA. 28043A00800065 8 65 COLMENAR DE OREJA. 28043A00900167 9 167 COLMENAR DE OR..."
+          },
+          {
+            "code": "28043A00900167",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "167"
+            },
+            "isValidChecksum": null,
+            "context": "...8 COLMENAR DE OREJA. 28043A00800065 8 65 COLMENAR DE OREJA. 28043A00900167 9 167 COLMENAR DE OREJA. 28043A00900185 9 185 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A00900185",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "185"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900167 9 167 COLMENAR DE OREJA. 28043A00900185 9 185 COLMENAR DE OREJA. 28043A00900186 9 186 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A00900186",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "186"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900185 9 185 COLMENAR DE OREJA. 28043A00900186 9 186 COLMENAR DE OREJA. 28043A00900188 9 188 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A00900188",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "188"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900186 9 186 COLMENAR DE OREJA. 28043A00900188 9 188 COLMENAR DE OREJA. 28043A00900189 9 189 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A00900189",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "189"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900188 9 188 COLMENAR DE OREJA. 28043A00900189 9 189 COLMENAR DE OREJA. 28043A06300226 63 226 COLMENAR DE..."
+          },
+          {
+            "code": "28043A06300226",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "63",
+              "parcel": "226"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900189 9 189 COLMENAR DE OREJA. 28043A06300226 63 226 COLMENAR DE OREJA. 28043A00900290 9 290 COLMENAR DE..."
+          },
+          {
+            "code": "28043A00900290",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "290"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A06300226 63 226 COLMENAR DE OREJA. 28043A00900290 9 290 COLMENAR DE OREJA. 28043A05809002 58 9002 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05809002",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "9002"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00900290 9 290 COLMENAR DE OREJA. 28043A05809002 58 9002 COLMENAR DE OREJA. 28043A00809003 8 9003 COLMENAR D..."
+          },
+          {
+            "code": "28043A00809003",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "9003"
+            },
+            "isValidChecksum": null,
+            "context": "...OLMENAR DE OREJA. 28043A05809002 58 9002 COLMENAR DE OREJA. 28043A00809003 8 9003 COLMENAR DE OREJA. 28043A00909003 9 9003 COLMENAR DE..."
+          },
+          {
+            "code": "28043A00909003",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "9003"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00809003 8 9003 COLMENAR DE OREJA. 28043A00909003 9 9003 COLMENAR DE OREJA. 28043A05909004 59 9004 COLMENAR D..."
+          },
+          {
+            "code": "28043A05909004",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "59",
+              "parcel": "9004"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00909003 9 9003 COLMENAR DE OREJA. 28043A05909004 59 9004 COLMENAR DE OREJA. 28043A05810135 58 10135 COLMENAR..."
+          },
+          {
+            "code": "28043A05810135",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "10135"
+            },
+            "isValidChecksum": null,
+            "context": "...OLMENAR DE OREJA. 28043A05909004 59 9004 COLMENAR DE OREJA. 28043A05810135 58 10135 COLMENAR DE OREJA. 28043A05600010 56 10 COLMENAR D..."
+          },
+          {
+            "code": "28043A05600010",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "56",
+              "parcel": "10"
+            },
+            "isValidChecksum": null,
+            "context": "...LMENAR DE OREJA. 28043A05810135 58 10135 COLMENAR DE OREJA. 28043A05600010 56 10 COLMENAR DE OREJA. 28043A05600011 56 11 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05600011",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "56",
+              "parcel": "11"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05600010 56 10 COLMENAR DE OREJA. 28043A05600011 56 11 COLMENAR DE OREJA. 28043A05600012 56 12 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05600012",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "56",
+              "parcel": "12"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05600011 56 11 COLMENAR DE OREJA. 28043A05600012 56 12 COLMENAR DE OREJA. 28043A05600019 56 19 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05600019",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "56",
+              "parcel": "19"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05600012 56 12 COLMENAR DE OREJA. 28043A05600019 56 19 COLMENAR DE OREJA. 28043A05700027 57 27 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05700027",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "27"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05600019 56 19 COLMENAR DE OREJA. 28043A05700027 57 27 COLMENAR DE OREJA. 28043A05700028 57 28 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05700028",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "28"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700027 57 27 COLMENAR DE OREJA. 28043A05700028 57 28 COLMENAR DE OREJA. 28043A00800040 8 40 COLMENAR DE OR..."
+          },
+          {
+            "code": "28043A00800040",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "40"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700028 57 28 COLMENAR DE OREJA. 28043A00800040 8 40 COLMENAR DE OREJA. 28043A00800042 8 42 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800042",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "42"
+            },
+            "isValidChecksum": null,
+            "context": "...8 COLMENAR DE OREJA. 28043A00800040 8 40 COLMENAR DE OREJA. 28043A00800042 8 42 COLMENAR DE OREJA. 28043A00800043 8 43 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800043",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "43"
+            },
+            "isValidChecksum": null,
+            "context": "...0 COLMENAR DE OREJA. 28043A00800042 8 42 COLMENAR DE OREJA. 28043A00800043 8 43 COLMENAR DE OREJA. 28043A00800044 8 44 COLMENAR DE ORE..."
+          },
+          {
+            "code": "28043A00800044",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "44"
+            },
+            "isValidChecksum": null,
+            "context": "...2 COLMENAR DE OREJA. 28043A00800043 8 43 COLMENAR DE OREJA. 28043A00800044 8 44 COLMENAR DE OREJA. 28043A05800112 58 112 COLMENAR DE O..."
+          },
+          {
+            "code": "28043A05800112",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "112"
+            },
+            "isValidChecksum": null,
+            "context": "...3 COLMENAR DE OREJA. 28043A00800044 8 44 COLMENAR DE OREJA. 28043A05800112 58 112 COLMENAR DE OREJA. 28043A05800113 58 113 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800113",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "113"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800112 58 112 COLMENAR DE OREJA. 28043A05800113 58 113 COLMENAR DE OREJA. 28043A05800114 58 114 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800114",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "114"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800113 58 113 COLMENAR DE OREJA. 28043A05800114 58 114 COLMENAR DE OREJA. 28043A05800115 58 115 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800115",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "115"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800114 58 114 COLMENAR DE OREJA. 28043A05800115 58 115 COLMENAR DE OREJA. 28043A05800116 58 116 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800116",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "116"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800115 58 115 COLMENAR DE OREJA. 28043A05800116 58 116 COLMENAR DE OREJA. 28043A05800117 58 117 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800117",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "117"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800116 58 116 COLMENAR DE OREJA. 28043A05800117 58 117 COLMENAR DE OREJA. 28043A05800118 58 118 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800118",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "118"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800117 58 117 COLMENAR DE OREJA. 28043A05800118 58 118 COLMENAR DE OREJA. 28043A05800134 58 134 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800134",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "134"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800118 58 118 COLMENAR DE OREJA. 28043A05800134 58 134 COLMENAR DE OREJA. 28043A05800135 58 135 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800135",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "135"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800134 58 134 COLMENAR DE OREJA. 28043A05800135 58 135 COLMENAR DE OREJA. 28043A05800136 58 136 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800136",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "136"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800135 58 135 COLMENAR DE OREJA. 28043A05800136 58 136 COLMENAR DE OREJA. 28043A05800140 58 140 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05800140",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "140"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800136 58 136 COLMENAR DE OREJA. 28043A05800140 58 140 COLMENAR DE OREJA. 28043A05700225 57 225 COLMENAR DE...",
+            "coordinates": {
+              "latitude": 40.0853239360728,
+              "longitude": -3.39133243602036,
+              "address": "Polígono 58 Parcela 140 MINGOVEL. COLMENAR DE OREJA (MADRID)"
+            }
+          },
+          {
+            "code": "28043A05700225",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "225"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05800140 58 140 COLMENAR DE OREJA. 28043A05700225 57 225 COLMENAR DE OREJA. 28043A05700226 57 226 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700226",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "226"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700225 57 225 COLMENAR DE OREJA. 28043A05700226 57 226 COLMENAR DE OREJA. 28043A05700227 57 227 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700227",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "227"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700226 57 226 COLMENAR DE OREJA. 28043A05700227 57 227 COLMENAR DE OREJA. 28043A05700228 57 228 COLMENAR DE...",
+            "coordinates": {
+              "latitude": 40.0909044120174,
+              "longitude": -3.38227874556737,
+              "address": "Polígono 57 Parcela 227 MINGOVEL. COLMENAR DE OREJA (MADRID)"
+            }
+          },
+          {
+            "code": "28043A05700228",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "228"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700227 57 227 COLMENAR DE OREJA. 28043A05700228 57 228 COLMENAR DE OREJA. 28043A05700229 57 229 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700229",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "229"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700228 57 228 COLMENAR DE OREJA. 28043A05700229 57 229 COLMENAR DE OREJA. 28043A05700230 57 230 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700230",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "230"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700229 57 229 COLMENAR DE OREJA. 28043A05700230 57 230 COLMENAR DE OREJA. 28043A05700231 57 231 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700231",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "231"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700230 57 230 COLMENAR DE OREJA. 28043A05700231 57 231 COLMENAR DE OREJA. 28043A05700232 57 232 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700232",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "232"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700231 57 231 COLMENAR DE OREJA. 28043A05700232 57 232 COLMENAR DE OREJA. 28043A05700234 57 234 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700234",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "234"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700232 57 232 COLMENAR DE OREJA. 28043A05700234 57 234 COLMENAR DE OREJA. 28043A05700236 57 236 COLMENAR DE..."
+          },
+          {
+            "code": "28043A05700236",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "236"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700234 57 234 COLMENAR DE OREJA. 28043A05700236 57 236 COLMENAR DE OREJA. 28043A00909001 9 9001 COLMENAR DE..."
+          },
+          {
+            "code": "28043A00909001",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "9",
+              "parcel": "9001"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A05700236 57 236 COLMENAR DE OREJA. 28043A00909001 9 9001 COLMENAR DE OREJA. 28043A05709001 57 9001 COLMENAR D..."
+          },
+          {
+            "code": "28043A05709001",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "9001"
+            },
+            "isValidChecksum": null,
+            "context": "...COLMENAR DE OREJA. 28043A00909001 9 9001 COLMENAR DE OREJA. 28043A05709001 57 9001 COLMENAR DE OREJA. 28043A05809008 58 9008 COLMENAR..."
+          },
+          {
+            "code": "28043A05809008",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "58",
+              "parcel": "9008"
+            },
+            "isValidChecksum": null,
+            "context": "...OLMENAR DE OREJA. 28043A05709001 57 9001 COLMENAR DE OREJA. 28043A05809008 58 9008 COLMENAR DE OREJA. 28043A05709013 57 9013 COLMENAR..."
+          },
+          {
+            "code": "28043A05709013",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "57",
+              "parcel": "9013"
+            },
+            "isValidChecksum": null,
+            "context": "...OLMENAR DE OREJA. 28043A05809008 58 9008 COLMENAR DE OREJA. 28043A05709013 57 9013 COLMENAR DE OREJA. 28043A00809018 8 9018 COLMENAR D..."
+          },
+          {
+            "code": "28043A00809018",
+            "length": 14,
+            "type": "rustic",
+            "details": {
+              "provinceCode": "28",
+              "municipalityCode": "043",
+              "sector": "A",
+              "polygon": "8",
+              "parcel": "9018"
+            },
+            "isValidChecksum": null,
+            "context": "...OLMENAR DE OREJA. 28043A05709013 57 9013 COLMENAR DE OREJA. 28043A00809018 8 9018 COLMENAR DE OREJA. 28043A05710225 57 10225"
+          },
+          {
+            "code": "28043A05710225",
+            "length": 14,
+            "type": "parcel",
+            "details": {},
+            "isValidChecksum": null,
+            "context": "Fila de tabla para parcela 10225 de COLMENAR DE OREJA."
+          }
+        ],
+        "coordinates": [],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "59",
+            "parcel": "1",
+            "cadastralReference": "28043A05900001",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "2",
+            "cadastralReference": "28043A00900002",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "19",
+            "cadastralReference": "28043A00900019",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "22",
+            "cadastralReference": "28043A00800022",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "34",
+            "cadastralReference": "28043A00800034",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "36",
+            "cadastralReference": "28043A00800036",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "37",
+            "cadastralReference": "28043A00800037",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "38",
+            "cadastralReference": "28043A00800038",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "65",
+            "cadastralReference": "28043A00800065",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "167",
+            "cadastralReference": "28043A00900167",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "185",
+            "cadastralReference": "28043A00900185",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "186",
+            "cadastralReference": "28043A00900186",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "188",
+            "cadastralReference": "28043A00900188",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "189",
+            "cadastralReference": "28043A00900189",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "63",
+            "parcel": "226",
+            "cadastralReference": "28043A06300226",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "290",
+            "cadastralReference": "28043A00900290",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "9002",
+            "cadastralReference": "28043A05809002",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "9003",
+            "cadastralReference": "28043A00809003",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "9003",
+            "cadastralReference": "28043A00909003",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "59",
+            "parcel": "9004",
+            "cadastralReference": "28043A05909004",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "10135",
+            "cadastralReference": "28043A05810135",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "56",
+            "parcel": "10",
+            "cadastralReference": "28043A05600010",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "56",
+            "parcel": "11",
+            "cadastralReference": "28043A05600011",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "56",
+            "parcel": "12",
+            "cadastralReference": "28043A05600012",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "56",
+            "parcel": "19",
+            "cadastralReference": "28043A05600019",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "27",
+            "cadastralReference": "28043A05700027",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "28",
+            "cadastralReference": "28043A05700028",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "40",
+            "cadastralReference": "28043A00800040",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "42",
+            "cadastralReference": "28043A00800042",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "43",
+            "cadastralReference": "28043A00800043",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "44",
+            "cadastralReference": "28043A00800044",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "112",
+            "cadastralReference": "28043A05800112",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "113",
+            "cadastralReference": "28043A05800113",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "114",
+            "cadastralReference": "28043A05800114",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "115",
+            "cadastralReference": "28043A05800115",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "116",
+            "cadastralReference": "28043A05800116",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "117",
+            "cadastralReference": "28043A05800117",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "118",
+            "cadastralReference": "28043A05800118",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "134",
+            "cadastralReference": "28043A05800134",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "135",
+            "cadastralReference": "28043A05800135",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "136",
+            "cadastralReference": "28043A05800136",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "140",
+            "cadastralReference": "28043A05800140",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 40.0853239360728,
+              "longitude": -3.39133243602036,
+              "address": "Polígono 58 Parcela 140 MINGOVEL. COLMENAR DE OREJA (MADRID)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "225",
+            "cadastralReference": "28043A05700225",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "226",
+            "cadastralReference": "28043A05700226",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "227",
+            "cadastralReference": "28043A05700227",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "latitude": 40.0909044120174,
+              "longitude": -3.38227874556737,
+              "address": "Polígono 57 Parcela 227 MINGOVEL. COLMENAR DE OREJA (MADRID)"
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "228",
+            "cadastralReference": "28043A05700228",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "229",
+            "cadastralReference": "28043A05700229",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "230",
+            "cadastralReference": "28043A05700230",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "231",
+            "cadastralReference": "28043A05700231",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "232",
+            "cadastralReference": "28043A05700232",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "234",
+            "cadastralReference": "28043A05700234",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "236",
+            "cadastralReference": "28043A05700236",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "9",
+            "parcel": "9001",
+            "cadastralReference": "28043A00909001",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "9001",
+            "cadastralReference": "28043A05709001",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "58",
+            "parcel": "9008",
+            "cadastralReference": "28043A05809008",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "9013",
+            "cadastralReference": "28043A05709013",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "8",
+            "parcel": "9018",
+            "cadastralReference": "28043A00809018",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          },
+          {
+            "fincaNumber": null,
+            "municipality": "COLMENAR DE OREJA.",
+            "polygon": "57",
+            "parcel": "10225",
+            "cadastralReference": "28043A05710225",
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": null
+          }
+        ]
+      },
+      "geolocation": [
+        {
+          "latitude": 40.0853239360728,
+          "longitude": -3.39133243602036,
+          "cadastralReference": "28043A05800140",
+          "address": "Polígono 58 Parcela 140 MINGOVEL. COLMENAR DE OREJA (MADRID)",
+          "source": "Catastro OVC"
+        },
+        {
+          "latitude": 40.0909044120174,
+          "longitude": -3.38227874556737,
+          "cadastralReference": "28043A05700227",
+          "address": "Polígono 57 Parcela 227 MINGOVEL. COLMENAR DE OREJA (MADRID)",
+          "source": "Catastro OVC"
+        }
+      ]
+    }
+  ]
+}
