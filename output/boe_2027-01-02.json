@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "source": "BOE",
+    "date": "2027-01-02",
+    "analyzedAt": "2027-01-02T15:37:04.283Z",
+    "durationSeconds": 5.6,
+    "totalAnnouncementsAnalyzed": 54,
+    "totalMatchingAnnouncements": 4,
+    "totalCadastralReferencesFound": 3,
+    "totalCoordinatesFound": 4,
+    "totalParcelsInTablesFound": 4,
+    "totalGeolocatedPoints": 0,
+    "targetSections": [
+      "III",
+      "V"
+    ]
+  },
+  "results": [
+    {
+      "id": "BOE-A-2027-114",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 17 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de San Bartolomé de Tirajana n.º 1, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20270102",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-114",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-114",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/02/pdfs/BOE-A-2027-114.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "8929202DS4782S0106ZM",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...a Registral Matriz n.º 02001934, y referencia catastral n.º 8929202DS4782S0106ZM. II. Expone. Primero.–Inexistencia absoluta de título habil..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-121",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 17 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20270102",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-121",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-121",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/02/pdfs/BOE-A-2027-121.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "2006801DS4720N0032TJ",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...la finca número 5.509, integrada en la finca matriz número «2006801DS4720N0032TJ» de San Bartolomé de Tirajana, presentó en el Registro de l..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-129",
+      "section": "3",
+      "epigraph": "Recursos",
+      "department": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "title": "Resolución de 17 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un asiento de presentación.",
+      "datePublication": "20270102",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-129",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-129",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/02/pdfs/BOE-A-2027-129.pdf",
+      "matches": {
+        "cadastralCount": 1,
+        "coordinatesCount": 0,
+        "parcelsCount": 0,
+        "cadastralReferences": [
+          {
+            "code": "3406205DS4730N0076UU",
+            "length": 20,
+            "type": "urban",
+            "details": {},
+            "isValidChecksum": true,
+            "context": "...38.331, inscrita en el Tomo 2.337, Libro 923, Folio 18, CRU 3406205DS4730N0076UU, del Registro de la Propiedad de San Bartolomé de Tirajana..."
+          }
+        ],
+        "coordinates": [],
+        "parcels": []
+      },
+      "geolocation": []
+    },
+    {
+      "id": "BOE-A-2027-143",
+      "section": "3",
+      "epigraph": "Puertos",
+      "department": "Ministerio de Transportes y Movilidad Sostenible",
+      "title": "Resolución de 29 de octubre de 2026, de la Autoridad Portuaria de Sevilla, por la que se aprueba la Ordenanza reguladora de la ordenación del tráfico marítimo portuario del Puerto de Sevilla.",
+      "datePublication": "20270102",
+      "urlXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2027-143",
+      "urlHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-143",
+      "urlPdf": "https://www.boe.es/boe/dias/2027/01/02/pdfs/BOE-A-2027-143.pdf",
+      "matches": {
+        "cadastralCount": 0,
+        "coordinatesCount": 4,
+        "parcelsCount": 4,
+        "cadastralReferences": [],
+        "coordinates": [
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 36.757047,
+            "longitude": -6.47885,
+            "dms": {
+              "lat": "36° 45' 25.37\" N",
+              "lon": "6° 28' 43.86\" W"
+            },
+            "raw": "36° 45′ 25,37″ N 6° 28′ 43,86″ W",
+            "context": "...071881,16 726045,28 4069988,50 Latitud (DMS) Longitud (DMS) 36° 45′ 25,37″ N 6° 28′ 43,86″ W 36° 46′ 37,42″ N 6° 27′ 58,86″ W 36° 45′ 55,43″ N 6° 26′ 58..."
+          },
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 36.777061,
+            "longitude": -6.46635,
+            "dms": {
+              "lat": "36° 46' 37.42\" N",
+              "lon": "6° 27' 58.86\" W"
+            },
+            "raw": "36° 46′ 37,42″ N 6° 27′ 58,86″ W",
+            "context": "...titud (DMS) Longitud (DMS) 36° 45′ 25,37″ N 6° 28′ 43,86″ W 36° 46′ 37,42″ N 6° 27′ 58,86″ W 36° 45′ 55,43″ N 6° 26′ 58,88″ W 36° 44′ 55,43″ N 6° 28′ 04..."
+          },
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 36.765397,
+            "longitude": -6.449689,
+            "dms": {
+              "lat": "36° 45' 55.43\" N",
+              "lon": "6° 26' 58.88\" W"
+            },
+            "raw": "36° 45′ 55,43″ N 6° 26′ 58,88″ W",
+            "context": "...′ 25,37″ N 6° 28′ 43,86″ W 36° 46′ 37,42″ N 6° 27′ 58,86″ W 36° 45′ 55,43″ N 6° 26′ 58,88″ W 36° 44′ 55,43″ N 6° 28′ 04,89″ W Adicionalmente al fondeade..."
+          },
+          {
+            "type": "GeographicSexagesimal",
+            "latitude": 36.748731,
+            "longitude": -6.468025,
+            "dms": {
+              "lat": "36° 44' 55.43\" N",
+              "lon": "6° 28' 04.89\" W"
+            },
+            "raw": "36° 44′ 55,43″ N 6° 28′ 04,89″ W",
+            "context": "...′ 37,42″ N 6° 27′ 58,86″ W 36° 45′ 55,43″ N 6° 26′ 58,88″ W 36° 44′ 55,43″ N 6° 28′ 04,89″ W Adicionalmente al fondeadero descrito, se podrán autorizar..."
+          }
+        ],
+        "parcels": [
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 725054.44,
+              "y": 4070885.77
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 726111.55,
+              "y": 4073135.88
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 727633.31,
+              "y": 4071881.16
+            }
+          },
+          {
+            "fincaNumber": null,
+            "municipality": null,
+            "polygon": null,
+            "parcel": null,
+            "cadastralReference": null,
+            "owner": null,
+            "use": null,
+            "surface": null,
+            "coordinates": {
+              "x": 726045.28,
+              "y": 4069988.5
+            }
+          }
+        ]
+      },
+      "geolocation": []
+    }
+  ]
+}
